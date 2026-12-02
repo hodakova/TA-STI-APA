@@ -1,5 +1,6 @@
 % !TeX root = TA.tex
 \documentclass{ta-sti} % This automatically loads the class and all formatting
+\usepackage{ltablex}
 
 \addbibresource{daftar-pustaka.bib}
 
@@ -46,11 +47,12 @@
 \addtocontents{toc}{\protect\renewcommand{\protect\cftchapfont}{\protect\bfseries}}
 \addtocontents{toc}{\protect\renewcommand{\protect\cftchappagefont}{\protect\bfseries}}
 \renewcommand{\cftchapleader}{\bfseries\cftdotfill{\cftchapdotsep}}
-
+ 
 \input{Bab I - Pendahuluan.tex}
 \input{Bab II - Studi.tex}
 \input{Bab III - Analisis dan Desain.tex}
 \input{Bab IV - Implementasi.tex}
+% lah bab v na mana
 \input{Bab VI - Evaluasi.tex}
 \input{Bab VII - Penutup.tex}
 % ... [Rest of your mainmatter inputs] ...
@@ -62,6 +64,7 @@
 \printbibliography[heading=bibintoc, title={DAFTAR PUSTAKA}]
 
 \appendix
+% \addto\captionsindonesian{\renewcommand{\chaptername}{Lampiran}}
 \begin{appendices}
 \addtocontents{toc}{\protect\renewcommand{\protect\cftchappresnum}{}}
 \addtocontents{toc}{\protect\settowidth{\protect\cftchapnumwidth}{A\quad}}

@@ -1,40 +1,180 @@
-
+% ==========================================
+% BAB III ANALISIS DAN DESAIN
+% ==========================================
 \cleardoublepage
 \chapter{ANALISIS DAN DESAIN}
 \label{chap:analisisdesain}
-\begin{figure}[h] % pilihan opsi yang disarankan: t = top, b = bottom, h = here
-  \caption{Contoh peletakan gambar di bagian atas halaman} 
-	\label{fig:gambar1a}
-    	\includegraphics[width=0.7\textwidth]{images/gambar1a.png}
+% \begin{figure}[h] % pilihan opsi yang disarankan: t = top, b = bottom, h = here
+%   \caption{Contoh peletakan gambar di bagian atas halaman} 
+% 	\label{fig:gambar1a}
+%     	\includegraphics[width=0.7\textwidth]{images/gambar1a.png}
+% \end{figure}
+
+% Gambar~\ref{fig:gambar1a} menunjukkan diagram alir sistem.
+
+% Bab ini membahas analisis masalah yang ada pada sistem saat ini, analisis kebutuhan yang diperlukan
+% untuk menyelesaikan masalah tersebut, serta analisis pemilihan solusi yang diusulkan. Secara garis besar,
+% bab ini membahas hal-hal berikut:
+% \begin{enumerate}[1.]
+%     \item Deskripsi hasil analisis dari persoalan yang sedang ditangani dalam TA;
+%     \item Penjelasan tentang solusi yang ditawarkan (dapat berupa algoritma, konsep desain, formula, atau gabungannya) 
+%     pada level konsep dan detail yang cukup untuk merealisasikan solusinya; dan
+%     \item Penjelasan tentang pendekatan yang dipilih dalam menyelesaikan persoalan TA.
+% \end{enumerate}
+% Subbab-subbab dalam bab ini dapat disesuaikan dengan kebutuhan topik TA yang dibahas. Berikut adalah contoh pembagian subbab
+% yang dapat digunakan sebagai referensi (judul subbab dapat diubah sesuai dengan hal yang hendak dibahas dalam subbab tersebut).
+
+Bab ini membahas analisis kondisi proses audit energi saat ini, analisis kebutuhan perangkat lunak yang diperlukan untuk mengatasi permasalahan yang ada, serta analisis pemilihan solusi terbaik berdasarkan kriteria yang telah ditetapkan. Selanjutnya, bab ini juga menguraikan desain konsep solusi yang diusulkan, meliputi gambaran kondisi audit energi yang akan datang, perbandingannya dengan sistem saat ini, desain arsitektur sistem, desain fungsional, serta desain data perangkat lunak penilaian audit energi.
+
+\section{Analisis Kondisi Audit Energi Saat Ini}
+\label{sec:analisis-kondisi-saat-ini}
+% Menurut \textcite{laudon2020}, gambarkan terlebih dahulu model konseptual sistem yang ada saat ini. Model konseptual ini berisi berbagai komponen atau subsitem dan interaksi antarsubsistem tersebut. Setelah itu, berikan penjelasan tentang masalah yang ada pada sistem tersebut. Paragraf berikut berisi contoh penjabaran masalah sistem informasi fasilitas kesehatan untuk pasien \autocite{pressman2019}. 
+
+Audit energi pada bangunan gedung saat ini umumnya masih dilaksanakan melalui proses manual yang mengikuti tahapan dasar audit energi, mulai dari penentuan ruang lingkup, pengumpulan data konsumsi energi, pengukuran lapangan, hingga perhitungan indikator kinerja dan penyusunan laporan. Literatur audit energi menunjukkan bahwa meskipun tahapan audit telah mengacu pada pedoman standar, pelaksanaannya di lapangan sering bergantung pada pencatatan manual, penggunaan \textit{spreadsheet}, dan pengolahan data yang terpisah-pisah \cite{hamdani2017audit,winarto2019audit,putra2025evaluasi}. Kondisi ini menyebabkan variasi dalam metode perhitungan, keterbatasan dokumentasi proses, serta rendahnya keterulangan hasil audit ketika dilakukan oleh auditor yang berbeda atau pada periode waktu yang berbeda. Pada praktiknya, proses audit juga memerlukan kombinasi antara data historis, seperti riwayat konsumsi energi dan tagihan listrik, dengan data lapangan hasil pengukuran aktual agar hasil evaluasi dapat merepresentasikan kondisi operasional bangunan secara lebih akurat.
+
+Beberapa penelitian telah mencoba memanfaatkan perangkat lunak untuk mendukung proses audit energi, misalnya melalui sistem penilaian berbasis antarmuka grafis sederhana untuk perhitungan intensitas konsumsi energi \cite{hamdani2017audit,fitri2022sistem}. Namun, sistem-sistem tersebut umumnya masih bersifat parsial dan fokus pada fungsi tertentu, seperti pemantauan parameter listrik atau otomasi perhitungan indikator, tanpa mengintegrasikan keseluruhan alur audit energi secara \textit{end-to-end}. Keterbatasan yang masih dijumpai yaitu ketergantungan pada masukan manual, belum adanya mekanisme validasi dan normalisasi data terstandar, serta tidak adanya penyimpanan histori audit yang terpusat untuk mendukung analisis berkelanjutan. Oleh karena itu, proses audit lebih banyak berfungsi sebagai kegiatan evaluasi sesaat dan belum sepenuhnya mendukung dokumentasi historis maupun pemantauan kinerja energi secara periodik.
+
+Selain itu, keterbatasan instrumen pengukuran permanen dan \textit{submetering} membuat data audit sering diperoleh dari kombinasi data tagihan dan pengukuran sementara. Data yang dikumpulkan tersebut umumnya memiliki format yang tidak seragam sehingga memerlukan proses prapemrosesan tambahan sebelum dapat dianalisis. Studi audit energi pada berbagai jenis gedung menunjukkan bahwa tahapan ini menjadi salah satu sumber keterlambatan dan potensi kesalahan dalam proses audit \cite{hamdani2017audit,winarto2019audit}. Secara keseluruhan, kondisi ini menghasilkan proses audit yang memakan waktu, sulit direplikasi secara konsisten, dan kurang mendukung pemantauan kinerja energi secara berkelanjutan. Gambaran umum alur proses audit energi yang berjalan saat ini ditunjukkan pada Gambar~\ref{gambar:proses-audit-saat-ini}.
+
+\begin{figure}[h]
+    \centering
+    \includegraphics[width=0.7\textwidth]{images/as-is}
+    \caption{Diagram Aktivitas Proses Audit Energi Saat Ini \cite{hamdani2017audit,winarto2019audit}}
+    \label{gambar:proses-audit-saat-ini}
 \end{figure}
 
-Gambar~\ref{fig:gambar1a} menunjukkan diagram alir sistem.
+Berdasarkan diagram pada Gambar~\ref{gambar:proses-audit-saat-ini}, alur tersebut merepresentasikan proses audit energi konvensional yang masih dilakukan secara manual atau semimanual sebagaimana dilaporkan dalam berbagai studi audit energi. Proses dimulai dari penentuan ruang lingkup audit, dilanjutkan dengan pengumpulan data konsumsi energi dan hasil pengukuran lapangan yang umumnya memiliki format beragam. Data tersebut kemudian dimasukkan secara manual ke dalam \textit{spreadsheet} untuk dilakukan perhitungan indikator konsumsi energi dan penyusunan laporan hasil audit. Diagram ini ditujukan sebagai ilustrasi proses audit energi konvensional yang masih banyak dijumpai pada praktik saat ini.
 
-Bab ini membahas analisis masalah yang ada pada sistem saat ini, analisis kebutuhan yang diperlukan
-untuk menyelesaikan masalah tersebut, serta analisis pemilihan solusi yang diusulkan. Secara garis besar,
-bab ini membahas hal-hal berikut:
-\begin{enumerate}[1.]
-    \item Deskripsi hasil analisis dari persoalan yang sedang ditangani dalam TA;
-    \item Penjelasan tentang solusi yang ditawarkan (dapat berupa algoritma, konsep desain, formula, atau gabungannya) 
-    pada level konsep dan detail yang cukup untuk merealisasikan solusinya; dan
-    \item Penjelasan tentang pendekatan yang dipilih dalam menyelesaikan persoalan TA.
-\end{enumerate}
-Subbab-subbab dalam bab ini dapat disesuaikan dengan kebutuhan topik TA yang dibahas. Berikut adalah contoh pembagian subbab
-yang dapat digunakan sebagai referensi (judul subbab dapat diubah sesuai dengan hal yang hendak dibahas dalam subbab tersebut).
+Setiap tahap pada proses tersebut memiliki kendala yang cukup signifikan. Tahap pengumpulan data sering terkendala oleh keterbatasan \textit{submetering} dan ketidakteraturan format data, sehingga memerlukan waktu tambahan untuk pemeriksaan dan penyesuaian sebelum analisis dilakukan. Tahap pemasukan data manual pada \textit{spreadsheet} tidak dilengkapi dengan mekanisme pemeriksaan kesalahan, sehingga meningkatkan risiko kesalahan masukan. Pada tahap perhitungan, penggunaan formula yang tidak terdokumentasi secara baku menyebabkan hasil audit sulit distandardisasi dan direplikasi. Proses pelaporan juga memerlukan waktu yang relatif lama karena penyusunan laporan dilakukan secara manual tanpa dukungan template atau otomatisasi.
 
-\section{Analisis Kondisi Saat Ini}
-Menurut \textcite{laudon2020}, gambarkan terlebih dahulu model konseptual sistem yang ada saat ini. Model konseptual ini berisi berbagai komponen atau subsitem dan interaksi antarsubsistem tersebut. Setelah itu, berikan penjelasan tentang masalah yang ada pada sistem tersebut. Paragraf berikut berisi contoh penjabaran masalah sistem informasi fasilitas kesehatan untuk pasien \autocite{pressman2019}. 
-\section{Analisis Kebutuhan}
-\lipsum[4]
-\subsection{Identifikasi Masalah Pengguna}
-\lipsum[5]
-\subsection{Kebutuhan Fungsional}
-\lipsum[6]
-\subsection{Kebutuhan Nonfungsional}
-\lipsum[7]
+Keterbatasan-keterbatasan tersebut berdampak langsung pada kualitas audit energi secara keseluruhan. Ketidakkonsistenan data dan metode perhitungan menurunkan keandalan hasil audit, ketiadaan basis data terpusat menghambat analisis historis dan pemantauan tren, serta lamanya proses audit menyulitkan penerapan audit energi secara berkala. Kondisi ini menegaskan perlunya suatu sistem terintegrasi yang mampu mendukung pengumpulan data, perhitungan indikator kinerja energi, dan penyusunan laporan secara lebih terstruktur, konsisten, dan efisien.
 
-\section{Analisis Pemilihan Solusi}
-\subsection{Alternatif Solusi}
-\lipsum[8]
-\subsection{Analisis Penentuan Solusi}
-\lipsum[9]
+\section{Analisis Kebutuhan Perangkat Lunak Audit Energi Kelistrikan Gedung}
+% \lipsum[4]
+Analisis kebutuhan dilakukan untuk menentukan kebutuhan sistem yang diperlukan agar proses audit energi dapat berjalan lebih efisien, akurat, dan terstruktur dibandingkan kondisi saat ini. Permasalahan pada audit manual, seperti ketidakkonsistenan data, lamanya proses perhitungan, dan ketiadaan dokumentasi historis, menunjukkan perlunya dukungan sistem yang lebih sistematis. Oleh karena itu, bagian ini membahas identifikasi masalah pengguna, kebutuhan fungsional perangkat lunak, serta kebutuhan nonfungsional yang menjadi dasar perancangan solusi pada subbab berikutnya.
+
+\subsection{Identifikasi Masalah Pengguna Perangkat Lunak Audit Energi Kelistrikan Gedung}
+% \lipsum[5]
+Identifikasi masalah pengguna dilakukan melalui analisis terhadap praktik audit energi yang berjalan saat ini berdasarkan studi literatur dan wawancara dengan narasumber yang memahami sistem kelistrikan bangunan dan proses audit energi. Proses pengumpulan kebutuhan dilakukan dengan mengidentifikasi aktivitas audit yang dilakukan saat ini, data yang digunakan dalam audit, kendala yang dihadapi selama proses audit, serta kebutuhan pengguna terhadap sistem pendukung audit energi. Untuk memperoleh kebutuhan yang lebih representatif, proses identifikasi kebutuhan melibatkan pemangku kepentingan yang berkaitan dengan audit energi bangunan, seperti pengelola gedung, praktisi bidang kelistrikan, serta pihak yang terlibat dalam pelaksanaan dan evaluasi penggunaan energi. Hasil identifikasi tersebut digunakan sebagai dasar dalam penyusunan kebutuhan fungsional dan nonfungsional perangkat lunak.
+
+Wawancara bertujuan untuk memperoleh gambaran mengenai parameter yang umum diperiksa dalam audit energi, karakteristik beban kelistrikan, proses pengumpulan dan pengolahan data energi, serta kendala yang dihadapi di lapangan. Berdasarkan tiga sesi wawancara dengan praktisi yang memiliki latar belakang di bidang audit energi bangunan gedung, pemeliharaan kelistrikan (\textit{electrical maintenance}) industri, serta asesmen kecukupan daya dan kelistrikan gedung, diketahui bahwa audit energi mencakup evaluasi konsumsi energi listrik, sistem tata udara (HVAC), sistem penerangan, serta faktor daya sebagai indikator efektivitas daya (Lampiran~\ref{chap:hasil-wawancara-kebutuhan-sistem}).
+
+Para narasumber menekankan bahwa analisis beban perlu membedakan karakteristik beban kontinu dan beban nonkontinu beserta faktor keserempakannya, serta memperhatikan batas standar faktor daya PLN sebesar $0{,}85$ agar terhindar dari denda daya reaktif (\textit{kVARh}). Selain itu, kendala utama di lapangan meliputi proses pencatatan yang masih bergantung pada \textit{spreadsheet}, ketiadaan \textit{submetering}, hilangnya data spesifikasi peralatan, risiko keterbatasan instrumen ukur saat pengambilan data, serta belum adanya mekanisme \textit{checklist} kepatuhan standar dan pemeringkatan peluang penghematan energi (PHE) yang terstruktur.
+
+Data yang digunakan dalam proses audit energi pada penelitian ini terdiri atas data historis dan data lapangan. Data historis mencakup dokumen konsumsi energi yang telah tersedia sebelum pelaksanaan audit, seperti tagihan listrik, riwayat konsumsi energi, periode operasional gedung, serta informasi karakteristik bangunan. Sementara itu, data lapangan diperoleh melalui pengukuran dan observasi langsung selama proses audit, yang meliputi parameter seperti konsumsi energi aktual, daya peralatan, arus listrik, kebutuhan penerangan ruangan, faktor daya apabila tersedia, serta kondisi operasional sistem yang diamati. Penelitian ini menggunakan data aktual dari studi kasus bangunan apabila tersedia, serta data simulasi yang disusun berdasarkan literatur, hasil wawancara, dan karakteristik data audit energi yang relevan untuk validasi fungsi sistem apabila terdapat keterbatasan akses terhadap data lapangan. Penggunaan data simulasi dibatasi untuk validasi fungsi sistem dan tidak digunakan sebagai dasar penarikan kesimpulan mengenai kondisi energi bangunan nyata.
+
+Temuan tersebut menunjukkan bahwa permasalahan dalam audit energi tidak hanya berkaitan dengan proses pengukuran parameter energi, tetapi juga mencakup pengelolaan data, konsistensi metode perhitungan, dokumentasi hasil audit, serta penyajian informasi untuk mendukung pengambilan keputusan. Berdasarkan hasil wawancara dan kajian literatur, permasalahan-permasalahan tersebut kemudian dipetakan menjadi kebutuhan yang dapat didukung melalui pengembangan perangkat lunak audit energi dan dirumuskan sebagai permasalahan pengguna pada Tabel~\ref{tbl:problem}.
+
+\input{tables/tabelproblem.tex}
+
+Permasalahan-permasalahan pada Tabel~\ref{tbl:problem} menunjukkan bahwa proses audit energi yang dilakukan secara manual menimbulkan berbagai kendala pada tahap pengelolaan data dan analisis. Format data yang tidak seragam serta pemasukan data manual menyebabkan proses normalisasi dan validasi menjadi lebih lama dan rentan terhadap kesalahan. Selain itu, metode perhitungan yang tidak terdokumentasi secara baku dapat menghasilkan perbedaan hasil audit antarperiode maupun antar-auditor. Ketiadaan basis data terpusat juga menyulitkan penelusuran histori audit dan analisis tren konsumsi energi jangka panjang. Permasalahan lain yang muncul adalah lamanya proses penyusunan laporan serta terbatasnya visualisasi data yang dapat membantu pengguna memahami pola konsumsi energi. Oleh karena itu, diperlukan suatu sistem yang mampu mendukung pengelolaan data audit energi secara lebih terstruktur, menyediakan perhitungan indikator yang terstandar, serta menyajikan hasil audit dalam bentuk laporan dan visualisasi yang informatif.
+
+\subsection{Kebutuhan Fungsional Perangkat Lunak Audit Energi Kelistrikan Gedung}
+% \lipsum[6]
+Berdasarkan hasil identifikasi masalah pengguna pada proses audit energi, dirumuskan kebutuhan fungsional yang harus dipenuhi oleh perangkat lunak audit energi yang dirancang untuk mengatasi berbagai permasalahan utama yang muncul pada audit energi konvensional, seperti ketidakkonsistenan format data, tingginya ketergantungan pada pemasukan manual, perhitungan yang tidak terdokumentasi dengan baik, keterbatasan visualisasi, serta lamanya proses pelaporan. Daftar kebutuhan fungsional yang diusulkan disajikan pada Tabel~\ref{tbl:fr}, yang memuat kode kebutuhan, deskripsi fungsi sistem, serta pemetaan terhadap permasalahan pengguna yang relevan.
+
+\input{tables/tabelfr.tex}
+
+Kebutuhan-kebutuhan pada Tabel~\ref{tbl:fr} menunjukkan bahwa permasalahan pada proses audit energi dapat diselesaikan oleh kebutuhan-kebutuhan tersebut. Fitur impor, masukan, normalisasi, dan validasi data dirancang untuk mengurangi ketidakkonsistenan format serta kesalahan pemasukan data, disertai penyimpanan histori audit, pencatatan jejak perhitungan, dan mekanisme ekspor data. Sementara itu, \textit{dashboard} visualisasi, modul penilaian rekomendasi, dan generator laporan otomatis ditujukan untuk mempercepat analisis, meningkatkan pemahaman pengguna terhadap pola konsumsi energi, dan mempercepat tindak lanjut hasil audit. Secara keseluruhan, kebutuhan fungsional ini menjadi dasar perancangan sistem audit energi yang terintegrasi, terstandar, dan mampu mendukung proses audit secara lebih efisien dan andal dibandingkan pendekatan manual.
+
+\subsection{Kebutuhan Nonfungsional Perangkat Lunak Audit Energi Kelistrikan Gedung}
+% \lipsum[7]
+Selain kebutuhan fungsional, perangkat lunak audit energi juga harus memenuhi sejumlah kebutuhan nonfungsional yang dijelaskan pada Tabel~\ref{tbl:nr}. Tabel ini memuat kode kebutuhan, deskripsi singkat, serta penjelasan rinci mengenai aspek-aspek kualitas sistem yang harus dipenuhi untuk memastikan kinerja, keandalan, dan kemudahan penggunaan yang optimal.
+
+\input{tables/tabelnr.tex}
+
+Kebutuhan-kebutuhan pada Tabel~\ref{tbl:nr} memastikan bahwa perangkat lunak audit energi tidak hanya memenuhi fungsi dasar, tetapi juga memiliki kualitas yang memadai. Aspek performa (\textit{performance}) menekankan pentingnya kecepatan pemrosesan data agar pengguna dapat melakukan audit dengan efisien. Keandalan (\textit{reliability}) sistem menjadi krusial untuk menjaga integritas data dan memastikan operasional yang stabil tanpa gangguan. Kemudahan penggunaan (\textit{usability}) menjadi fokus utama agar auditor dapat mengoperasikan sistem dengan mudah dan cepat. Aspek keamanan (\textit{security}) sangat penting untuk melindungi data audit dari akses tidak sah dan menjaga kerahasiaan informasi. Skalabilitas (\textit{scalability}) memastikan bahwa sistem dapat menangani peningkatan volume data seiring waktu tanpa penurunan kinerja yang signifikan. Portabilitas (\textit{portability}) memungkinkan sistem dijalankan pada berbagai \textit{platform} peramban modern tanpa memerlukan instalasi tambahan. Dengan memenuhi kebutuhan nonfungsional ini, perangkat lunak audit energi diharapkan dapat memberikan pengalaman pengguna yang baik serta menjamin kualitas dan keandalan operasional jangka panjang.
+
+\section{Analisis Pemilihan Solusi Perangkat Lunak Audit Energi Kelistrikan Gedung}
+Pada subbab ini dijelaskan analisis pemilihan solusi untuk menentukan solusi terbaik dari alternatif-alternatif solusi yang diusulkan. Alternatif-alternatif solusi dipilih menggunakan evaluasi berdasarkan parameter-parameter tertentu sehingga penentuan solusi sesuai dengan kebutuhan pengguna dan pengembangan perangkat lunak audit energi yang terpilih.
+
+\subsection{Alternatif Solusi Perangkat Lunak Audit Energi Kelistrikan Gedung}
+% \lipsum[8]
+Dalam rangka mengatasi permasalahan yang telah diidentifikasi serta memenuhi kebutuhan fungsional dan nonfungsional, beberapa alternatif solusi telah dirumuskan. Tabel~\ref{tbl:altsolusi} menyajikan berbagai alternatif solusi yang dapat dipertimbangkan dengan menyatakan deskripsi singkat, kelebihan, dan kekurangan masing-masing solusi.
+
+\input{tables/tabelaltsolusi.tex}
+
+\subsection{Analisis Penentuan Solusi Perangkat Lunak Audit Energi Kelistrikan Gedung}
+% \lipsum[9]
+Analisis penentuan solusi dilakukan untuk memilih alternatif solusi yang paling sesuai dengan kebutuhan dan batasan tugas akhir ini. Pemilihan solusi tidak hanya mempertimbangkan aspek teknis, tetapi juga kesesuaian dengan kebutuhan pengguna, tingkat transparansi hasil, kepatuhan terhadap standar audit energi, serta kemudahan implementasi. Untuk itu, digunakan sejumlah parameter evaluasi yang masing-masing diberikan bobot kepentingan sesuai dengan perannya dalam mendukung keberhasilan pengembangan perangkat lunak audit energi. Parameter evaluasi beserta deskripsi dan bobot kepentingannya disajikan pada Tabel~\ref{tbl:deskripsiparameteras}.
+
+\input{tables/tabeldeskripsiparameteras.tex}
+
+Berdasarkan parameter dan bobot pada Tabel~\ref{tbl:deskripsiparameteras}, setiap alternatif solusi dievaluasi menggunakan pendekatan \textit{weighted scoring matrix}. Pada pendekatan ini, masing-masing solusi diberi skor terhadap setiap parameter, kemudian skor tersebut dikalikan dengan bobot parameter untuk memperoleh nilai total solusi. Pendekatan ini memungkinkan proses pemilihan solusi dilakukan secara sistematis, transparan, dan dapat dipertanggungjawabkan. Hasil evaluasi dan perbandingan nilai total setiap alternatif solusi disajikan pada Tabel~\ref{tbl:penentuansolusi}.
+
+\input{tables/tabelpenentuansolusi.tex}
+
+Berdasarkan hasil analisis penentuan solusi pada Tabel~\ref{tbl:penentuansolusi}, alternatif solusi pertama, aplikasi web luring dengan sinkronisasi otomatis, memperoleh nilai total tertinggi sebesar 4,55. Nilai ini lebih tinggi dibandingkan alternatif solusi kedua, sistem perhitungan dengan jejak audit terintegrasi dengan nilai 4,20, serta alternatif solusi ketiga, sistem penilaian fleksibel berbasis konfigurasi dengan nilai 3,65. Tingginya nilai solusi pertama menunjukkan bahwa pendekatan ini paling memenuhi parameter evaluasi yang ditetapkan, terutama dari sisi kelayakan teknis, kesesuaian dengan kebutuhan sistem audit energi, transparansi proses perhitungan, serta kemudahan implementasi dalam lingkup tugas akhir. Oleh karena itu, solusi aplikasi web luring dengan sinkronisasi otomatis dipilih sebagai dasar pengembangan perangkat lunak audit energi pada penelitian ini.
+
+\section{Analisis Kondisi Audit Energi yang Akan Datang}
+Kondisi yang akan datang dirancang berdasarkan solusi terpilih pada subbab sebelumnya, yaitu pengembangan perangkat lunak audit energi berbasis aplikasi web luring dengan sinkronisasi otomatis. Pemilihan solusi ini dapat menjawab permasalahan utama pada proses audit energi, seperti ketergantungan pada pencatatan manual, ketidakteraturan format data, keterbatasan validasi, serta tidak tersedianya penyimpanan histori audit yang terpusat. Pendekatan ini memungkinkan aplikasi berjalan melalui peramban web namun tetap memiliki kemampuan penyimpanan lokal dan sinkronisasi data, sehingga sesuai dengan kondisi audit lapangan yang sering dilakukan pada lokasi dengan keterbatasan konektivitas jaringan.
+
+Dengan pendekatan aplikasi web luring, proses pengumpulan dan pengolahan awal data audit tidak lagi bergantung pada koneksi internet secara terus-menerus. Data dapat dimasukkan, divalidasi, dan disimpan secara lokal di perangkat pengguna, kemudian disinkronkan ke \textit{server} pusat ketika koneksi tersedia. Perubahan alur kerja ini meningkatkan efisiensi proses audit, mengurangi risiko kehilangan data, serta memastikan bahwa perhitungan indikator dan penilaian dilakukan secara terstandar oleh sistem. Ilustrasi alur proses audit energi yang diusulkan ditunjukkan pada Gambar~\ref{gambar:proses-audit-yang-akan-datang}, yang merepresentasikan kondisi proses audit energi setelah penerapan solusi perangkat lunak yang diusulkan.
+
+\begin{figure}[h]
+    \centering
+    \includegraphics[width=0.7\textwidth]{images/to-be}
+    \caption{Diagram Aktivitas Proses Audit Energi yang Akan Datang}
+    \label{gambar:proses-audit-yang-akan-datang}
+\end{figure}
+
+Berdasarkan Gambar~\ref{gambar:proses-audit-yang-akan-datang}, proses audit energi pada kondisi yang akan datang diawali dengan membuat proyek audit, yang berfungsi sebagai wadah untuk mendefinisikan ruang lingkup, periode audit, serta identitas bangunan yang diaudit. Tahap ini menggantikan pencatatan terpisah pada sistem manual dan menjadi dasar pengelolaan data audit secara terstruktur. Selanjutnya, pengumpulan dan pemasukan data audit dilakukan melalui perangkat lunak secara luring, sehingga auditor dapat melakukan pencatatan data lapangan tanpa bergantung pada ketersediaan jaringan.
+
+Data yang dimasukkan akan melalui proses validasi dan disimpan secara lokal di perangkat pengguna. Mekanisme ini memastikan bahwa data telah memenuhi aturan dasar sebelum dikirimkan ke sistem terpusat, serta mengurangi potensi kesalahan masukan yang umum terjadi pada proses berbasis \textit{spreadsheet}. Proses sinkronisasi data dilakukan ketika koneksi tersedia, di mana seluruh data lokal yang telah tervalidasi dikirim ke \textit{server} pusat. Pendekatan ini memungkinkan integrasi data secara bertahap tanpa mengganggu aktivitas audit lapangan.
+
+Pada sisi \textit{server}, sistem menjalankan perhitungan indikator kinerja energi dan mekanisme penilaian secara otomatis dan terstandar. Pemusatan proses perhitungan ini memastikan konsistensi metode analisis antar-audit dan antarperiode waktu. Hasil perhitungan disajikan dalam bentuk \textit{dashboard} dan laporan otomatis yang dapat diakses oleh auditor dan pengelola gedung untuk mendukung proses evaluasi dan pengambilan keputusan. Seluruh hasil audit kemudian disimpan dalam basis data terpusat sebagai histori audit, sehingga memungkinkan evaluasi berkala, perbandingan antarperiode, serta analisis tren konsumsi energi secara berkelanjutan.
+
+\section{Perbandingan Kondisi Audit Energi Saat Ini dan Kondisi yang Akan Datang}
+Perbandingan antara kondisi proses audit energi saat ini (sebagaimana diuraikan pada Subbab~\ref{sec:analisis-kondisi-saat-ini}) dan kondisi yang akan datang disajikan pada Tabel~\ref{tbl:perbandinganasisdantobe} untuk menegaskan perubahan mendasar yang diusulkan melalui pengembangan perangkat lunak audit energi yang difokuskan pada aspek-aspek operasional.
+
+\input{tables/tabelperbandinganasisdantobe.tex}
+
+Berdasarkan Tabel~\ref{tbl:perbandinganasisdantobe}, kondisi yang akan datang menunjukkan pergeseran signifikan dari proses audit energi yang bersifat manual menuju sistem yang lebih terstruktur dan terintegrasi. Pengumpulan dan pemasukan data yang sebelumnya bergantung pada pencatatan manual dan \textit{spreadsheet} digantikan dengan mekanisme masukan terstandar yang mendukung operasi luring, sehingga meningkatkan konsistensi data dan mengurangi hambatan akibat keterbatasan konektivitas. Proses validasi awal dan perhitungan indikator dilakukan secara otomatis oleh sistem, yang membantu menekan potensi kesalahan perhitungan serta mempercepat tahapan analisis. Penyajian hasil audit dalam bentuk \textit{dashboard} dan laporan otomatis, serta penyimpanan histori audit secara terpusat, memberikan dukungan yang lebih baik untuk evaluasi berkala dan pengambilan keputusan berbasis data pada pengelolaan energi gedung.
+
+\section{Desain Arsitektur Sistem Perangkat Lunak Audit Energi}
+Desain arsitektur sistem disusun untuk menggambarkan alur interaksi antarkomponen utama dalam perangkat lunak audit energi, mulai dari pengguna hingga ke pengolahan data. Desain ini penting untuk memastikan bahwa struktur sistem yang diusulkan dapat mendukung kebutuhan fungsional yang telah dirumuskan. Hubungan antarkomponen juga dirancang untuk mencerminkan alur kerja yang terjadi selama proses audit energi. Alur interaksi antarkomponen ini diilustrasikan melalui diagram arsitektur sistem yang ditampilkan pada Gambar~\ref{gambar:arch}.
+
+\begin{figure}[h]
+    \centering
+    \includegraphics[width=0.25\textwidth]{images/arch}
+    \caption{Diagram Arsitektur Sistem Perangkat Lunak Audit Energi}
+    \label{gambar:arch}
+\end{figure}
+
+Diagram arsitektur sistem pada Gambar~\ref{gambar:arch} menampilkan komponen utama sistem, yaitu Pengguna, \textit{Website Frontend}, Flask \textit{Backend}, dan Firestore Firebase \textit{Database}. Pengguna berinteraksi dengan sistem melalui \textit{Website Frontend}, yang menyediakan antarmuka untuk pemasukan data audit, pemantauan hasil audit, serta akses ke fitur-fitur lainnya. \textit{Website Frontend} akan meneruskan permintaan (\textit{request}) ke Flask \textit{Backend} untuk diproses sesuai dengan logika bisnis yang telah dirancang. Flask \textit{Backend} bertanggung jawab untuk memproses logika aplikasi, melakukan perhitungan indikator kinerja energi, serta mengelola alur kerja audit secara keseluruhan. Data yang diproses oleh Flask \textit{Backend} disimpan dan dikelola dalam Firestore Firebase \textit{Database}, yang menyediakan penyimpanan terpusat untuk data audit, histori audit, serta hasil perhitungan. Dengan desain arsitektur ini, sistem audit energi dapat berjalan secara efisien dan mendukung kebutuhan fungsional yang telah dirumuskan pada tahap analisis kebutuhan sebelumnya.
+
+\section{Desain Fungsional Sistem Perangkat Lunak Audit Energi}
+Desain fungsional sistem disusun untuk menggambarkan bagaimana perangkat lunak penilaian yang diusulkan mendukung proses audit energi melalui fungsi-fungsi utama yang terstruktur. Pada tahap ini dilakukan identifikasi aktor yang terlibat serta perancangan interaksi antara aktor dan sistem dalam menjalankan proses audit energi. Pendefinisian aktor diperlukan untuk memperjelas peran, batasan akses, dan tanggung jawab masing-masing pihak, sehingga desain fungsional yang dihasilkan mencerminkan kebutuhan penggunaan sistem secara nyata. Definisi aktor yang terlibat dalam sistem audit energi disajikan pada Tabel~\ref{tbl:actor}.
+
+\input{tables/tabelaktor.tex}
+
+Berdasarkan definisi aktor pada Tabel~\ref{tbl:actor}, sistem audit energi melibatkan dua peran utama dengan tingkat interaksi yang berbeda, yaitu auditor energi dan pengelola gedung. Auditor energi berperan sebagai pengguna utama yang menginisiasi dan mengendalikan proses audit melalui pengelolaan proyek dan pemasukan data audit. Pengelola gedung berperan sebagai pengguna yang memanfaatkan keluaran sistem, khususnya untuk memantau hasil audit dalam bentuk \textit{dashboard} dan laporan sebagai dasar pengambilan keputusan operasional. Perbedaan peran dan akses ini diilustrasikan melalui diagram \textit{use case} yang ditampilkan pada Gambar~\ref{gambar:usecase}, yang menggambarkan cakupan fungsi sistem serta hubungan antara aktor dan fungsi-fungsi utama yang disediakan oleh perangkat lunak audit energi.
+
+\begin{figure}[h]
+    \centering
+    \includegraphics[width=0.95\textwidth]{images/usecase}
+    \caption{Diagram \textit{Use Case} Perangkat Lunak Audit Energi}
+    \label{gambar:usecase}
+\end{figure}
+
+Diagram \textit{use case} pada Gambar~\ref{gambar:usecase} menampilkan fungsi-fungsi utama yang disediakan oleh sistem audit energi beserta hubungan interaksinya dengan masing-masing aktor. Auditor energi berinteraksi dengan sistem untuk mengelola proyek audit, melakukan pemasukan data, serta mengakses hasil audit. Beberapa proses teknis, seperti validasi data, sinkronisasi data, serta perhitungan indikator kinerja energi dan penilaian, dimodelkan sebagai \textit{use case} yang di-\textit{include} dan dijalankan secara otomatis oleh sistem sebagai bagian dari alur internal, sehingga tidak memerlukan interaksi langsung dari aktor. Pengelola gedung hanya terhubung dengan fungsi pemantauan hasil audit melalui \textit{dashboard} dan laporan, sesuai dengan perannya sebagai pengguna keluaran sistem. Definisi dari setiap \textit{use case} yang ditampilkan dalam diagram \textit{use case}, termasuk deskripsi dan keterkaitannya dengan kebutuhan fungsional sistem dan aktornya, dijelaskan lebih lanjut pada Tabel~\ref{tbl:uc}.
+
+\input{tables/tabeluc.tex}
+
+Berdasarkan definisi \textit{use case} pada Tabel~\ref{tbl:uc}, dapat dilihat bahwa desain fungsional sistem audit energi ini diturunkan secara langsung dari kebutuhan fungsional yang telah dirumuskan pada tahap analisis kebutuhan. Setiap \textit{use case} merepresentasikan fungsi inti yang diperlukan untuk mendukung proses audit energi secara terstruktur, mulai dari pengelolaan proyek dan data audit hingga penyajian hasil dalam bentuk \textit{dashboard} dan laporan. Desain ini menegaskan peran sistem sebagai pendukung audit yang mengotomasi proses teknis dan perhitungan, sementara auditor tetap berperan dalam interpretasi hasil dan pengambilan keputusan. Dengan demikian, desain fungsional sistem ini menjadi dasar yang jelas dan terdefinisi untuk tahap perancangan detail dan implementasi perangkat lunak pada tahap selanjutnya.
+
+\section{Desain Data Sistem Perangkat Lunak Audit Energi}
+Desain data sistem disusun untuk menggambarkan struktur data yang digunakan dalam perangkat lunak audit energi, termasuk entitas utama, atributnya, serta hubungan antarentitas. Desain ini penting untuk memastikan bahwa data yang dikumpulkan, diproses, dan disimpan oleh sistem dapat dikelola secara efisien dan mendukung kebutuhan fungsional yang telah ditetapkan. Pada tahap ini dilakukan identifikasi entitas utama yang relevan dengan proses audit energi, seperti proyek audit, data audit, hasil perhitungan indikator, serta histori audit. Hubungan antarentitas juga dirancang untuk mencerminkan alur data yang terjadi selama proses audit, mulai dari masukan data hingga penyimpanan hasil audit. Hubungan antarentitas ini diilustrasikan melalui diagram entitas-relasi yang ditampilkan pada Gambar~\ref{gambar:er}.
+
+\begin{figure}[h]
+    \centering
+    \includegraphics[width=0.95\textwidth]{images/er}
+    \caption{Diagram Entitas-Relasi Perangkat Lunak Audit Energi}
+    \label{gambar:er}
+\end{figure}
+
+Diagram entitas-relasi pada Gambar~\ref{gambar:er} menampilkan struktur data utama yang digunakan dalam sistem audit energi serta hubungan antarentitas yang terlibat dalam proses pengelolaan data audit. Melalui diagram tersebut dapat dilihat bahwa sistem menyimpan informasi mengenai pengguna, proyek audit, objek gedung yang diaudit, data energi yang dikumpulkan selama proses audit, serta hasil perhitungan indikator dan penilaian yang dihasilkan oleh sistem. Selain itu, model data juga mencakup entitas yang berkaitan dengan kepatuhan terhadap standar audit energi, seperti standar, klausul standar, \textit{checklist} (daftar periksa) audit, dan bukti audit, yang mendukung proses dokumentasi audit secara lebih terstruktur. Definisi dari setiap entitas yang terdapat dalam diagram pada Gambar~\ref{gambar:er} dijelaskan lebih lanjut pada Tabel~\ref{tbl:entitas}.
+
+\input{tables/tabelentitas.tex}
+
+Berdasarkan definisi entitas pada Tabel~\ref{tbl:entitas}, model data sistem audit energi dirancang untuk mendukung seluruh proses utama yang telah diidentifikasi pada tahap analisis kebutuhan, mulai dari pengelolaan proyek audit, pengumpulan data energi, perhitungan indikator kinerja energi, hingga penyusunan laporan audit. Struktur relasi antarentitas memungkinkan sistem menyimpan data audit secara terorganisasi serta mendukung penelusuran histori audit pada periode yang berbeda. Dengan demikian, desain data ini menjadi dasar bagi implementasi basis data sistem audit energi sekaligus memastikan bahwa kebutuhan fungsional yang telah dirumuskan pada tahap sebelumnya dapat diakomodasi secara konsisten dalam pengelolaan data sistem.

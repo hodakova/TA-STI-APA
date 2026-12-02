@@ -1,0 +1,83 @@
+{
+   \newlength{\PanjangKolom}
+   \setlength{\PanjangKolom}{0.5cm}
+
+   \newcommand{\B}{\cellcolor[HTML]{83C6D9}}
+   \newcommand{\M}{\cellcolor[HTML]{FFD700}}
+
+   \keepXColumns{}
+   \begin{tabularx}{\textwidth}{|%
+      >{\raggedright\arraybackslash}X| %
+      >{\centering\arraybackslash}p{\PanjangKolom}| %
+      >{\centering\arraybackslash}p{\PanjangKolom}| %
+      >{\centering\arraybackslash}p{\PanjangKolom}| %
+      >{\centering\arraybackslash}p{\PanjangKolom}| %
+      >{\centering\arraybackslash}p{\PanjangKolom}| %
+      >{\centering\arraybackslash}p{\PanjangKolom}| %
+      >{\centering\arraybackslash}p{\PanjangKolom}| %
+      >{\centering\arraybackslash}p{\PanjangKolom}| %
+      >{\centering\arraybackslash}p{\PanjangKolom}| %
+   }
+      \caption{Linimasa Pengerjaan}\label{tbl:timeline} \\
+      \toprule
+      \textbf{Kegiatan} & %
+      \textbf{\scriptsize Nov} & %
+      \textbf{\scriptsize Des} & %
+      \textbf{\scriptsize Jan} & %
+      \textbf{\scriptsize Feb} & %
+      \textbf{\scriptsize Mar} & %
+      \textbf{\scriptsize Apr} & %
+      \textbf{\scriptsize Mei} & %
+      \textbf{\scriptsize Jun} & %
+      \textbf{\scriptsize Jul} \\
+      \hline
+      \midrule
+      \endfirsthead
+
+      \caption{Linimasa Pengerjaan (lanjutan)} \\
+      \toprule
+      \textbf{Kegiatan} & %
+      \textbf{\scriptsize Nov} & %
+      \textbf{\scriptsize Des} & %
+      \textbf{\scriptsize Jan} & %
+      \textbf{\scriptsize Feb} & %
+      \textbf{\scriptsize Mar} & %
+      \textbf{\scriptsize Apr} & %
+      \textbf{\scriptsize Mei} & %
+      \textbf{\scriptsize Jun} & %
+      \textbf{\scriptsize Jul} \\
+      \midrule
+      \endhead
+
+      \midrule
+      \multicolumn{9}{l}{\textit{Bersambung ke halaman berikutnya}} \\
+      %\bottomrule
+      \endfoot
+
+      \bottomrule
+      \endlastfoot
+
+      % === Table Data ===
+      Studi Awal dan Perumusan Topik &
+      \B & \B & \B & \B & \B &    &    &    &    \\
+      \hline
+      Studi Literatur &
+      \B & \B & \B & \B & \B &    &    &    &    \\
+      \hline
+      Analisis Kondisi dan Kebutuhan Sistem &
+         & \B & \B & \B & \B &    &    &    &    \\
+      \hline
+      Desain Sistem &
+         & \B & \B & \B & \B & \M &    &    &    \\
+      \hline
+      Implementasi Sistem &
+         &    &    &    &    & \M & \M & \M &    \\
+      \hline
+      Pengujian dan Evaluasi Sistem &
+         &    &    &    &    &    &    & \M & \M \\
+      \hline
+      Penyempurnaan dan Dokumentasi Akhir &
+         &    &    &    &    &    &    &    & \M \\
+      \hline
+   \end{tabularx}
+}

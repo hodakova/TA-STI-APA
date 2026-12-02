@@ -1,228 +1,338 @@
+    % ==========================================
+% BAB II STUDI LITERATUR
+% ==========================================
 \cleardoublepage % memastikan bab baru dimulai di halaman ganjil (kanan)
 \chapter{STUDI LITERATUR}
 \label{chap:studiliteratur}
-\section{Tentang Studi Literatur}
-Studi literatur biasanya berisi tentang tinjauan pustaka, landasan teori, dan penelitian-penelitian terdahulu yang relevan dengan topik tugas akhir yang dikerjakan.
-Dalam subbab ini, penulis diharapkan dapat menjelaskan:
+% \section{Tentang Studi Literatur}
+% Studi literatur biasanya berisi tentang tinjauan pustaka, landasan teori, dan penelitian-penelitian terdahulu yang relevan dengan topik tugas akhir yang dikerjakan.
+% Dalam subbab ini, penulis diharapkan dapat menjelaskan:
+% \begin{enumerate}
+%   \item Landasan teori yang diperoleh dari literatur yang akan digunakan untuk menyelesaikan persoalan TA;
+%   \item Pengetahuan tentang kasus yang akan dikaji; dan
+%   \item Penelitian atau solusi terkait untuk mengetahui posisi persoalan dan berbagai solusi yang memungkinkan untuk diterapkan berdasarkan hasil studi literatur ini.
+% \end{enumerate}
+% Jadi, studi literatur ini bukan sekadar rangkuman dari berbagai sumber referensi, tetapi harus diolah dan disajikan secara sistematis sehingga dapat memberikan gambaran yang jelas tentang landasan teori dan penelitian-penelitian terdahulu yang relevan dengan topik tugas akhir.
+
+% Penulisan studi literatur yang baik dimulai dari penjelasan tentang kasus yang akan dikaji, kemudian diikuti dengan penjelasan tentang teori-teori yang relevan, dan diakhiri dengan tinjauan terhadap penelitian-penelitian terdahulu yang berkaitan dengan topik tugas akhir.
+% Misalnya, jika topik tugas akhir adalah tentang masalah klasifikasi biji kopi berdasarkan citra kopi, 
+% penulis dapat memulai dengan menjelaskan terlebih dahulu tentang karakteristik biji kopi, masalah dalam melakukan klasifikasi biji kopi, 
+% kemudian menjelaskan tentang berbagai metode berbasis komputer yang dapat digunakan untuk mengklasifikasikan biji kopi berdasarkan citranya, 
+% metode terbaik yang memungkinkan untuk diterapkan, teori-teori dasar tentang metode tersebut, dan diakhiri dengan tinjauan terhadap penelitian-penelitian terdahulu yang menggunakan metode untuk klasifikasi citra.
+
+% Dalam studi literatur, biasanya banyak penjelasan tentang teori-teori yang disertai dengan rumus atau persamaan matematika, gambar, tabel, algoritma, pseudocode, atau kode program.
+% Oleh karena itu, pada subbab berikut akan dijelaskan beberapa hal teknis terkait format penulisan dokumen tugas akhir.
+
+% \section{Format Penulisan Gambar, Tabel, Rumus, dan Kode Program}
+% Berikut adalah beberapa contoh penulisan gambar, tabel, rumus, dan kode program yang sesuai dengan format penulisan tugas akhir.
+% \subsection{Penulisan Gambar}
+% Contoh gambar dapat dilihat pada Gambar \ref{fig:jaringan} dan Gambar \ref{fig:jaringan2}.
+% Secara vertikal, gambar biasanya diletakkan di bagian atas halaman (\textit{top}) atau di bagian bawah halaman (\textit{bottom}).
+% Gambar tidak harus diletakkan tepat di tempat gambar tersebut disebutkan pertama kali dalam teks,
+% tetapi dapat diletakkan di halaman berikutnya jika tidak muat di halaman yang sama. Pada contoh ini, kedua gambar diletakkan di bagian atas halaman 
+% menggunakan opsi \texttt{[t]} pada lingkungan \texttt{figure}, namun pada halaman yang berbeda, meskipun disebutkan di halaman yang sama akibat ruang yang terbatas. 
+
+% Penyebutan judul gambar dalam teks menggunakan perintah \texttt{ref}, misalnya Gambar \texttt{\\ref\{fig:jaringan\}}.
+% Gunakan huruf kapital pada kata "Gambar" saat menyebutkan gambar dalam teks.
+
+% \begin{figure}[t] % pilihan opsi yang disarankan: t = top, b = bottom, h = here
+%   \caption{Contoh peletakan gambar di bagian atas halaman} 
+% 	\label{fig:jaringan}
+%     	\includegraphics[width=0.7\textwidth]{images/gambar1.png}
+% \end{figure}
+
+% Gambar, grafik, atau ilustrasi harus memiliki keterangan atau judul (\textit{caption}) yang menjelaskan isi gambar tersebut. 
+% Secara horisontal, gambar dan judulnya diposisikan di tengah. Nomor gambar tidak diakhiri tanda baca.
+% Judul gambar diletakkan di bawah gambar dan ditulis dengan huruf kecil kecuali huruf pertama pada kalimat judul. 
+% Kalimat judul yang panjang dapat ditulis dalam beberapa baris seperti pada Gambar \ref{fig:jaringan2}.
+
+% Ukuran gambar yang ditampilkan dapat diatur dengan mengubah nilai \textit{width} dalam sintaks \textit{includegraphics}. 
+% Gambar \ref{fig:jaringan} memiliki lebar 70\% dari lebar teks, sedangkan Gambar \ref{fig:jaringan2} memiliki lebar 90\% dari lebar teks.
+
+
+% \begin{figure}[t] 
+%   \caption{Contoh peletakan gambar dengan judul yang panjang sehingga ditulis dalam beberapa baris} 
+% 	\label{fig:jaringan2}
+%     	\includegraphics[width=0.9\textwidth]{images/gambar1.png}
+% \end{figure}
+
+% Pastikan gambar yang digunakan memiliki resolusi yang cukup tinggi agar tidak pecah atau buram saat dicetak. 
+% Gambar umumnya tidak tajam dan tulisan tidak jelas atau kabur jika gambar tersebut:
+% \begin{enumerate}[a.]
+%   \item diperoleh dari hasil cropping pada suatu halaman buku atau situs web;
+%   \item hasil pembesaran gambar yang gambar aslinya sebenarnya berukuran kecil; atau
+%   \item disimpan dalam resolusi kecil
+% \end{enumerate}
+% Ketidakjelasan gambar ini dapat dilihat pada garis-garis diagram yang tidak tegas dan tulisan-tulisan dalam gambar yang tampak kabur dan kurang jelas terbaca.
+
+% Untuk mendapatkan gambar yang tidak kabur (\textit{blur}), langkah-langkah berikut dapat digunakan:
+% \begin{enumerate}[(a)]
+% \item Hindari \textit{screenshot}. Gambar yang didapat di suatu pustaka atau referensi sebaiknya digambar ulang (tidak perlu sama persis), misalnya menggunakan PowerPoint, Canva, Figma, draw.io, atau yang lainnya.
+% \item Jika diagram atau ilustrasi digambar menggunakan draw.io, saat gambar disimpan ke format PNG atau JPG (\textit{export as}), lakukan \textit{zoom} ke minimal 300\% (\textit{the default value is} 100\%). 
+% \item Jika diagram digambar dengan menggunakan \texttt{PowerPoint} atau aplikasi yang mengolah gambar vektor lainnya, gambar dapat langsung disimpan asalkan resolusinya tinggi.
+% \end{enumerate}
+
+% \subsection{Penulisan Tabel}
+% Format penulisan tabel hampir sama dengan format penulisan gambar. Bedanya adalah judul tabel diletakkan di atas tabel, bukan di bawah tabel seperti pada gambar.
+% Ada tabel yang bisa dimuat dalam satu halaman (tabel pendek) dan ada tabel panjang yang yang tidak muat dalam satu halaman. Kedua jenis tabel tersebut disusun dengan cara yang berbeda.
+% Jika tabel sangat panjang, gunakan paket \textit{longtable} untuk membuat tabel yang dapat terpotong ke halaman berikutnya.
+% Namun, jika tabel dapat dimuat dalam satu halaman, gunakan lingkungan \textit{table} biasa, tidak menggunakan \textit{longtable}.
+% Usahakan tabel dapat ditulis dalam satu halaman, tidak terpotong ke halaman berikutnya, jika memungkinkan.
+
+% \subsubsection{Penulisan Tabel Pendek}
+% Contoh tabel pendek dapat dilihat pada Tabel \ref{tab:tabel1}, \ref{tab:tabel2}, dan \ref{tab:tabel3}. 
+% Pada kedua table ini, tabel dan judulnya diposisikan di tengah secara horisontal dan 
+% judul tabel diletakkan di atas tabel. Secara vertikal, tabel sebaiknya diletakkan di bagian atas atau bawah halaman.
+
+% Penyebutan judul tabel dalam teks menggunakan perintah \texttt{ref}, misalnya Tabel \ref{tab:tabel1}.
+% Gunakan huruf kapital pada kata "Tabel" saat menyebutkan tabel dalam teks.
+
+% Tabel \ref{tab:tabel1} menggunakan paket \textit{tabularx} untuk mengatur lebar kolom secara fleksibel. 
+% Selain itu, tabel ini juga menggunakan \textit{threeparttable} untuk menambahkan catatan kaki pada tabel 
+% dan opsi \texttt{X} agar lebar kolom fleksibel menyesuaikan lebar tabel.
+% Catatan kaki pada tabel ini menggunakan perintah \texttt{tablenotes} yang disediakan oleh paket \textit{threeparttable}.
+% Catatan kaki pada tabel ini menggunakan perintah \texttt{\textbackslash footnotemark} dan \texttt{\textbackslash footnotetext} untuk menambahkan catatan kaki pada tabel.
+
+% Tabel \ref{tab:tabel2} menggunakan format standar \texttt{| l | c | r |}. 
+% Tabel \ref{tab:tabel3} menggunakan lebar kolom tetap (\textit{fixed width}) menggunakan \texttt{p\{width\}}.
+
+% \begin{table} 
+%   \centering
+%     \begin{threeparttable}[t] % threeparttable agar bisa menambahkan catatan kaki pada tabel
+%     \caption{Contoh tabel yang menggunakan \texttt{tabularx} untuk mengatur lebar kolom secara fleksibel. Selain itu, tabel ini juga menggunakan \texttt{threeparttable} untuk menambahkan catatan kaki pada tabel dan opsi \texttt{X} agar lebar kolom fleksibel menyesuaikan lebar tabel.}
+%     \label{tab:tabel1}
+%     \begin{tabularx}{0.6\textwidth}{| c | X| l | r @{}|} % @{} removes extra space at edges, X makes the column flexible width
+% 	    \hline
+% 	    No & Nama 	& Satuan 		& Harga \\
+% 	    \hline
+% 	    1 & Buku 	& Exemplar	& 25000 \\
+% 	    2 & Komputer	& Unit		& 2500000 \\
+% 	    3 & Pensil	& Buah		& 118900 \\
+% 	    \hline
+% 	  \end{tabularx} 
+%     \begin{tablenotes}
+%       \footnotesize
+%       \item \footnotemark[1]Tabel harga berdasarkan data tahun 2023.
+%       \item \footnotemark[2]Sumber: \url{https://www.example.com}
+%     \end{tablenotes}
+%   \end{threeparttable}
+% \end{table}
+
+
+
+
+% \begin{table}[t] % pilihan opsi yang disarankan: t = top, b = bottom, h = here
+%   \caption{Tabel yang menggunakan format standar \texttt{| l | c | r |}}
+%   \label{tab:tabel2}
+% 	\begin{tabular}{ | l | c | r | }
+% 	\hline
+% 	Nama 	& Satuan 		& Harga \\
+% 	\hline
+% 	Buku 	& Exemplar	& 25000 \\
+% 	Komputer	& Unit		& 2500000 \\
+% 	Pensil	& Buah		& 118900 \\
+% 	\hline
+% 	\end{tabular}
+% \end{table}
+
+
+% \begin{table}[t] % pilihan opsi yang disarankan: t = top, b = bottom, h = here
+%   \centering
+%   \caption{Tabel yang lebar kolomnya dibuat tetap}
+%   \label{tbl:tabel3}
+% 	\begin{tabular}{  p{0.2\textwidth} | p{0.2\textwidth} | p{0.2\textwidth}  }
+% 	\hline
+% 	\textbf{Nama} 	& \textbf{Satuan} 		& \textbf{Harga} \\
+% 	\hline
+% 	Buku 	& Exemplar	& 25000 \\
+% 	\emph{Komputer}	& Unit		& 2500000 \\
+% 	Pensil	& Buah		& 118900 \\
+% 	\hline
+% 	\end{tabular}
+% \end{table}
+
+% % -- Example of importing table from external file --
+% \subsubsection{Mengimpor Tabel dari Berkas Eksternal}
+
+% Untuk kerapian penulisan, tabel tidak harus ditulis di dokumen utama. Sebagai contoh, Tabel \ref{tab:tabel4} diimpor dari berkas eksternal \texttt{table/tabel1.tex} menggunakan perintah \texttt{input}. 
+% Dengan demikian, jika tabel tersebut perlu diubah, cukup mengubah pada berkas eksternal tersebut tanpa perlu mengubah pada berkas dokumen utama ini.
+
+% \input tables/tabel1.tex
+
+
+% % -- Example of long table --
+% \subsubsection{Tabel yang Sangat Panjang}
+% Jika tabel terlalu panjang sehingga tidak muat dalam satu halaman, gunakan paket 
+% \textit{longtable} untuk membuat tabel yang dapat terpotong ke halaman berikutnya, 
+% seperti pada Tabel \ref{tab:long}. 
+
+% \input tables/longtable1.tex
+
+% \subsection{Penulisan Rumus atau Persamaan Matematika Menggunakan {\LaTeX} dan Penomorannya}
+% Contoh rumus matematika dapat ditulis seperti pada Persamaan \ref{eq:contoh1} di bawah ini. 
+% Penomoran persamaan diletakkan di sebelah kanan, dan rumus ditulis dalam mode \textit{display math}.
+% \begin{equation}
+% E = mc^2
+% \label{eq:contoh1}
+% \end{equation}
+% \eqcaption{Persamaan Pertama}
+
+% Contoh lain penulisan rumus matematika yang lebih kompleks dapat ditulis seperti pada Persamaan \ref{eq:rumus2}.
+
+% \begin{align}
+% f(x) &= ax^2 + bx + c \\
+% f'(x) &= \frac{d}{dx}(ax^2 + bx + c) \notag \\ % tidak menampilkan nomor pada baris ini
+%       &= 2ax + b \label{eq:rumus2}
+% \end{align}
+% \eqcaption{Persamaan Kedua}
+
+% Jika rumus terlalu panjang untuk ditulis dalam satu baris, gunakan lingkungan \textit{multline} seperti pada Persamaan \ref{eq:rumus3} di bawah ini.
+% \begin{multline} 
+% y = a_0 + a_1x + a_2x^2 + a_3x^3 + a_4x^4 + a_5x^5 + a_6x^6 + a_7x^7 \\
+%     + a_8x^8 + a_9x^9 + a_{10}x^{10} \label{eq:rumus3}
+% \end{multline}
+% \eqcaption{Persamaan Ketiga}
+
+% Jika ada penurunan rumus yang terdiri dari beberapa baris, namun tidak memerlukan penomoran pada setiap baris, gunakan lingkungan \textit{align*}, misalnya:
+
+% \begin{align*} 
+% S &= \sum_{i=1}^{n} i^2 \\
+%   &= 1^2 + 2^2 + 3^2 + \cdots + n^2 \\
+%   &= \frac{n(n + 1)(2n + 1)}{6}
+% \intertext{Contoh lainnya adalah rumus untuk mencari nilai rata-rata fungsi $f(x)$ pada interval $[p, q]$:}
+% \bar{f} &= \frac{1}{q - p} \int_{p}^{q} f(x) \, dx \\
+%         &= \frac{1}{q - p} \int_{p}^{q} (ax^2 + bx + c) \, dx \\
+%         &= \frac{1}{q - p} \left[ \frac{a}{3}x^3 + \frac{b}{2}x^2 + cx \right]_p^q \\
+%         &= \frac{a(q^3 - p^3)}{3(q - p)} + \frac{b(q^2 - p^2)}{2(q - p)} + c \label{eq:rumus4}
+% \end{align*}
+
+
+
+% \subsection{Penulisan Kode Program, \textit{Script} atau \textit{Pseudocode}}
+% Contoh penulisan kode program, \textit{script}, atau \textit{pseudocode} dapat dilihat seperti pada \textit{listing} \ref{lst:binary_iter}. 
+% Gunakan paket \textit{listings} untuk menulis \textit{source code} dalam bahasa pemrograman tertentu. 
+% Kode seperti ini disebut dengan istilah \textit{listing}. 
+% Kode program, \textit{script}, atau \textit{pseudocode} yang relatif pendek dapat ditulis di dalam
+% dokumen utama. Namun, jika kode programnya sangat panjang, sebaiknya ditulis di berkas terpisah dan diletakkan di lampiran.
+
+% \subsection{Penulisan Algoritma}
+% Contoh penulisan algoritma dapat dilihat pada Algoritma \ref{alg:binary-search}. Ada beberapa paket yang dapat digunakan untuk menulis algoritma,
+% misalnya \textit{algorithm2e}, \textit{algorithmic}, dan \textit{algpseudocode}. 
+% Pada contoh ini digunakan paket \textit{algorithmic} untuk menulis algoritma. Setiap paket memiliki sintaks yang berbeda-beda.
+% Oleh karena itu, pelajari dokumentasi paket yang digunakan untuk menulis algoritma.
+
+
+% \input{listings/binary-search-python.tex}
+
+
+% \input{algorithms/binary-search-alg.tex}
+
+\section{Sistem Kelistrikan Gedung}
+Sistem kelistrikan gedung merupakan rangkaian komponen dan instalasi yang berfungsi untuk menyalurkan energi listrik dari sumber ke berbagai beban di dalam bangunan secara aman, andal, dan efisien. Komponen utama yang mempengaruhi performa energi meliputi panel distribusi utama, panel distribusi per lantai atau subpanel, jaringan kabel dan penghantar, sistem proteksi, sistem pembumian, serta peralatan pemanfaat energi seperti sistem penerangan, sistem pemanas dan pendingin udara, motor listrik, dan peralatan khusus. Pada bangunan gedung publik dan kampus, konsumsi energi listrik umumnya didominasi oleh sistem tata udara (\textit{HVAC}), diikuti oleh sistem pencahayaan serta peralatan kantor dan elektronik \cite{ortizpena2025electricity}. Keberadaan sistem pengukuran menjadi elemen krusial, baik berupa meter energi utama maupun \textit{submetering} pada zona atau peralatan tertentu, karena kualitas dan granularitas data sangat mempengaruhi akurasi analisis \cite{hamdani2017audit}.
+
+Kualitas daya listrik turut berpengaruh terhadap efisiensi konsumsi energi dan keandalan sistem. Ketidakseimbangan fasa dan faktor daya yang rendah dapat meningkatkan rugi-rugi energi, mempercepat degradasi peralatan, dan memicu gangguan operasional. Beban induktif seperti motor dan ballast serta beban nonlinier seperti inverter dan peralatan elektronik daya merupakan sumber utama permasalahan kualitas daya apabila tidak dikelola dengan baik \cite{hamdani2017audit,alvarez2025evaluation}. Di Indonesia, ketentuan tarif tenaga listrik melalui Peraturan Menteri ESDM Nomor 7 Tahun 2024 menetapkan bahwa pemakaian tenaga listrik dengan faktor daya ($\cos \varphi$) rata-rata bulanan kurang dari 0,85---yang secara matematis setara dengan batas rasio daya reaktif terhadap daya aktif sebesar $\tan \varphi \approx 0{,}62$---dikenai biaya kelebihan pemakaian daya reaktif ($\mathrm{kVARh}$) \cite{permenesdm2024_7}. Oleh karena itu, nilai $\cos \varphi = 0{,}85$ digunakan sebagai ambang batas bawaan dalam evaluasi kualitas daya pada sistem audit energi yang dikembangkan. Studi lapangan yang memanfaatkan \textit{power meter} dan \textit{power quality analyzer} menunjukkan bahwa ketersediaan data primer memungkinkan identifikasi yang lebih akurat terhadap pemborosan energi dan anomali operasional sistem kelistrikan \cite{hamdani2017audit,alvarez2025evaluation}.
+
+Karakteristik konsumsi energi pada bangunan gedung dipengaruhi oleh pola operasional, jenis aktivitas, jumlah dan perilaku penghuni, serta konfigurasi sistem pemanfaat energi yang digunakan \cite{alvarez2025evaluation,elhafez2026time}. Beban listrik pada bangunan umumnya bersifat dinamis dan mengalami perubahan berdasarkan waktu penggunaan, kondisi lingkungan, serta tingkat pemakaian fasilitas. Dalam analisis kelistrikan gedung, perbandingan antara beban puncak aktual terhadap total daya terpasang dikenal sebagai faktor kebutuhan (\textit{demand factor}), yang nilainya umumnya lebih kecil dari satu karena tidak seluruh peralatan beroperasi secara bersamaan pada kapasitas penuhnya \cite{soyler2022electricity}. Sementara itu, faktor keserempakan (\textit{coincidence factor} atau \textit{diversity factor}) merepresentasikan rasio beban puncak gabungan terhadap jumlah beban puncak masing-masing kelompok beban untuk memperkirakan kebutuhan daya maksimum dan kecukupan kapasitas pasokan listrik gedung \cite{soyler2022electricity}. Oleh karena itu, evaluasi sistem kelistrikan tidak cukup dilakukan berdasarkan kapasitas terpasang atau data konsumsi total saja, tetapi juga memerlukan pemahaman terhadap pola penggunaan energi dan distribusi beban pada subsistem yang relevan untuk memperoleh gambaran kinerja energi secara lebih representatif \cite{hamdani2017audit,winarto2019audit,soyler2022electricity}.
+
+Audit energi pada Gedung Pusat Pengembangan Sumber Daya Manusia (PPSDM) Migas memperlihatkan bahwa sistem tata udara dan pencahayaan menjadi kontributor dominan konsumsi energi listrik, sehingga kedua subsistem tersebut menjadi fokus utama pengukuran dan analisis. Penelitian tersebut mendeskripsikan proses pengumpulan data lapangan yang mencakup pencatatan durasi operasi peralatan, pengukuran beban puncak, serta analisis pola penggunaan energi harian. Pola penggunaan energi ini digunakan untuk mengidentifikasi karakteristik konsumsi listrik dan peluang konservasi energi yang paling signifikan \cite{winarto2019audit}. Temuan ini mengindikasikan bahwa sistem kelistrikan gedung tidak hanya perlu dipahami dari sisi komponen fisik, tetapi juga dari sisi data operasional yang dihasilkan.
+
+Selain karakteristik fisik dan operasional sistem kelistrikan, proses pengumpulan dan pencatatan data kelistrikan juga mempengaruhi kualitas evaluasi sistem. Implementasi audit energi berbasis antarmuka grafis menunjukkan bahwa penyajian data konsumsi dan parameter kelistrikan dalam format terstruktur dapat membantu auditor memahami kondisi sistem secara lebih konsisten dibandingkan pencatatan manual. Sistem audit IKE berbasis GUI yang dikembangkan menunjukkan bahwa representasi data yang sistematis mampu mereplikasi perhitungan manual dengan tingkat akurasi yang sama, serta mengurangi potensi kesalahan akibat pemasukan data yang tidak konsisten \cite{fitri2022sistem}. Hal ini menegaskan bahwa karakteristik sistem kelistrikan gedung perlu dipahami tidak hanya dari sisi komponen dan beban, tetapi juga dari sisi bagaimana data operasionalnya dicatat, disimpan, dan dipresentasikan.
+
+\section{Audit Energi pada Bangunan Gedung}
+Audit energi pada bangunan gedung merupakan proses evaluasi sistematis terhadap penggunaan energi yang bertujuan untuk mendokumentasikan pola pemakaian energi, mengidentifikasi pemborosan, serta menyusun rekomendasi perbaikan berbasis indikator energi. Penerapan pemantauan dan manajemen beban yang terstruktur terbukti berperan penting dalam menekan pemborosan konsumsi listrik pada bangunan publik maupun gedung pendidikan \cite{ortizpena2025electricity}. Proses audit umumnya mencakup penentuan ruang lingkup, pengumpulan data historis dan data lapangan, inventarisasi peralatan, pengukuran parameter energi, analisis profil dan beban puncak listrik, perhitungan indikator kinerja energi, serta penyusunan laporan hasil audit \cite{putra2025evaluasi,alvarez2025evaluation}.
+
+Pelaksanaan audit energi dapat dibedakan berdasarkan tingkat kedalaman analisis dan tujuan penggunaannya, yaitu audit cepat, audit awal, dan audit rinci (audit investasi). Audit cepat dilakukan untuk memperoleh gambaran umum kondisi konsumsi energi dan mengidentifikasi peluang penghematan yang dapat diterapkan secara langsung tanpa pengukuran yang kompleks. Audit ini umumnya memanfaatkan data historis seperti tagihan energi, observasi lapangan, dan inspeksi visual dengan kebutuhan waktu dan sumber daya yang relatif rendah. Audit awal dilakukan dengan tingkat analisis yang lebih rinci melalui pengumpulan data operasional dan pengukuran parameter utama sistem energi. Pada tahap ini dilakukan evaluasi pola penggunaan energi, perhitungan indikator kinerja energi, identifikasi area yang berpotensi mengalami pemborosan, serta penyusunan rekomendasi perbaikan awal. Audit awal bertujuan menghasilkan dasar pengambilan keputusan yang lebih terukur dibandingkan audit cepat, namun belum mencakup kajian ekonomi secara mendalam. Audit rinci atau audit investasi merupakan tingkat audit dengan kedalaman analisis tertinggi. Audit ini melibatkan pengukuran yang lebih komprehensif, analisis teknis dan ekonomi, simulasi atau pemodelan apabila diperlukan, serta evaluasi kelayakan implementasi rekomendasi melalui perhitungan biaya investasi dan periode pengembalian. Audit rinci umumnya digunakan sebagai dasar pelaksanaan program konservasi energi atau keputusan investasi pada bangunan gedung. Perbedaan tingkat audit tersebut berimplikasi pada kebutuhan data, metode pengukuran, kompleksitas analisis, serta tingkat dokumentasi yang diperlukan dalam pelaksanaan audit energi \cite{putra2025evaluasi}. Secara umum, pelaksanaan audit energi pada penelitian ini mengikuti tahapan yang meliputi penentuan ruang lingkup audit, pemasukan data, pengukuran parameter energi, pengolahan dan analisis data, perhitungan indikator kinerja energi, identifikasi potensi pemborosan, serta penyusunan rekomendasi perbaikan dan pelaporan hasil audit. Tahapan tersebut digunakan sebagai dasar dalam perancangan alur kerja perangkat lunak yang dikembangkan.
+
+Agar hasil audit energi konsisten dan dapat dibandingkan, pelaksanaannya perlu mengacu pada pedoman dan standar yang berlaku. ISO 50001 menyediakan kerangka sistem manajemen energi yang mendorong organisasi untuk menetapkan kebijakan, sasaran, dan mekanisme perbaikan berkelanjutan. ISO 50002 memberikan panduan teknis mengenai metodologi audit energi, termasuk penentuan ruang lingkup, metode pengumpulan data, teknik pengukuran, serta struktur pelaporan. Pada tingkat nasional, SNI 03-6196-2000 mengatur prosedur audit energi pada bangunan gedung dan mendefinisikan indikator utama berupa intensitas konsumsi energi per satuan luas bangunan beserta klasifikasi tingkat efisiensinya \cite{iso2018_50001,iso2014_50002,sni2000_036196}. Dalam penelitian ini, standar tidak digunakan untuk melakukan sertifikasi kepatuhan formal, melainkan sebagai acuan dalam perancangan proses audit, struktur dokumentasi, indikator kinerja energi, dan penyajian laporan hasil audit. ISO 50001 digunakan sebagai acuan kerangka manajemen energi, ISO 50002 digunakan sebagai pedoman metodologi audit energi, sedangkan SNI 03-6196-2000 digunakan sebagai dasar perhitungan dan interpretasi indikator Intensitas Konsumsi Energi (IKE).
+
+Standar-standar tersebut pada dasarnya tersusun atas klausul dan persyaratan yang terstruktur, yang masing-masing mendefinisikan aspek proses audit, pengelolaan energi, metode pengukuran, serta format dokumentasi yang harus dipenuhi. Dalam praktik audit, pemenuhan klausul tersebut umumnya dievaluasi melalui peninjauan dokumen, observasi lapangan, dan verifikasi data pengukuran. Dengan demikian, kepatuhan terhadap standar tidak hanya berkaitan dengan penggunaan indikator yang tepat, tetapi juga dengan kelengkapan dokumentasi, konsistensi tahapan audit, serta keterlacakan proses evaluasi yang dilakukan. Struktur klausul ini secara konseptual memungkinkan proses audit dimodelkan dalam bentuk evaluasi terstruktur berbasis daftar periksa terhadap setiap persyaratan yang relevan.
+
+Kepatuhan terhadap standar umumnya diwujudkan melalui kesesuaian metode audit, indikator yang digunakan, serta struktur pelaporan hasil audit, meskipun tidak selalu dinyatakan dalam bentuk evaluasi kepatuhan formal. Studi audit energi berbasis pengukuran lapangan menunjukkan bahwa penerapan tahapan audit, pemilihan parameter energi, serta penggunaan indikator kinerja seperti intensitas konsumsi energi telah mengikuti kerangka audit energi yang direkomendasikan dalam standar, meskipun kepatuhan tersebut bersifat implisit \cite{hamdani2017audit,winarto2019audit}. Pendekatan ini menekankan bahwa kualitas audit lebih banyak ditentukan oleh konsistensi metode dan kejelasan dokumentasi dibandingkan dengan evaluasi kepatuhan berbasis daftar periksa semata.
+
+Pada penelitian yang mengintegrasikan perhitungan indikator kinerja secara lebih terstruktur, kepatuhan terhadap standar terlihat melalui penggunaan definisi indikator dan klasifikasi efisiensi yang mengacu pada pedoman nasional dan internasional. Sistem audit energi yang mengotomatisasi perhitungan intensitas konsumsi energi tetap mengandalkan rumus dan batas klasifikasi yang ditetapkan dalam standar, sehingga hasil yang diperoleh konsisten dengan praktik audit manual \cite{fitri2022sistem,putra2025evaluasi}. Hal ini menunjukkan bahwa peran utama standar dalam audit energi adalah sebagai acuan metodologis dan interpretatif, bukan sebagai mekanisme penilaian kepatuhan teknis yang kaku.
+
+Dengan demikian, kepatuhan dalam audit energi bangunan gedung dapat dipandang sebagai kesesuaian proses audit, indikator, serta dokumentasi hasil terhadap struktur klausul dan pedoman yang berlaku. Perspektif ini menunjukkan bahwa kepatuhan tidak hanya merupakan keluaran naratif dalam laporan, tetapi dapat direpresentasikan sebagai entitas evaluatif yang terukur dan terdokumentasi. Oleh karena itu, terdapat peluang untuk mengembangkan perangkat lunak audit energi yang tidak hanya mengotomatisasi perhitungan indikator kinerja energi, tetapi juga membantu auditor memetakan dan mendukung kesesuaian proses audit terhadap pedoman standar.
+
+Kepatuhan terhadap standar dan prosedur audit tidak hanya berdampak pada keseragaman metode, tetapi juga pada kualitas hasil audit yang dihasilkan. Studi empiris mengenai hubungan antara pemantauan, kepatuhan standar, dan mutu audit menunjukkan bahwa audit yang dilaksanakan dengan kerangka kerja yang jelas dan terdokumentasi menghasilkan temuan yang lebih andal serta mudah ditelusuri kembali. Kepatuhan terhadap standar meningkatkan konsistensi proses, mengurangi variasi penilaian antar-auditor, dan memperkuat kepercayaan terhadap hasil audit \cite{owusuafriyiea2024monitoring}. Temuan ini menguatkan pentingnya penggunaan kerangka audit energi berbasis standar dalam praktik audit bangunan gedung.
+
+Komponen sistem yang umumnya dianalisis dalam audit energi meliputi sistem penerangan, sistem pemanas dan pendingin udara, motor listrik, pompa, peralatan perkantoran, serta sistem pendukung seperti genset dan \textit{uninterruptible power supply}. Aspek pengukuran yang penting mencakup total konsumsi energi, beban puncak, pola beban listrik harian dan mingguan, serta faktor daya apabila relevan dengan permasalahan efisiensi. Penggunaan data primer dari meter energi dan \textit{submetering} memungkinkan analisis yang lebih akurat dibandingkan hanya mengandalkan data tagihan listrik \cite{hamdani2017audit}.
+
+Hasil audit energi sering digunakan untuk menentukan prioritas tindakan penghematan atau Peluang Hemat Energi (PHE). Dalam praktiknya, rekomendasi PHE dapat diklasifikasikan ke dalam kategori tanpa biaya (\textit{no-cost}), berbiaya rendah (\textit{low-cost}), dan berbiaya tinggi (\textit{high-cost}) \cite{elhafez2026time}. Strategi penghematan berbasis waktu operasi (\textit{time-based energy conservation measures}), seperti pengaturan ulang jadwal operasional dan pengurangan pemakaian peralatan di luar jam aktif, terbukti efektif menekan konsumsi energi sekaligus memangkas beban puncak tanpa memerlukan investasi peralatan baru \cite{elhafez2026time}. Selain itu, penentuan prioritas rekomendasi dapat dilakukan melalui pemeringkatan berdasarkan perkiraan biaya dan dampak penghematan energi \cite{alvarez2025evaluation}, maupun metode pengambilan keputusan multikriteria untuk mengevaluasi alternatif intervensi berdasarkan kombinasi kriteria teknis, ekonomi, dan operasional \cite{putra2025evaluasi}. Oleh karena itu, perangkat lunak pendukung audit energi perlu dirancang untuk merepresentasikan alur kerja audit secara terstruktur, menyediakan modul akuisisi data, perhitungan indikator kinerja, mekanisme prioritisasi, serta penyajian laporan yang sesuai dengan format standar \cite{hermawan2022perencanaan}.
+
+Audit energi juga dapat dipandang sebagai proses pengambilan keputusan yang terbantu oleh sistem. Kajian mengenai sistem pendukung audit menunjukkan bahwa perangkat lunak audit dapat dirancang dengan tingkat restriktivitas yang berbeda, mulai dari penyediaan daftar periksa hingga pengarahan alur audit dan rekomendasi otomatis. Sistem yang terstruktur mampu meningkatkan efisiensi, konsistensi, serta keterlacakan proses audit, selama tetap memberikan ruang fleksibilitas bagi auditor untuk melakukan penilaian profesional terhadap kondisi spesifik di lapangan \cite{dowling2007audit}. Perspektif ini relevan untuk audit energi gedung, di mana perangkat lunak berperan sebagai alat bantu keputusan yang mendukung, bukan menggantikan, peran auditor.
+
+Berdasarkan karakteristik audit energi dan kebutuhan sistem pendukung audit yang telah dibahas, penelitian ini difokuskan pada audit energi awal yang dilakukan secara periodik tahunan pada bangunan gedung. Audit tingkat awal dipilih karena mencakup pengumpulan data konsumsi energi, pengukuran parameter utama, analisis pola penggunaan energi, serta identifikasi potensi pemborosan energi tanpa memerlukan analisis teknis dan ekonomi secara mendalam. Hasil audit pada penelitian ini digunakan sebagai dasar identifikasi peluang perbaikan dan bukan sebagai dasar keputusan investasi energi. Proses audit dalam penelitian ini dibatasi pada:
 \begin{enumerate}
-  \item Landasan teori yang diperoleh dari literatur yang akan digunakan untuk menyelesaikan persoalan TA;
-  \item Pengetahuan tentang kasus yang akan dikaji; dan
-  \item Penelitian atau solusi terkait untuk mengetahui posisi persoalan dan berbagai solusi yang memungkinkan untuk diterapkan berdasarkan hasil studi literatur ini.
-\end{enumerate}
-Jadi, studi literatur ini bukan sekadar rangkuman dari berbagai sumber referensi, tetapi harus diolah dan disajikan secara sistematis sehingga dapat memberikan gambaran yang jelas tentang landasan teori dan penelitian-penelitian terdahulu yang relevan dengan topik tugas akhir.
-
-Penulisan studi literatur yang baik dimulai dari penjelasan tentang kasus yang akan dikaji, kemudian diikuti dengan penjelasan tentang teori-teori yang relevan, dan diakhiri dengan tinjauan terhadap penelitian-penelitian terdahulu yang berkaitan dengan topik tugas akhir.
-Misalnya, jika topik tugas akhir adalah tentang masalah klasifikasi biji kopi berdasarkan citra kopi, 
-penulis dapat memulai dengan menjelaskan terlebih dahulu tentang karakteristik biji kopi, masalah dalam melakukan klasifikasi biji kopi, 
-kemudian menjelaskan tentang berbagai metode berbasis komputer yang dapat digunakan untuk mengklasifikasikan biji kopi berdasarkan citranya, 
-metode terbaik yang memungkinkan untuk diterapkan, teori-teori dasar tentang metode tersebut, dan diakhiri dengan tinjauan terhadap penelitian-penelitian terdahulu yang menggunakan metode untuk klasifikasi citra.
-
-Dalam studi literatur, biasanya banyak penjelasan tentang teori-teori yang disertai dengan rumus atau persamaan matematika, gambar, tabel, algoritma, pseudocode, atau kode program.
-Oleh karena itu, pada subbab berikut akan dijelaskan beberapa hal teknis terkait format penulisan dokumen tugas akhir.
-
-\section{Format Penulisan Gambar, Tabel, Rumus, dan Kode Program}
-Berikut adalah beberapa contoh penulisan gambar, tabel, rumus, dan kode program yang sesuai dengan format penulisan tugas akhir.
-\subsection{Penulisan Gambar}
-Contoh gambar dapat dilihat pada Gambar \ref{fig:jaringan} dan Gambar \ref{fig:jaringan2}.
-Secara vertikal, gambar biasanya diletakkan di bagian atas halaman (\textit{top}) atau di bagian bawah halaman (\textit{bottom}).
-Gambar tidak harus diletakkan tepat di tempat gambar tersebut disebutkan pertama kali dalam teks,
-tetapi dapat diletakkan di halaman berikutnya jika tidak muat di halaman yang sama. Pada contoh ini, kedua gambar diletakkan di bagian atas halaman 
-menggunakan opsi \texttt{[t]} pada lingkungan \texttt{figure}, namun pada halaman yang berbeda, meskipun disebutkan di halaman yang sama akibat ruang yang terbatas. 
-
-Penyebutan judul gambar dalam teks menggunakan perintah \texttt{ref}, misalnya Gambar \texttt{\\ref\{fig:jaringan\}}.
-Gunakan huruf kapital pada kata "Gambar" saat menyebutkan gambar dalam teks.
-
-\begin{figure}[t] % pilihan opsi yang disarankan: t = top, b = bottom, h = here
-  \caption{Contoh peletakan gambar di bagian atas halaman} 
-	\label{fig:jaringan}
-    	\includegraphics[width=0.7\textwidth]{images/gambar1.png}
-\end{figure}
-
-Gambar, grafik, atau ilustrasi harus memiliki keterangan atau judul (\textit{caption}) yang menjelaskan isi gambar tersebut. 
-Secara horisontal, gambar dan judulnya diposisikan di tengah. Nomor gambar tidak diakhiri tanda baca.
-Judul gambar diletakkan di bawah gambar dan ditulis dengan huruf kecil kecuali huruf pertama pada kalimat judul. 
-Kalimat judul yang panjang dapat ditulis dalam beberapa baris seperti pada Gambar \ref{fig:jaringan2}.
-
-Ukuran gambar yang ditampilkan dapat diatur dengan mengubah nilai \textit{width} dalam sintaks \textit{includegraphics}. 
-Gambar \ref{fig:jaringan} memiliki lebar 70\% dari lebar teks, sedangkan Gambar \ref{fig:jaringan2} memiliki lebar 90\% dari lebar teks.
-
-
-\begin{figure}[t] 
-  \caption{Contoh peletakan gambar dengan judul yang panjang sehingga ditulis dalam beberapa baris} 
-	\label{fig:jaringan2}
-    	\includegraphics[width=0.9\textwidth]{images/gambar1.png}
-\end{figure}
-
-Pastikan gambar yang digunakan memiliki resolusi yang cukup tinggi agar tidak pecah atau buram saat dicetak. 
-Gambar umumnya tidak tajam dan tulisan tidak jelas atau kabur jika gambar tersebut:
-\begin{enumerate}[a.]
-  \item diperoleh dari hasil cropping pada suatu halaman buku atau situs web;
-  \item hasil pembesaran gambar yang gambar aslinya sebenarnya berukuran kecil; atau
-  \item disimpan dalam resolusi kecil
-\end{enumerate}
-Ketidakjelasan gambar ini dapat dilihat pada garis-garis diagram yang tidak tegas dan tulisan-tulisan dalam gambar yang tampak kabur dan kurang jelas terbaca.
-
-Untuk mendapatkan gambar yang tidak kabur (\textit{blur}), langkah-langkah berikut dapat digunakan:
-\begin{enumerate}[(a)]
-\item Hindari \textit{screenshot}. Gambar yang didapat di suatu pustaka atau referensi sebaiknya digambar ulang (tidak perlu sama persis), misalnya menggunakan PowerPoint, Canva, Figma, draw.io, atau yang lainnya.
-\item Jika diagram atau ilustrasi digambar menggunakan draw.io, saat gambar disimpan ke format PNG atau JPG (\textit{export as}), lakukan \textit{zoom} ke minimal 300\% (\textit{the default value is} 100\%). 
-\item Jika diagram digambar dengan menggunakan \texttt{PowerPoint} atau aplikasi yang mengolah gambar vektor lainnya, gambar dapat langsung disimpan asalkan resolusinya tinggi.
+    \item dokumentasi pola penggunaan energi listrik;
+    \item identifikasi potensi pemborosan energi berdasarkan indikator kinerja energi;
+    \item rekomendasi perbaikan berbasis indikator energi.
 \end{enumerate}
 
-\subsection{Penulisan Tabel}
-Format penulisan tabel hampir sama dengan format penulisan gambar. Bedanya adalah judul tabel diletakkan di atas tabel, bukan di bawah tabel seperti pada gambar.
-Ada tabel yang bisa dimuat dalam satu halaman (tabel pendek) dan ada tabel panjang yang yang tidak muat dalam satu halaman. Kedua jenis tabel tersebut disusun dengan cara yang berbeda.
-Jika tabel sangat panjang, gunakan paket \textit{longtable} untuk membuat tabel yang dapat terpotong ke halaman berikutnya.
-Namun, jika tabel dapat dimuat dalam satu halaman, gunakan lingkungan \textit{table} biasa, tidak menggunakan \textit{longtable}.
-Usahakan tabel dapat ditulis dalam satu halaman, tidak terpotong ke halaman berikutnya, jika memungkinkan.
+Parameter utama yang menjadi fokus audit meliputi konsumsi energi listrik, sistem tata udara (\textit{HVAC}), sistem penerangan, serta faktor daya apabila tersedia. Selain parameter utama tersebut, sistem memungkinkan penambahan parameter pendukung lain sesuai karakteristik gedung, namun parameter tambahan tidak mempengaruhi perhitungan indikator utama yang mengacu pada standar audit energi. Penelitian ini tidak mencakup audit rinci, analisis harmonisa, simulasi sistem tenaga listrik, maupun analisis ekonomi seperti perhitungan biaya investasi dan periode pengembalian modal (Lampiran~\ref{chap:hasil-wawancara-kebutuhan-sistem}). Dengan demikian, cakupan audit energi pada penelitian ini difokuskan pada evaluasi konsumsi energi listrik bangunan melalui pengumpulan data lapangan, perhitungan indikator kinerja energi, serta penyusunan rekomendasi perbaikan tanpa mencakup implementasi tindakan konservasi maupun evaluasi investasi energi.
 
-\subsubsection{Penulisan Tabel Pendek}
-Contoh tabel pendek dapat dilihat pada Tabel \ref{tab:tabel1}, \ref{tab:tabel2}, dan \ref{tab:tabel3}. 
-Pada kedua table ini, tabel dan judulnya diposisikan di tengah secara horisontal dan 
-judul tabel diletakkan di atas tabel. Secara vertikal, tabel sebaiknya diletakkan di bagian atas atau bawah halaman.
+\section{Penilaian Kinerja Sistem Kelistrikan dalam Audit Energi}
+Penilaian kinerja sistem kelistrikan dalam audit energi bertujuan untuk mengevaluasi tingkat efisiensi pemanfaatan energi listrik pada bangunan gedung berdasarkan indikator yang terukur dan dapat dibandingkan dengan nilai acuan. Dalam audit energi tingkat awal, indikator kinerja digunakan sebagai dasar untuk mengidentifikasi potensi pemborosan energi dan mendukung penyusunan rekomendasi perbaikan berbasis data. Penilaian kinerja tidak dimaksudkan untuk mengembangkan model matematis baru, melainkan untuk mengimplementasikan indikator kinerja yang telah direkomendasikan oleh standar dan praktik audit energi. Pendekatan ini memungkinkan hasil audit bersifat objektif, konsisten, dan dapat dipertanggungjawabkan \cite{iso2014_50002,sni2000_036196}.
 
-Penyebutan judul tabel dalam teks menggunakan perintah \texttt{ref}, misalnya Tabel \ref{tab:tabel1}.
-Gunakan huruf kapital pada kata "Tabel" saat menyebutkan tabel dalam teks.
+Indikator kinerja utama yang digunakan dalam audit energi gedung adalah Intensitas Konsumsi Energi (IKE) atau \textit{Electricity Consumption Index} (ECI). IKE menyatakan besarnya konsumsi energi listrik tahunan yang dinormalisasi terhadap luas bangunan, sehingga memungkinkan perbandingan tingkat efisiensi antarbangunan atau antarperiode waktu \cite{alvarez2025evaluation}. Secara matematis, nilai IKE dirumuskan seperti pada Persamaan~\ref{eq:ike}.
 
-Tabel \ref{tab:tabel1} menggunakan paket \textit{tabularx} untuk mengatur lebar kolom secara fleksibel. 
-Selain itu, tabel ini juga menggunakan \textit{threeparttable} untuk menambahkan catatan kaki pada tabel 
-dan opsi \texttt{X} agar lebar kolom fleksibel menyesuaikan lebar tabel.
-Catatan kaki pada tabel ini menggunakan perintah \texttt{tablenotes} yang disediakan oleh paket \textit{threeparttable}.
-Catatan kaki pada tabel ini menggunakan perintah \texttt{\textbackslash footnotemark} dan \texttt{\textbackslash footnotetext} untuk menambahkan catatan kaki pada tabel.
-
-Tabel \ref{tab:tabel2} menggunakan format standar \texttt{| l | c | r |}. 
-Tabel \ref{tab:tabel3} menggunakan lebar kolom tetap (\textit{fixed width}) menggunakan \texttt{p\{width\}}.
-
-\begin{table} 
-  \centering
-    \begin{threeparttable}[t] % threeparttable agar bisa menambahkan catatan kaki pada tabel
-    \caption{Contoh tabel yang menggunakan \texttt{tabularx} untuk mengatur lebar kolom secara fleksibel. Selain itu, tabel ini juga menggunakan \texttt{threeparttable} untuk menambahkan catatan kaki pada tabel dan opsi \texttt{X} agar lebar kolom fleksibel menyesuaikan lebar tabel.}
-    \label{tab:tabel1}
-    \begin{tabularx}{0.6\textwidth}{| c | X| l | r @{}|} % @{} removes extra space at edges, X makes the column flexible width
-	    \hline
-	    No & Nama 	& Satuan 		& Harga \\
-	    \hline
-	    1 & Buku 	& Exemplar	& 25000 \\
-	    2 & Komputer	& Unit		& 2500000 \\
-	    3 & Pensil	& Buah		& 118900 \\
-	    \hline
-	  \end{tabularx} 
-    \begin{tablenotes}
-      \footnotesize
-      \item \footnotemark[1]Tabel harga berdasarkan data tahun 2023.
-      \item \footnotemark[2]Sumber: \url{https://www.example.com}
-    \end{tablenotes}
-  \end{threeparttable}
-\end{table}
-
-
-
-
-\begin{table}[t] % pilihan opsi yang disarankan: t = top, b = bottom, h = here
-  \caption{Tabel yang menggunakan format standar \texttt{| l | c | r |}}
-  \label{tab:tabel2}
-	\begin{tabular}{ | l | c | r | }
-	\hline
-	Nama 	& Satuan 		& Harga \\
-	\hline
-	Buku 	& Exemplar	& 25000 \\
-	Komputer	& Unit		& 2500000 \\
-	Pensil	& Buah		& 118900 \\
-	\hline
-	\end{tabular}
-\end{table}
-
-
-\begin{table}[t] % pilihan opsi yang disarankan: t = top, b = bottom, h = here
-  \centering
-  \caption{Tabel yang lebar kolomnya dibuat tetap}
-  \label{tbl:tabel3}
-	\begin{tabular}{  p{0.2\textwidth} | p{0.2\textwidth} | p{0.2\textwidth}  }
-	\hline
-	\textbf{Nama} 	& \textbf{Satuan} 		& \textbf{Harga} \\
-	\hline
-	Buku 	& Exemplar	& 25000 \\
-	\emph{Komputer}	& Unit		& 2500000 \\
-	Pensil	& Buah		& 118900 \\
-	\hline
-	\end{tabular}
-\end{table}
-
-% -- Example of importing table from external file --
-\subsubsection{Mengimpor Tabel dari Berkas Eksternal}
-
-Untuk kerapian penulisan, tabel tidak harus ditulis di dokumen utama. Sebagai contoh, Tabel \ref{tab:tabel4} diimpor dari berkas eksternal \texttt{table/tabel1.tex} menggunakan perintah \texttt{input}. 
-Dengan demikian, jika tabel tersebut perlu diubah, cukup mengubah pada berkas eksternal tersebut tanpa perlu mengubah pada berkas dokumen utama ini.
-
-\input tables/tabel1.tex
-
-
-% -- Example of long table --
-\subsubsection{Tabel yang Sangat Panjang}
-Jika tabel terlalu panjang sehingga tidak muat dalam satu halaman, gunakan paket 
-\textit{longtable} untuk membuat tabel yang dapat terpotong ke halaman berikutnya, 
-seperti pada Tabel \ref{tab:long}. 
-
-\input tables/longtable1.tex
-
-\subsection{Penulisan Rumus atau Persamaan Matematika Menggunakan {\LaTeX} dan Penomorannya}
-Contoh rumus matematika dapat ditulis seperti pada Persamaan \ref{eq:contoh1} di bawah ini. 
-Penomoran persamaan diletakkan di sebelah kanan, dan rumus ditulis dalam mode \textit{display math}.
 \begin{equation}
-E = mc^2
-\label{eq:contoh1}
+\mathrm{IKE} = \frac{E_{\text{tahunan}}}{A}
+\label{eq:ike}
 \end{equation}
-\eqcaption{Persamaan Pertama}
+\eqcaption{Rumus Intensitas Konsumsi Energi (IKE)}
 
-Contoh lain penulisan rumus matematika yang lebih kompleks dapat ditulis seperti pada Persamaan \ref{eq:rumus2}.
+Pada Persamaan~\ref{eq:ike}, $E_{\text{tahunan}}$ menyatakan total konsumsi energi listrik dalam satu tahun (kWh), sedangkan $A$ menyatakan luas bangunan (m$^2$). Nilai IKE umumnya dinyatakan dalam satuan kWh/m$^2$/tahun. Perhitungan IKE ini digunakan secara luas dalam audit energi gedung dan menjadi dasar klasifikasi tingkat efisiensi energi berdasarkan kategori yang telah ditetapkan dalam standar \cite{putra2025evaluasi,winarto2019audit}.
 
-\begin{align}
-f(x) &= ax^2 + bx + c \\
-f'(x) &= \frac{d}{dx}(ax^2 + bx + c) \notag \\ % tidak menampilkan nomor pada baris ini
-      &= 2ax + b \label{eq:rumus2}
-\end{align}
-\eqcaption{Persamaan Kedua}
+Hasil perhitungan IKE kemudian dibandingkan dengan nilai acuan atau batas klasifikasi efisiensi energi. Standar audit energi menyediakan kategori efisiensi seperti sangat efisien, efisien, cukup efisien, hingga boros, yang digunakan untuk menilai kinerja energi bangunan secara kualitatif berdasarkan nilai IKE yang diperoleh \cite{sni2000_036196}. Pendekatan klasifikasi ini memudahkan auditor dan pengelola gedung dalam menginterpretasikan hasil audit tanpa memerlukan analisis matematis yang kompleks.
 
-Jika rumus terlalu panjang untuk ditulis dalam satu baris, gunakan lingkungan \textit{multline} seperti pada Persamaan \ref{eq:rumus3} di bawah ini.
-\begin{multline} 
-y = a_0 + a_1x + a_2x^2 + a_3x^3 + a_4x^4 + a_5x^5 + a_6x^6 + a_7x^7 \\
-    + a_8x^8 + a_9x^9 + a_{10}x^{10} \label{eq:rumus3}
-\end{multline}
-\eqcaption{Persamaan Ketiga}
+Selain indikator utama berupa IKE, penilaian kinerja sistem kelistrikan juga dapat didukung oleh indikator pendamping yang bersifat deskriptif, seperti tren konsumsi energi antarperiode, distribusi beban antarzona, evaluasi faktor daya terhadap ambang batas acuan ($\cos \varphi = 0{,}85$), serta hasil pemeriksaan kepatuhan terhadap prosedur audit energi \cite{permenesdm2024_7,alvarez2025evaluation}. Secara matematis, faktor daya menyatakan perbandingan antara daya aktif dan daya semu yang dirumuskan pada Persamaan~\ref{eq:cosphi}.
 
-Jika ada penurunan rumus yang terdiri dari beberapa baris, namun tidak memerlukan penomoran pada setiap baris, gunakan lingkungan \textit{align*}, misalnya:
+\begin{equation}
+\cos \varphi = \frac{P}{S} = \frac{P}{\sqrt{P^2 + Q^2}}
+\label{eq:cosphi}
+\end{equation}
+\eqcaption{Rumus Faktor Daya ($\cos \varphi$)}
 
-\begin{align*} 
-S &= \sum_{i=1}^{n} i^2 \\
-  &= 1^2 + 2^2 + 3^2 + \cdots + n^2 \\
-  &= \frac{n(n + 1)(2n + 1)}{6}
-\intertext{Contoh lainnya adalah rumus untuk mencari nilai rata-rata fungsi $f(x)$ pada interval $[p, q]$:}
-\bar{f} &= \frac{1}{q - p} \int_{p}^{q} f(x) \, dx \\
-        &= \frac{1}{q - p} \int_{p}^{q} (ax^2 + bx + c) \, dx \\
-        &= \frac{1}{q - p} \left[ \frac{a}{3}x^3 + \frac{b}{2}x^2 + cx \right]_p^q \\
-        &= \frac{a(q^3 - p^3)}{3(q - p)} + \frac{b(q^2 - p^2)}{2(q - p)} + c \label{eq:rumus4}
-\end{align*}
+Pada Persamaan~\ref{eq:cosphi}, $P$ menyatakan daya aktif ($\mathrm{kW}$), $S$ menyatakan daya semu ($\mathrm{kVA}$), dan $Q$ menyatakan daya reaktif ($\mathrm{kVAR}$). Indikator-indikator pendamping tersebut tidak digabungkan ke dalam satu indeks matematis tunggal, melainkan disajikan secara terpisah sebagai dasar interpretasi dan rekomendasi perbaikan berbasis indikator energi \cite{hamdani2017audit,fitri2022sistem}.
 
+Rumus IKE, mekanisme klasifikasi kinerja, serta perhitungan dan evaluasi ambang batas faktor daya diimplementasikan secara langsung ke dalam sistem. Perangkat lunak berfungsi untuk mengotomatisasi perhitungan indikator, menyajikan hasil penilaian dalam bentuk visual dan laporan, serta mendukung keterlacakan proses audit. Dengan demikian, perangkat lunak tidak menggantikan prinsip audit energi yang ada, melainkan memperkuat konsistensi dan efisiensi penerapan penilaian kinerja sistem kelistrikan gedung \cite{iso2018_50001,iso2014_50002}.
 
+\section{Rekayasa Perangkat Lunak untuk Penilaian Audit Energi}
+Pengembangan perangkat lunak untuk penilaian audit energi memerlukan pendekatan yang terstruktur dan terdokumentasi dengan baik karena sistem yang dibangun harus mengacu pada standar audit energi yang jelas dan relatif stabil. Dalam rekayasa perangkat lunak, pendekatan pengembangan yang sistematis diperlukan untuk memastikan kebutuhan pengguna dan persyaratan domain dapat diterjemahkan secara konsisten ke dalam desain dan implementasi sistem \cite{sommerville2016software}. Perangkat lunak audit energi berperan sebagai sistem pendukung yang membantu auditor dalam mengelola data, melakukan perhitungan indikator kinerja energi, serta menyusun laporan hasil audit secara konsisten. Literatur menunjukkan bahwa sistem audit energi umumnya terdiri dari beberapa fungsi utama, yaitu akuisisi dan prapemrosesan data, perhitungan indikator kinerja, penentuan prioritas intervensi, serta visualisasi dan pelaporan hasil audit \cite{hermawan2022perencanaan}.
 
-\subsection{Penulisan Kode Program, \textit{Script} atau \textit{Pseudocode}}
-Contoh penulisan kode program, \textit{script}, atau \textit{pseudocode} dapat dilihat seperti pada \textit{listing} \ref{lst:binary_iter}. 
-Gunakan paket \textit{listings} untuk menulis \textit{source code} dalam bahasa pemrograman tertentu. 
-Kode seperti ini disebut dengan istilah \textit{listing}. 
-Kode program, \textit{script}, atau \textit{pseudocode} yang relatif pendek dapat ditulis di dalam
-dokumen utama. Namun, jika kode programnya sangat panjang, sebaiknya ditulis di berkas terpisah dan diletakkan di lampiran.
+Fungsi akuisisi dan prapemrosesan data bertujuan untuk menerima data dari berbagai sumber, seperti data tagihan listrik, \textit{spreadsheet} hasil pencatatan lapangan, dan data pengukuran meter energi, kemudian melakukan normalisasi dan validasi sebelum data digunakan dalam proses analisis. Implementasi perangkat lunak audit energi berbasis antarmuka grafis menunjukkan bahwa otomasi proses masukan dan perhitungan dapat menghasilkan nilai indikator yang konsisten dengan perhitungan manual serta mengurangi beban kerja auditor dan potensi kesalahan \cite{fitri2022sistem}. Temuan ini menegaskan pentingnya tahap analisis kebutuhan yang jelas dalam pengembangan perangkat lunak audit energi, khususnya terkait format data dan aturan perhitungan yang digunakan \cite{sommerville2016software}.
 
-\subsection{Penulisan Algoritma}
-Contoh penulisan algoritma dapat dilihat pada Algoritma \ref{alg:binary-search}. Ada beberapa paket yang dapat digunakan untuk menulis algoritma,
-misalnya \textit{algorithm2e}, \textit{algorithmic}, dan \textit{algpseudocode}. 
-Pada contoh ini digunakan paket \textit{algorithmic} untuk menulis algoritma. Setiap paket memiliki sintaks yang berbeda-beda.
-Oleh karena itu, pelajari dokumentasi paket yang digunakan untuk menulis algoritma.
+Pada tahap desain dan implementasi sistem, integrasi data energi menjadi aspek penting karena data audit sering berasal dari berbagai sumber dengan struktur yang berbeda. Pendekatan ETL (\textit{extract, transform, load}) banyak digunakan untuk memastikan data yang masuk ke sistem telah melalui proses ekstraksi, transformasi, dan pemuatan yang terkontrol sehingga siap dianalisis secara akurat \cite{luciano2011integrating}. Prinsip ETL ini sejalan dengan pengembangan perangkat lunak berbasis \textit{Waterfall}, di mana desain struktur data dan alur pemrosesan ditetapkan secara eksplisit sebelum tahap implementasi dilakukan \cite{sommerville2016software}.
 
+Selain akurasi perhitungan, transparansi dan keterlacakan hasil audit merupakan kebutuhan penting dalam sistem audit energi. Konsep \textit{provenance} menekankan pentingnya dokumentasi asal data, tahapan pemrosesan, serta aturan atau logika yang digunakan dalam menghasilkan suatu hasil atau rekomendasi. Penerapan prinsip \textit{provenance} pada perangkat lunak audit energi mendukung proses pengujian dan evaluasi sistem, karena setiap hasil perhitungan dapat ditelusuri kembali ke data masukan dan aturan yang digunakan \cite{kale2023provenance}. Aspek ini relevan dalam tahap pengujian perangkat lunak untuk memverifikasi kesesuaian hasil dengan kebutuhan dan standar yang telah ditetapkan \cite{sommerville2016software}.
 
-\input{listings/binary-search-python.tex}
+Kepatuhan terhadap standar dan prosedur audit juga berkaitan erat dengan kualitas keluaran sistem. Penelitian menunjukkan bahwa audit yang dilaksanakan dengan kerangka kerja yang selaras dengan standar menghasilkan proses dan hasil yang lebih konsisten serta dapat dipertanggungjawabkan \cite{owusuafriyiea2024monitoring}. Oleh karena itu, perangkat lunak audit energi perlu dirancang untuk mendukung tahapan audit dan format pelaporan sesuai ISO 50001, ISO 50002, dan SNI 03-6196-2000, sehingga sistem tidak hanya berfungsi sebagai alat komputasi, tetapi juga sebagai sarana dokumentasi audit yang terstandar. Dalam penelitian ini, standar audit energi digunakan sebagai dasar konseptual dalam perancangan fungsi dan alur kerja perangkat lunak. ISO 50002 digunakan sebagai acuan dalam penyusunan tahapan audit energi, pengumpulan data, pengukuran, analisis, dan pelaporan hasil audit. SNI 03-6196-2000 digunakan sebagai dasar implementasi proses audit energi bangunan gedung, perhitungan Intensitas Konsumsi Energi (IKE), serta identifikasi peluang hemat energi. Sementara itu, ISO 50001 digunakan sebagai acuan konseptual dalam pengelolaan dokumentasi energi dan penyajian informasi pendukung evaluasi kinerja energi secara berkelanjutan. Penerapan standar pada perangkat lunak tidak ditujukan untuk melakukan sertifikasi kepatuhan formal, melainkan untuk mendukung konsistensi proses audit, keterlacakan dokumentasi, dan kesesuaian penyajian hasil audit terhadap pedoman audit energi yang berlaku.
 
+Dengan demikian, rekayasa perangkat lunak untuk penilaian audit energi menuntut perancangan sistem yang terstruktur, terdokumentasi, dan berorientasi pada kebutuhan audit. Pendekatan pengembangan berbasis \textit{Waterfall} memungkinkan setiap tahap, mulai dari analisis kebutuhan hingga pengujian, dilakukan secara sistematis dan dievaluasi terhadap persyaratan fungsional, akurasi perhitungan, serta kepatuhan terhadap standar audit energi \cite{sommerville2016software}. Literatur yang dibahas pada subbab ini menjadi dasar konseptual dalam merancang dan mengevaluasi perangkat lunak audit energi yang dikembangkan pada penelitian ini.
 
-\input{algorithms/binary-search-alg.tex}
+\section{Penelitian Audit Energi Terdahulu}
+Penelitian terdahulu digunakan sebagai dasar untuk memahami pendekatan, ruang lingkup, serta keterbatasan studi-studi yang berkaitan dengan audit energi dan pengembangan sistem pendukung audit. Ringkasan penelitian yang relevan disajikan pada Tabel~\ref{tbl:penelitianterdahulu}, yang memuat gambaran singkat mengenai fokus penelitian, kelebihan yang dihasilkan, serta keterbatasan masing-masing studi. Tinjauan ini menjadi landasan untuk mengidentifikasi celah penelitian dan merumuskan kontribusi pengembangan perangkat lunak audit energi pada penelitian ini.
 
+\input{tables/tabelpenelitianterdahulu.tex}
 
+Salah satu penelitian yang paling relevan dengan pengembangan perangkat lunak pada penelitian ini adalah sistem audit Intensitas Konsumsi Energi (IKE) listrik berbasis GUI Matlab \cite{fitri2022sistem}. Sistem tersebut dirancang untuk mengotomatisasi proses perhitungan IKE berdasarkan data konsumsi energi dan luas bangunan melalui antarmuka grafis yang mendukung proses masukan data serta penyajian hasil evaluasi efisiensi energi. Tampilan utama sistem dan hasil keluaran perhitungan ditunjukkan pada Gambar~\ref{gambar:fitri_gui_input} dan Gambar~\ref{gambar:fitri_gui_output}.
 
+\begin{figure}[t]
+    \centering
+    \includegraphics[width=0.7\textwidth]{images/fitriinput}
+    \caption{Tampilan Utama Sistem Audit IKE Listrik Berbasis GUI Matlab \cite{fitri2022sistem}}
+    \label{gambar:fitri_gui_input}
+\end{figure}
+
+\begin{figure}[t]
+    \centering
+    \includegraphics[width=0.7\textwidth]{images/fitrioutput}
+    \caption{Tampilan Keluaran Sistem Audit IKE Listrik Berbasis GUI Matlab \cite{fitri2022sistem}}
+    \label{gambar:fitri_gui_output}
+\end{figure}
+
+Berdasarkan Gambar~\ref{gambar:fitri_gui_input}, sistem menyediakan fitur masukan data bangunan, luas area, dan parameter konsumsi energi yang digunakan dalam proses perhitungan IKE. Sementara itu, Gambar~\ref{gambar:fitri_gui_output} menunjukkan hasil keluaran sistem berupa total konsumsi energi tahunan, nilai IKE, serta kategori efisiensi energi bangunan.
+
+Sistem tersebut memberikan kemudahan dalam otomatisasi perhitungan indikator energi dibandingkan metode manual berbasis \textit{spreadsheet}. Namun, cakupan sistem masih terbatas pada perhitungan IKE dan belum mendukung proses audit energi secara terintegrasi, seperti pengelolaan dokumentasi audit, histori audit, visualisasi data energi berbasis web, maupun dukungan terhadap pelaksanaan audit energi yang mengacu pada ISO 50001 dan ISO 50002.
+
+Berdasarkan penelitian terdahulu yang telah dibahas, masih terdapat keterbatasan pada sistem audit energi yang umumnya hanya berfokus pada perhitungan indikator energi tertentu dan belum mendukung proses audit energi secara menyeluruh. Oleh karena itu, penelitian ini mengembangkan perangkat lunak audit energi berbasis web yang mendukung dokumentasi audit, visualisasi data, pengelolaan data audit secara terpusat, serta pelaksanaan audit energi yang mengacu pada standar audit energi.

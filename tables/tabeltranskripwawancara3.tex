@@ -1,0 +1,67 @@
+\keepXColumns{}
+\begin{tabularx}{\textwidth}{
+  >{\raggedright\arraybackslash}p{5.5cm} 
+  X
+}
+  \caption{Transkrip Wawancara 3}\label{tbl:transkripwawan3} \\
+  \toprule
+  \textbf{Pertanyaan} & \textbf{Jawaban} \\
+  \hline
+  \midrule
+  \endfirsthead
+
+  \caption{Transkrip Wawancara 3 (lanjutan)} \\
+  \toprule
+  \textbf{Pertanyaan} & \textbf{Jawaban} \\
+  \midrule
+  \endhead
+
+  \midrule
+  \multicolumn{2}{l}{\textit{Bersambung ke halaman berikutnya}} \\
+  \endfoot
+
+  \bottomrule
+  \endlastfoot
+
+  % === Table Data ===
+  Apa bidang pekerjaan Bapak saat ini, serta bagaimana keterkaitannya dengan sistem kelistrikan, manajemen energi, atau audit energi pada bangunan gedung? &
+  Narasumber memiliki pengalaman dalam melakukan asesmen dan audit energi kelistrikan gedung, khususnya terkait evaluasi kecukupan daya dan sistem pasokan (\textit{supply}) kelistrikan terhadap kebutuhan beban gedung. \\
+  \hline
+
+  Parameter atau aspek apa saja yang paling penting diperhatikan dalam audit energi kelistrikan gedung, dan mana yang paling utama? &
+  Aspek pertama yang perlu diperhatikan adalah karakteristik penggunaan beban listrik, yang dibedakan menjadi beban kontinu (beroperasi terus-menerus seperti lampu tertentu dan AC ruang server) dan beban nonkontinu (beroperasi pada waktu tertentu seperti AC pada ruangan umum). Selain itu, perlu diperiksa kecukupan kapasitas pasokan listrik terhadap kebutuhan beban dengan menerapkan faktor keserempakan (faktor pengali) pada beban nonkontinu, sedangkan beban kontinu dianggap beroperasi penuh tanpa faktor pengali. \\
+  \hline
+
+  Apakah ruang lingkup audit tingkat awal yang berfokus pada konsumsi energi listrik, HVAC, penerangan, dan faktor daya sudah cukup? &
+  Konsumsi energi listrik merupakan aspek paling penting, diikuti oleh sistem HVAC yang umumnya memiliki beban besar bergantung pada karakteristik gedung (sementara pada pabrik beban motor atau mesin dapat lebih dominan), serta faktor daya yang berkaitan dengan penggunaan daya reaktif dan efektivitas daya yang diterima sistem. \\
+  \hline
+
+  Dari parameter tersebut, mana yang sebaiknya menjadi indikator utama kinerja energi dan apa yang harus ada di sistem? &
+  Faktor daya merupakan salah satu indikator kinerja yang sangat penting. Faktor daya yang mendekati $1$ menunjukkan penggunaan daya yang efektif, sedangkan nilai di bawah sekitar $0{,}8$ menandakan tingginya daya reaktif, terutama pada sistem dengan banyak beban motor, yang umumnya memerlukan kompensasi menggunakan \textit{capacitor bank}. \\
+  \hline
+
+  Data apa saja yang sudah tersedia sebelum audit, data apa yang perlu diukur di lapangan, dan parameter apa yang perlu dimasukkan ke perangkat lunak? &
+  Data kelistrikan seperti daya aktif (watt), arus, tegangan, dan faktor daya umumnya sudah tersedia pada panel atau alat ukur yang terpasang di gedung untuk mengamati pola penggunaan energi. Data yang dimasukkan ke perangkat lunak berupa penggunaan daya atau energi pada setiap periode waktu untuk menghasilkan profil beban yang dapat dianalisis secara harian, mingguan, maupun membedakan hari kerja dan hari libur. \\
+  \hline
+
+  Perhitungan atau analisis apa saja yang sebaiknya dilakukan secara otomatis oleh perangkat lunak? &
+  Perangkat lunak sebaiknya mampu mengidentifikasi waktu terjadinya beban puncak secara otomatis, mendeteksi beban yang berpotensi dihemat berdasarkan pola penggunaannya, serta menganalisis perubahan beban secara periodik atau tahunan untuk mengevaluasi kebutuhan penambahan kapasitas pasokan listrik di masa mendatang. \\
+  \hline
+
+  Apakah hasil audit energi perlu digabungkan menjadi satu nilai keseluruhan menggunakan pembobotan (\textit{weighting}), dan lebih tepat digunakan untuk nilai kinerja atau prioritas peluang penghematan energi? &
+  Untuk melihat kondisi kinerja energi gedung secara keseluruhan, beberapa parameter dapat digabungkan menggunakan pembobotan (\textit{weighting}). Sementara itu, penilaian peluang penghematan energi (PHE) lebih tepat didasarkan pada profil beban per satuan waktu guna mengidentifikasi bagian penggunaan energi yang dapat dikurangi durasi atau waktu operasionalnya. \\
+  \hline
+
+  Bagaimana sebaiknya perangkat lunak membantu mengidentifikasi potensi penghematan energi (PHE)? &
+  Identifikasi potensi penghematan energi dapat dilakukan dengan melihat tiga aspek utama, yaitu waktu terjadinya beban puncak, beban dengan konsumsi energi paling besar, serta durasi penggunaan beban tersebut. \\
+  \hline
+
+  Apakah peluang penghematan energi yang ditemukan perlu diprioritaskan, dan kriteria apa yang sebaiknya digunakan? &
+  Peluang penghematan energi perlu diberi peringkat berdasarkan biaya dan kemudahan penerapannya. Penghematan tidak selalu membutuhkan perubahan atau investasi peralatan baru, melainkan juga dapat dicapai melalui perubahan perilaku pengguna, seperti pengaturan suhu AC melalui regulasi atau kebijakan penggunaan. \\
+  \hline
+
+  Kendala apa yang paling sering terjadi dalam audit energi serta kebutuhan fitur apa yang paling penting untuk dibantu oleh perangkat lunak? &
+  Salah satu kendala yang paling sulit diatasi adalah mengubah perilaku pengguna dalam menggunakan energi. Untuk perangkat lunak, dibutuhkan fitur indikator penilaian kondisi energi (misalnya kategori sangat baik, baik, cukup, atau kurang), mekanisme \textit{checklist} kepatuhan standar otomatis yang tetap dapat diverifikasi secara manual, visualisasi data (grafik konsumsi energi, diagram lingkaran/\textit{pie chart} proporsi penggunaan energi, dan diagram garis tren perubahan konsumsi), serta acuan standar penggunaan energi atau penerangan berdasarkan luas ruangan ($\text{per m}^2$). \\
+  \hline
+
+\end{tabularx}

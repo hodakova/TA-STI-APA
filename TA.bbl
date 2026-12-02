@@ -1,0 +1,1679 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.3 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{apa/apasortcite//global/global/global}
+    \entry{alvarez2025evaluation}{article}{}{}
+      \name{author}{6}{}{%
+        {{un=0,uniquepart=base,hash=a774643e4c74806c5e78ce73080ad3f5}{%
+           family={{Álvarez Macías}},
+           familyi={Á\bibinitperiod},
+           given={Héctor\bibnamedelima A.},
+           giveni={H\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a00c846fcea823f93d7069b101490349}{%
+           family={{Peña Gallardo}},
+           familyi={P\bibinitperiod},
+           given={Rafael},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=c6bcdd61fa2d917b197208111e388507}{%
+           family={{Pecina Sánchez}},
+           familyi={P\bibinitperiod},
+           given={José\bibnamedelima Ángel},
+           giveni={J\bibinitperiod\bibinitdelim Á\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a4a56595e906b0d807c4a308d188a04b}{%
+           family={{Soubervielle Montalvo}},
+           familyi={S\bibinitperiod},
+           given={Carlos},
+           giveni={C\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=f053827c47bf474604f230f4de35ab56}{%
+           family={{Hernández Rodríguez}},
+           familyi={H\bibinitperiod},
+           given={Aurelio},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=ad38478c95258de7e41d0bc9beeff09f}{%
+           family={{Arellano González}},
+           familyi={A\bibinitperiod},
+           given={Juan\bibnamedelima Carlos},
+           giveni={J\bibinitperiod\bibinitdelim C\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{bba44851d95cfbc4abfb0c16430010b5}
+      \strng{fullhash}{67f83d31442f8d9d8f47984b1590b2ad}
+      \strng{fullhashraw}{67f83d31442f8d9d8f47984b1590b2ad}
+      \strng{bibnamehash}{67f83d31442f8d9d8f47984b1590b2ad}
+      \strng{authorbibnamehash}{67f83d31442f8d9d8f47984b1590b2ad}
+      \strng{authornamehash}{bba44851d95cfbc4abfb0c16430010b5}
+      \strng{authorfullhash}{67f83d31442f8d9d8f47984b1590b2ad}
+      \strng{authorfullhashraw}{67f83d31442f8d9d8f47984b1590b2ad}
+      \field{sortinit}{Á}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Sustainability}
+      \field{number}{13}
+      \field{title}{Evaluation of the Electricity Consumption Index Based on a Level Two Energy Audit: A Case Study of University Facilities in Mexico}
+      \field{volume}{17}
+      \field{year}{2025}
+      \field{pages}{5892}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.3390/su17135892
+      \endverb
+      \verb{urlraw}
+      \verb https://www.mdpi.com/2071-1050/17/13/5892
+      \endverb
+      \verb{url}
+      \verb https://www.mdpi.com/2071-1050/17/13/5892
+      \endverb
+    \endentry
+    \entry{dowling2007audit}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=a1e41964c623a135fa288dd8a0a66df1}{%
+           family={Dowling},
+           familyi={D\bibinitperiod},
+           given={C.},
+           giveni={C\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=c3e432f8987ebc9eef62c6175949a86f}{%
+           family={Leech},
+           familyi={L\bibinitperiod},
+           given={S.},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{f632f351282fb3142cbabda8447c1bb3}
+      \strng{fullhash}{f632f351282fb3142cbabda8447c1bb3}
+      \strng{fullhashraw}{f632f351282fb3142cbabda8447c1bb3}
+      \strng{bibnamehash}{f632f351282fb3142cbabda8447c1bb3}
+      \strng{authorbibnamehash}{f632f351282fb3142cbabda8447c1bb3}
+      \strng{authornamehash}{f632f351282fb3142cbabda8447c1bb3}
+      \strng{authorfullhash}{f632f351282fb3142cbabda8447c1bb3}
+      \strng{authorfullhashraw}{f632f351282fb3142cbabda8447c1bb3}
+      \field{sortinit}{D}
+      \field{sortinithash}{6f385f66841fb5e82009dc833c761848}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{International Journal of Accounting Information Systems}
+      \field{number}{2}
+      \field{title}{Audit Support Systems and Decision Aids: Current Practice and Opportunities for Future Research}
+      \field{volume}{8}
+      \field{year}{2007}
+      \field{pages}{92\bibrangedash 116}
+      \range{pages}{25}
+    \endentry
+    \entry{elhafez2026time}{article}{}{}
+      \name{author}{6}{}{%
+        {{un=0,uniquepart=base,hash=220ca8cdbfa10961f44f98ce80bec3a4}{%
+           family={{El-Hafez}},
+           familyi={E\bibinitperiod},
+           given={Ahmed\bibnamedelima Abd},
+           giveni={A\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=8552894683fa8996b99bc2ca85be030b}{%
+           family={Alamri},
+           familyi={A\bibinitperiod},
+           given={Uthman\bibnamedelima Abdullah},
+           giveni={U\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=2957c6d369dd1ece0f338f79240817e8}{%
+           family={Abdallah},
+           familyi={A\bibinitperiod},
+           given={Amr\bibnamedelimb Sayed\bibnamedelima Hassan},
+           giveni={A\bibinitperiod\bibinitdelim S\bibinitperiod\bibinitdelim H\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=ffc42cf056b83a6e266fcffca7583526}{%
+           family={Nayel},
+           familyi={N\bibinitperiod},
+           given={Mohammed\bibnamedelima A.},
+           giveni={M\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=96712e86fd7f29bfd92f9114bbab5167}{%
+           family={Abbas},
+           familyi={A\bibinitperiod},
+           given={Hossam\bibnamedelima S.},
+           giveni={H\bibinitperiod\bibinitdelim S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=32d2065b1a99165e6233eaf8174dd39c}{%
+           family={Hendy},
+           familyi={H\bibinitperiod},
+           given={Mohamed\bibnamedelima A.},
+           giveni={M\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{110beb9d40bdef98a3d8bc9a9d0c1231}
+      \strng{fullhash}{950f249f1165a1a0c44ed426fecec7fd}
+      \strng{fullhashraw}{950f249f1165a1a0c44ed426fecec7fd}
+      \strng{bibnamehash}{950f249f1165a1a0c44ed426fecec7fd}
+      \strng{authorbibnamehash}{950f249f1165a1a0c44ed426fecec7fd}
+      \strng{authornamehash}{110beb9d40bdef98a3d8bc9a9d0c1231}
+      \strng{authorfullhash}{950f249f1165a1a0c44ed426fecec7fd}
+      \strng{authorfullhashraw}{950f249f1165a1a0c44ed426fecec7fd}
+      \field{sortinit}{E}
+      \field{sortinithash}{8da8a182d344d5b9047633dfc0cc9131}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Buildings}
+      \field{number}{10}
+      \field{title}{Time-Based Energy Conservation Measures in an Academic Building}
+      \field{volume}{16}
+      \field{year}{2026}
+      \field{pages}{1893}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.3390/buildings16101893
+      \endverb
+      \verb{urlraw}
+      \verb https://www.mdpi.com/2075-5309/16/10/1893
+      \endverb
+      \verb{url}
+      \verb https://www.mdpi.com/2075-5309/16/10/1893
+      \endverb
+    \endentry
+    \entry{fitri2022sistem}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=09ec3619425cbb937642c4b43deae529}{%
+           family={Fitri},
+           familyi={F\bibinitperiod},
+           given={Y.},
+           giveni={Y\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=5761111ddfe2d2c5fc1a11e5de7d82fc}{%
+           family={Asmawati},
+           familyi={A\bibinitperiod},
+           given={A.},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=f27e1e77ef643e123c1759f6ec3880ef}{%
+           family={Ginting},
+           familyi={G\bibinitperiod},
+           given={D.},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{3fcc48bb58abf666170d7438b38254df}
+      \strng{fullhash}{25b28f50cc03a052481e22e8edb091b3}
+      \strng{fullhashraw}{25b28f50cc03a052481e22e8edb091b3}
+      \strng{bibnamehash}{25b28f50cc03a052481e22e8edb091b3}
+      \strng{authorbibnamehash}{25b28f50cc03a052481e22e8edb091b3}
+      \strng{authornamehash}{3fcc48bb58abf666170d7438b38254df}
+      \strng{authorfullhash}{25b28f50cc03a052481e22e8edb091b3}
+      \strng{authorfullhashraw}{25b28f50cc03a052481e22e8edb091b3}
+      \field{sortinit}{F}
+      \field{sortinithash}{2638baaa20439f1b5a8f80c6c08a13b4}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Photon: Jurnal Sain Dan Kesehatan}
+      \field{number}{2}
+      \field{title}{Sistem Audit Intensitas Konsumsi Energi (IKE) Listrik Berbasis GUI Matlab}
+      \field{volume}{12}
+      \field{year}{2022}
+      \field{pages}{24\bibrangedash 32}
+      \range{pages}{9}
+      \verb{doi}
+      \verb 10.37859/jp.v12i2.3722
+      \endverb
+      \verb{urlraw}
+      \verb https://doi.org/10.37859/jp.v12i2.3722
+      \endverb
+      \verb{url}
+      \verb https://doi.org/10.37859/jp.v12i2.3722
+      \endverb
+    \endentry
+    \entry{hamdani2017audit}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=5b86e15ae1839f011ed1e79a8b1abc8b}{%
+           family={Hamdani},
+           familyi={H\bibinitperiod}}}%
+        {{un=0,uniquepart=base,hash=67c658ee37431ca2a6619a6e43c8fa0f}{%
+           family={Thahir},
+           familyi={T\bibinitperiod},
+           given={Muhammad},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{9c7561430f46cc3cb3fb6f5b04d59832}
+      \strng{fullhash}{9c7561430f46cc3cb3fb6f5b04d59832}
+      \strng{fullhashraw}{9c7561430f46cc3cb3fb6f5b04d59832}
+      \strng{bibnamehash}{9c7561430f46cc3cb3fb6f5b04d59832}
+      \strng{authorbibnamehash}{9c7561430f46cc3cb3fb6f5b04d59832}
+      \strng{authornamehash}{9c7561430f46cc3cb3fb6f5b04d59832}
+      \strng{authorfullhash}{9c7561430f46cc3cb3fb6f5b04d59832}
+      \strng{authorfullhashraw}{9c7561430f46cc3cb3fb6f5b04d59832}
+      \field{sortinit}{H}
+      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{isbn}{978-602-60766-3-2}
+      \field{journaltitle}{Prosiding Seminar Hasil Penelitian}
+      \field{title}{Audit Energi Sistem Kelistrikan Gedung Politeknik Negeri Ujung Pandang Menggunakan {SCADA} sebagai Instrumen Pengukuran Permanen}
+      \field{volume}{2}
+      \field{year}{2017}
+      \field{pages}{171\bibrangedash 177}
+      \range{pages}{7}
+    \endentry
+    \entry{hermawan2022perencanaan}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=c6d45e739c95990e65e13a07049c3179}{%
+           family={Hermawan},
+           familyi={H\bibinitperiod},
+           given={D.\bibnamedelimi N.},
+           giveni={D\bibinitperiod\bibinitdelim N\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=6ee43a7bda375433ba3005731c95fe9a}{%
+           family={Setiawan},
+           familyi={S\bibinitperiod},
+           given={T.\bibnamedelimi H.},
+           giveni={T\bibinitperiod\bibinitdelim H\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{b53c92a6da6e8f95c1b594409b48c7ea}
+      \strng{fullhash}{b53c92a6da6e8f95c1b594409b48c7ea}
+      \strng{fullhashraw}{b53c92a6da6e8f95c1b594409b48c7ea}
+      \strng{bibnamehash}{b53c92a6da6e8f95c1b594409b48c7ea}
+      \strng{authorbibnamehash}{b53c92a6da6e8f95c1b594409b48c7ea}
+      \strng{authornamehash}{b53c92a6da6e8f95c1b594409b48c7ea}
+      \strng{authorfullhash}{b53c92a6da6e8f95c1b594409b48c7ea}
+      \strng{authorfullhashraw}{b53c92a6da6e8f95c1b594409b48c7ea}
+      \field{sortinit}{H}
+      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of Sustainable Construction}
+      \field{number}{1}
+      \field{title}{Perencanaan Sistem Informasi Manajemen Aset dan Fasilitas Gedung {PPAG 2} Universitas Katolik Parahyangan}
+      \field{volume}{2}
+      \field{year}{2022}
+      \field{pages}{39\bibrangedash 47}
+      \range{pages}{9}
+    \endentry
+    \entry{iso2018_50001}{manual}{}{}
+      \list{location}{1}{%
+        {Geneva}%
+      }
+      \list{organization}{1}{%
+        {International Organization for Standardization}%
+      }
+      \field{sortinit}{I}
+      \field{sortinithash}{8d291c51ee89b6cd86bf5379f0b151d8}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labeltitlesource}{title}
+      \field{title}{ISO 50001:2018 -- Energy Management Systems}
+      \field{year}{2018}
+      \verb{urlraw}
+      \verb https://www.iso.org/standard/69426.html
+      \endverb
+      \verb{url}
+      \verb https://www.iso.org/standard/69426.html
+      \endverb
+    \endentry
+    \entry{iso2014_50002}{manual}{}{}
+      \list{location}{1}{%
+        {Geneva}%
+      }
+      \list{organization}{1}{%
+        {International Organization for Standardization}%
+      }
+      \field{sortinit}{I}
+      \field{sortinithash}{8d291c51ee89b6cd86bf5379f0b151d8}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labeltitlesource}{title}
+      \field{title}{ISO 50002:2014 -- Energy Audits}
+      \field{year}{2014}
+      \verb{urlraw}
+      \verb https://www.iso.org/standard/67921.html
+      \endverb
+      \verb{url}
+      \verb https://www.iso.org/standard/67921.html
+      \endverb
+    \endentry
+    \entry{kale2023provenance}{article}{}{}
+      \name{author}{6}{}{%
+        {{un=0,uniquepart=base,hash=794ba2f25fdab9150954c5509c57b991}{%
+           family={Kale},
+           familyi={K\bibinitperiod},
+           given={Amruta},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=25fb51bebdccbeb4efe88a17fc5311d5}{%
+           family={Nguyen},
+           familyi={N\bibinitperiod},
+           given={Tin},
+           giveni={T\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=6e34d43bc297d8b7a5bf9249a6c116e9}{%
+           family={Harris},
+           familyi={H\bibinitperiod},
+           given={Frederick\bibnamedelima C.},
+           giveni={F\bibinitperiod\bibinitdelim C\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=848a0de8a1543a91a19229e84c26c026}{%
+           family={Li},
+           familyi={L\bibinitperiod},
+           given={Chenhao},
+           giveni={C\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=76bf1362e58053ca51d3dc975177477f}{%
+           family={Zhang},
+           familyi={Z\bibinitperiod},
+           given={Jiyin},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=8054607d7449d435ba2d72ab0704d000}{%
+           family={Ma},
+           familyi={M\bibinitperiod},
+           given={Xiaogang},
+           giveni={X\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{940cbc7f54267183b25c5a8b2f4d7b9a}
+      \strng{fullhash}{d3ab40d349f385966e02edf0940ee55a}
+      \strng{fullhashraw}{d3ab40d349f385966e02edf0940ee55a}
+      \strng{bibnamehash}{d3ab40d349f385966e02edf0940ee55a}
+      \strng{authorbibnamehash}{d3ab40d349f385966e02edf0940ee55a}
+      \strng{authornamehash}{940cbc7f54267183b25c5a8b2f4d7b9a}
+      \strng{authorfullhash}{d3ab40d349f385966e02edf0940ee55a}
+      \strng{authorfullhashraw}{d3ab40d349f385966e02edf0940ee55a}
+      \field{sortinit}{K}
+      \field{sortinithash}{c02bf6bff1c488450c352b40f5d853ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Data Intelligence}
+      \field{number}{1}
+      \field{title}{Provenance Documentation to Enable Explainable and Trustworthy {AI}: A Literature Review}
+      \field{volume}{5}
+      \field{year}{2023}
+      \field{pages}{139\bibrangedash 162}
+      \range{pages}{24}
+      \verb{doi}
+      \verb 10.1162/dint_a_00119
+      \endverb
+      \verb{urlraw}
+      \verb https://doi.org/10.1162/dint_a_00119
+      \endverb
+      \verb{url}
+      \verb https://doi.org/10.1162/dint_a_00119
+      \endverb
+    \endentry
+    \entry{luciano2011integrating}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=bbc855ef74aaac87ec2b9e8f4dd05d32}{%
+           family={Luciano},
+           familyi={L\bibinitperiod},
+           given={Luís},
+           giveni={L\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a5ee4c4f5204f4190cf6b21756f41778}{%
+           family={Carreira},
+           familyi={C\bibinitperiod},
+           given={Paulo},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{00774a9846df0860f131f953a96e9a24}
+      \strng{fullhash}{00774a9846df0860f131f953a96e9a24}
+      \strng{fullhashraw}{00774a9846df0860f131f953a96e9a24}
+      \strng{bibnamehash}{00774a9846df0860f131f953a96e9a24}
+      \strng{authorbibnamehash}{00774a9846df0860f131f953a96e9a24}
+      \strng{authornamehash}{00774a9846df0860f131f953a96e9a24}
+      \strng{authorfullhash}{00774a9846df0860f131f953a96e9a24}
+      \strng{authorfullhashraw}{00774a9846df0860f131f953a96e9a24}
+      \field{sortinit}{L}
+      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{CEUR Workshop Proceedings}
+      \field{note}{Paper 10}
+      \field{title}{Integrating Energy Data with {ETL}}
+      \field{volume}{923}
+      \field{year}{2011}
+    \endentry
+    \entry{ortizpena2025electricity}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=a7479e14ead043e2b637431d626c34fc}{%
+           family={{Ortiz-Peña}},
+           familyi={O\bibinitperiod},
+           given={Aarón},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=116783fb18fb7cc632c7ebac2d8c3e85}{%
+           family={{Honrubia-Escribano}},
+           familyi={H\bibinitperiod},
+           given={Andrés},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=cc3ea96ddb9b9b51a68a1cc982a5350e}{%
+           family={{Gómez-Lázaro}},
+           familyi={G\bibinitperiod},
+           given={Emilio},
+           giveni={E\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{17351c4f91a8cba431ecd31866ceb8e9}
+      \strng{fullhash}{d1276116a9642b26dbddcaf9987349ff}
+      \strng{fullhashraw}{d1276116a9642b26dbddcaf9987349ff}
+      \strng{bibnamehash}{d1276116a9642b26dbddcaf9987349ff}
+      \strng{authorbibnamehash}{d1276116a9642b26dbddcaf9987349ff}
+      \strng{authornamehash}{17351c4f91a8cba431ecd31866ceb8e9}
+      \strng{authorfullhash}{d1276116a9642b26dbddcaf9987349ff}
+      \strng{authorfullhashraw}{d1276116a9642b26dbddcaf9987349ff}
+      \field{sortinit}{O}
+      \field{sortinithash}{2cd7140a07aea5341f9e2771efe90aae}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Energies}
+      \field{number}{3}
+      \field{title}{Electricity Consumption and Efficiency Measures in Public Buildings: A Comprehensive Review}
+      \field{volume}{18}
+      \field{year}{2025}
+      \field{pages}{609}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.3390/en18030609
+      \endverb
+      \verb{urlraw}
+      \verb https://www.mdpi.com/1996-1073/18/3/609
+      \endverb
+      \verb{url}
+      \verb https://www.mdpi.com/1996-1073/18/3/609
+      \endverb
+    \endentry
+    \entry{owusuafriyiea2024monitoring}{article}{}{}
+      \name{author}{4}{}{%
+        {{un=0,uniquepart=base,hash=874f22be9548b6501cba0e09b1644b30}{%
+           family={Owusu-Afriyiea},
+           familyi={O\bibinithyphendelim A\bibinitperiod},
+           given={Richard},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=c7ca36bae675ea2c897e8397290c266a}{%
+           family={Awunyo-Vitorb},
+           familyi={A\bibinithyphendelim V\bibinitperiod},
+           given={Dadson},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=7d1b9d4a3c3eb3466a5765cf06c24565}{%
+           family={Gyimah},
+           familyi={G\bibinitperiod},
+           given={Prince},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=73592bbb5f9ae50247658a926e1730c6}{%
+           family={Appiaha},
+           familyi={A\bibinitperiod},
+           given={Kingsley\bibnamedelima Opoku},
+           giveni={K\bibinitperiod\bibinitdelim O\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{3d75fb14f630bac1c85e82aac226f877}
+      \strng{fullhash}{8d61f5e2ca5728cfa710ab134faa00e2}
+      \strng{fullhashraw}{8d61f5e2ca5728cfa710ab134faa00e2}
+      \strng{bibnamehash}{8d61f5e2ca5728cfa710ab134faa00e2}
+      \strng{authorbibnamehash}{8d61f5e2ca5728cfa710ab134faa00e2}
+      \strng{authornamehash}{3d75fb14f630bac1c85e82aac226f877}
+      \strng{authorfullhash}{8d61f5e2ca5728cfa710ab134faa00e2}
+      \strng{authorfullhashraw}{8d61f5e2ca5728cfa710ab134faa00e2}
+      \field{sortinit}{O}
+      \field{sortinithash}{2cd7140a07aea5341f9e2771efe90aae}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Cogent Business \& Management}
+      \field{number}{1}
+      \field{title}{Monitoring and Audit Quality: Does Quality Standards Compliance Matter?}
+      \field{volume}{11}
+      \field{year}{2024}
+      \verb{doi}
+      \verb 10.1080/23311975.2024.2416095
+      \endverb
+      \verb{urlraw}
+      \verb https://doi.org/10.1080/23311975.2024.2416095
+      \endverb
+      \verb{url}
+      \verb https://doi.org/10.1080/23311975.2024.2416095
+      \endverb
+    \endentry
+    \entry{permenesdm2024_7}{manual}{}{}
+      \list{location}{1}{%
+        {Jakarta}%
+      }
+      \list{organization}{1}{%
+        {Kementerian Energi dan Sumber Daya Mineral Republik Indonesia}%
+      }
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labeltitlesource}{title}
+      \field{note}{Berita Negara Republik Indonesia Tahun 2024 Nomor 261}
+      \field{title}{Peraturan Menteri Energi dan Sumber Daya Mineral Nomor 7 Tahun 2024 tentang Tarif Tenaga Listrik yang Disediakan oleh PT Perusahaan Listrik Negara (Persero)}
+      \field{year}{2024}
+      \verb{urlraw}
+      \verb https://jdih.esdm.go.id
+      \endverb
+      \verb{url}
+      \verb https://jdih.esdm.go.id
+      \endverb
+    \endentry
+    \entry{putra2025evaluasi}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=35890d61102734e6477304f3c86e8fb5}{%
+           family={Putra},
+           familyi={P\bibinitperiod},
+           given={Muhammad\bibnamedelimb Dias\bibnamedelima Pramana},
+           giveni={M\bibinitperiod\bibinitdelim D\bibinitperiod\bibinitdelim P\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=7f0a88927bcbae73f1b57542ea79abff}{%
+           family={Sunardiyo},
+           familyi={S\bibinitperiod},
+           given={Said},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {Universitas Negeri Semarang}%
+      }
+      \strng{namehash}{52abf32d5ea5e72b5636c0d78c8dd301}
+      \strng{fullhash}{52abf32d5ea5e72b5636c0d78c8dd301}
+      \strng{fullhashraw}{52abf32d5ea5e72b5636c0d78c8dd301}
+      \strng{bibnamehash}{52abf32d5ea5e72b5636c0d78c8dd301}
+      \strng{authorbibnamehash}{52abf32d5ea5e72b5636c0d78c8dd301}
+      \strng{authornamehash}{52abf32d5ea5e72b5636c0d78c8dd301}
+      \strng{authorfullhash}{52abf32d5ea5e72b5636c0d78c8dd301}
+      \strng{authorfullhashraw}{52abf32d5ea5e72b5636c0d78c8dd301}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Teknik Elektro}
+      \field{number}{1}
+      \field{title}{Evaluasi Intensitas Konsumsi Energi (IKE) Melalui Audit Energi Listrik Gedung Rumah Sakit Gigi dan Mulut Universitas Muhammadiyah Semarang}
+      \field{volume}{1}
+      \field{year}{2025}
+      \verb{doi}
+      \verb 10.15294/bte.v1i1.297
+      \endverb
+      \verb{urlraw}
+      \verb https://doi.org/10.15294/bte.v1i1.297
+      \endverb
+      \verb{url}
+      \verb https://doi.org/10.15294/bte.v1i1.297
+      \endverb
+    \endentry
+    \entry{sni2000_036196}{manual}{}{}
+      \list{location}{1}{%
+        {Jakarta}%
+      }
+      \list{organization}{1}{%
+        {Badan Standardisasi Nasional}%
+      }
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labeltitlesource}{title}
+      \field{title}{SNI 03-6196-2000 -- Audit Energi pada Bangunan Gedung}
+      \field{year}{2000}
+      \verb{urlraw}
+      \verb https://sispk.bsn.go.id/
+      \endverb
+      \verb{url}
+      \verb https://sispk.bsn.go.id/
+      \endverb
+    \endentry
+    \entry{sommerville2016software}{book}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=70341b3bfcce7026902f4eb1e4111b58}{%
+           family={Sommerville},
+           familyi={S\bibinitperiod},
+           given={Ian},
+           giveni={I\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {Boston}%
+      }
+      \list{publisher}{1}{%
+        {Pearson Education}%
+      }
+      \strng{namehash}{70341b3bfcce7026902f4eb1e4111b58}
+      \strng{fullhash}{70341b3bfcce7026902f4eb1e4111b58}
+      \strng{fullhashraw}{70341b3bfcce7026902f4eb1e4111b58}
+      \strng{bibnamehash}{70341b3bfcce7026902f4eb1e4111b58}
+      \strng{authorbibnamehash}{70341b3bfcce7026902f4eb1e4111b58}
+      \strng{authornamehash}{70341b3bfcce7026902f4eb1e4111b58}
+      \strng{authorfullhash}{70341b3bfcce7026902f4eb1e4111b58}
+      \strng{authorfullhashraw}{70341b3bfcce7026902f4eb1e4111b58}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{edition}{10}
+      \field{title}{Software Engineering}
+      \field{year}{2016}
+    \endentry
+    \entry{soyler2022electricity}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=f8b8a7232d39b9cf690821c9caa11b1a}{%
+           family={Soyler},
+           familyi={S\bibinitperiod},
+           given={Ibrahim},
+           giveni={I\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=bd9cfe06711c9e954284466da25dba80}{%
+           family={Izgi},
+           familyi={I\bibinitperiod},
+           given={Ercan},
+           giveni={E\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{e96f33724edbcb639c2e1bb05a291cfa}
+      \strng{fullhash}{e96f33724edbcb639c2e1bb05a291cfa}
+      \strng{fullhashraw}{e96f33724edbcb639c2e1bb05a291cfa}
+      \strng{bibnamehash}{e96f33724edbcb639c2e1bb05a291cfa}
+      \strng{authorbibnamehash}{e96f33724edbcb639c2e1bb05a291cfa}
+      \strng{authornamehash}{e96f33724edbcb639c2e1bb05a291cfa}
+      \strng{authorfullhash}{e96f33724edbcb639c2e1bb05a291cfa}
+      \strng{authorfullhashraw}{e96f33724edbcb639c2e1bb05a291cfa}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Sustainability}
+      \field{number}{13}
+      \field{title}{Electricity Demand Forecasting of Hospital Buildings in Istanbul}
+      \field{volume}{14}
+      \field{year}{2022}
+      \field{pages}{8187}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.3390/su14138187
+      \endverb
+      \verb{urlraw}
+      \verb https://www.mdpi.com/2071-1050/14/13/8187
+      \endverb
+      \verb{url}
+      \verb https://www.mdpi.com/2071-1050/14/13/8187
+      \endverb
+    \endentry
+    \entry{vredenburg2002survey}{article}{}{}
+      \name{author}{4}{}{%
+        {{un=0,uniquepart=base,hash=41207a01f7d572d0adff16f8a25841c9}{%
+           family={Vredenburg},
+           familyi={V\bibinitperiod},
+           given={Karel},
+           giveni={K\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=f8f7c8b0dcc13907c6b67594e74c94d6}{%
+           family={Mao},
+           familyi={M\bibinitperiod},
+           given={Ji-Ye},
+           giveni={J\bibinithyphendelim Y\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=cb7b242e0133f06952475cb87de631b7}{%
+           family={Smith},
+           familyi={S\bibinitperiod},
+           given={Paul\bibnamedelima W.},
+           giveni={P\bibinitperiod\bibinitdelim W\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=5a51836e22c122c15138b9df34756825}{%
+           family={Carey},
+           familyi={C\bibinitperiod},
+           given={Tom},
+           giveni={T\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {Minneapolis, Minnesota}%
+      }
+      \strng{namehash}{c91f9390f82cd02aa728c01d202857fb}
+      \strng{fullhash}{5085d5ce7d97ff90519e876af2295c63}
+      \strng{fullhashraw}{5085d5ce7d97ff90519e876af2295c63}
+      \strng{bibnamehash}{5085d5ce7d97ff90519e876af2295c63}
+      \strng{authorbibnamehash}{5085d5ce7d97ff90519e876af2295c63}
+      \strng{authornamehash}{c91f9390f82cd02aa728c01d202857fb}
+      \strng{authorfullhash}{5085d5ce7d97ff90519e876af2295c63}
+      \strng{authorfullhashraw}{5085d5ce7d97ff90519e876af2295c63}
+      \field{sortinit}{V}
+      \field{sortinithash}{afb52128e5b4dc4b843768c0113d673b}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Proceedings of {CHI} 2002: Conference on Human Factors in Computing Systems}
+      \field{title}{A Survey of User-Centered Design Practice}
+      \field{year}{2002}
+      \field{pages}{471\bibrangedash 478}
+      \range{pages}{8}
+    \endentry
+    \entry{winarto2019audit}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=59d40b51364f2b8807bb6df9f7ad4314}{%
+           family={Winarto},
+           familyi={W\bibinitperiod},
+           given={S.},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{59d40b51364f2b8807bb6df9f7ad4314}
+      \strng{fullhash}{59d40b51364f2b8807bb6df9f7ad4314}
+      \strng{fullhashraw}{59d40b51364f2b8807bb6df9f7ad4314}
+      \strng{bibnamehash}{59d40b51364f2b8807bb6df9f7ad4314}
+      \strng{authorbibnamehash}{59d40b51364f2b8807bb6df9f7ad4314}
+      \strng{authornamehash}{59d40b51364f2b8807bb6df9f7ad4314}
+      \strng{authorfullhash}{59d40b51364f2b8807bb6df9f7ad4314}
+      \strng{authorfullhashraw}{59d40b51364f2b8807bb6df9f7ad4314}
+      \field{sortinit}{W}
+      \field{sortinithash}{4315d78024d0cea9b57a0c6f0e35ed0d}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Swara Patra : Majalah Ilmiah PPSDM Migas}
+      \field{number}{1}
+      \field{title}{Audit Energi Pada Gedung PPSDM Migas}
+      \field{volume}{9}
+      \field{year}{2019}
+      \field{pages}{30\bibrangedash 43}
+      \range{pages}{14}
+      \verb{urlraw}
+      \verb https://ejurnal.ppsdmmigas.esdm.go.id/sp/index.php/swarapatra/article/view/181
+      \endverb
+      \verb{url}
+      \verb https://ejurnal.ppsdmmigas.esdm.go.id/sp/index.php/swarapatra/article/view/181
+      \endverb
+    \endentry
+  \enddatalist
+  \datalist[entry]{apa/global//global/global/global}
+    \entry{alvarez2025evaluation}{article}{}{}
+      \name{author}{6}{}{%
+        {{un=0,uniquepart=base,hash=a774643e4c74806c5e78ce73080ad3f5}{%
+           family={{Álvarez Macías}},
+           familyi={Á\bibinitperiod},
+           given={Héctor\bibnamedelima A.},
+           giveni={H\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a00c846fcea823f93d7069b101490349}{%
+           family={{Peña Gallardo}},
+           familyi={P\bibinitperiod},
+           given={Rafael},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=c6bcdd61fa2d917b197208111e388507}{%
+           family={{Pecina Sánchez}},
+           familyi={P\bibinitperiod},
+           given={José\bibnamedelima Ángel},
+           giveni={J\bibinitperiod\bibinitdelim Á\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a4a56595e906b0d807c4a308d188a04b}{%
+           family={{Soubervielle Montalvo}},
+           familyi={S\bibinitperiod},
+           given={Carlos},
+           giveni={C\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=f053827c47bf474604f230f4de35ab56}{%
+           family={{Hernández Rodríguez}},
+           familyi={H\bibinitperiod},
+           given={Aurelio},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=ad38478c95258de7e41d0bc9beeff09f}{%
+           family={{Arellano González}},
+           familyi={A\bibinitperiod},
+           given={Juan\bibnamedelima Carlos},
+           giveni={J\bibinitperiod\bibinitdelim C\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{bba44851d95cfbc4abfb0c16430010b5}
+      \strng{fullhash}{67f83d31442f8d9d8f47984b1590b2ad}
+      \strng{fullhashraw}{67f83d31442f8d9d8f47984b1590b2ad}
+      \strng{bibnamehash}{67f83d31442f8d9d8f47984b1590b2ad}
+      \strng{authorbibnamehash}{67f83d31442f8d9d8f47984b1590b2ad}
+      \strng{authornamehash}{bba44851d95cfbc4abfb0c16430010b5}
+      \strng{authorfullhash}{67f83d31442f8d9d8f47984b1590b2ad}
+      \strng{authorfullhashraw}{67f83d31442f8d9d8f47984b1590b2ad}
+      \field{sortinit}{Á}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Sustainability}
+      \field{number}{13}
+      \field{title}{Evaluation of the Electricity Consumption Index Based on a Level Two Energy Audit: A Case Study of University Facilities in Mexico}
+      \field{volume}{17}
+      \field{year}{2025}
+      \field{pages}{5892}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.3390/su17135892
+      \endverb
+      \verb{urlraw}
+      \verb https://www.mdpi.com/2071-1050/17/13/5892
+      \endverb
+      \verb{url}
+      \verb https://www.mdpi.com/2071-1050/17/13/5892
+      \endverb
+    \endentry
+    \entry{dowling2007audit}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=a1e41964c623a135fa288dd8a0a66df1}{%
+           family={Dowling},
+           familyi={D\bibinitperiod},
+           given={C.},
+           giveni={C\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=c3e432f8987ebc9eef62c6175949a86f}{%
+           family={Leech},
+           familyi={L\bibinitperiod},
+           given={S.},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{f632f351282fb3142cbabda8447c1bb3}
+      \strng{fullhash}{f632f351282fb3142cbabda8447c1bb3}
+      \strng{fullhashraw}{f632f351282fb3142cbabda8447c1bb3}
+      \strng{bibnamehash}{f632f351282fb3142cbabda8447c1bb3}
+      \strng{authorbibnamehash}{f632f351282fb3142cbabda8447c1bb3}
+      \strng{authornamehash}{f632f351282fb3142cbabda8447c1bb3}
+      \strng{authorfullhash}{f632f351282fb3142cbabda8447c1bb3}
+      \strng{authorfullhashraw}{f632f351282fb3142cbabda8447c1bb3}
+      \field{sortinit}{D}
+      \field{sortinithash}{6f385f66841fb5e82009dc833c761848}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{International Journal of Accounting Information Systems}
+      \field{number}{2}
+      \field{title}{Audit Support Systems and Decision Aids: Current Practice and Opportunities for Future Research}
+      \field{volume}{8}
+      \field{year}{2007}
+      \field{pages}{92\bibrangedash 116}
+      \range{pages}{25}
+    \endentry
+    \entry{elhafez2026time}{article}{}{}
+      \name{author}{6}{}{%
+        {{un=0,uniquepart=base,hash=220ca8cdbfa10961f44f98ce80bec3a4}{%
+           family={{El-Hafez}},
+           familyi={E\bibinitperiod},
+           given={Ahmed\bibnamedelima Abd},
+           giveni={A\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=8552894683fa8996b99bc2ca85be030b}{%
+           family={Alamri},
+           familyi={A\bibinitperiod},
+           given={Uthman\bibnamedelima Abdullah},
+           giveni={U\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=2957c6d369dd1ece0f338f79240817e8}{%
+           family={Abdallah},
+           familyi={A\bibinitperiod},
+           given={Amr\bibnamedelimb Sayed\bibnamedelima Hassan},
+           giveni={A\bibinitperiod\bibinitdelim S\bibinitperiod\bibinitdelim H\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=ffc42cf056b83a6e266fcffca7583526}{%
+           family={Nayel},
+           familyi={N\bibinitperiod},
+           given={Mohammed\bibnamedelima A.},
+           giveni={M\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=96712e86fd7f29bfd92f9114bbab5167}{%
+           family={Abbas},
+           familyi={A\bibinitperiod},
+           given={Hossam\bibnamedelima S.},
+           giveni={H\bibinitperiod\bibinitdelim S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=32d2065b1a99165e6233eaf8174dd39c}{%
+           family={Hendy},
+           familyi={H\bibinitperiod},
+           given={Mohamed\bibnamedelima A.},
+           giveni={M\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{110beb9d40bdef98a3d8bc9a9d0c1231}
+      \strng{fullhash}{950f249f1165a1a0c44ed426fecec7fd}
+      \strng{fullhashraw}{950f249f1165a1a0c44ed426fecec7fd}
+      \strng{bibnamehash}{950f249f1165a1a0c44ed426fecec7fd}
+      \strng{authorbibnamehash}{950f249f1165a1a0c44ed426fecec7fd}
+      \strng{authornamehash}{110beb9d40bdef98a3d8bc9a9d0c1231}
+      \strng{authorfullhash}{950f249f1165a1a0c44ed426fecec7fd}
+      \strng{authorfullhashraw}{950f249f1165a1a0c44ed426fecec7fd}
+      \field{sortinit}{E}
+      \field{sortinithash}{8da8a182d344d5b9047633dfc0cc9131}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Buildings}
+      \field{number}{10}
+      \field{title}{Time-Based Energy Conservation Measures in an Academic Building}
+      \field{volume}{16}
+      \field{year}{2026}
+      \field{pages}{1893}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.3390/buildings16101893
+      \endverb
+      \verb{urlraw}
+      \verb https://www.mdpi.com/2075-5309/16/10/1893
+      \endverb
+      \verb{url}
+      \verb https://www.mdpi.com/2075-5309/16/10/1893
+      \endverb
+    \endentry
+    \entry{fitri2022sistem}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=09ec3619425cbb937642c4b43deae529}{%
+           family={Fitri},
+           familyi={F\bibinitperiod},
+           given={Y.},
+           giveni={Y\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=5761111ddfe2d2c5fc1a11e5de7d82fc}{%
+           family={Asmawati},
+           familyi={A\bibinitperiod},
+           given={A.},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=f27e1e77ef643e123c1759f6ec3880ef}{%
+           family={Ginting},
+           familyi={G\bibinitperiod},
+           given={D.},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{3fcc48bb58abf666170d7438b38254df}
+      \strng{fullhash}{25b28f50cc03a052481e22e8edb091b3}
+      \strng{fullhashraw}{25b28f50cc03a052481e22e8edb091b3}
+      \strng{bibnamehash}{25b28f50cc03a052481e22e8edb091b3}
+      \strng{authorbibnamehash}{25b28f50cc03a052481e22e8edb091b3}
+      \strng{authornamehash}{3fcc48bb58abf666170d7438b38254df}
+      \strng{authorfullhash}{25b28f50cc03a052481e22e8edb091b3}
+      \strng{authorfullhashraw}{25b28f50cc03a052481e22e8edb091b3}
+      \field{sortinit}{F}
+      \field{sortinithash}{2638baaa20439f1b5a8f80c6c08a13b4}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Photon: Jurnal Sain Dan Kesehatan}
+      \field{number}{2}
+      \field{title}{Sistem Audit Intensitas Konsumsi Energi (IKE) Listrik Berbasis GUI Matlab}
+      \field{volume}{12}
+      \field{year}{2022}
+      \field{pages}{24\bibrangedash 32}
+      \range{pages}{9}
+      \verb{doi}
+      \verb 10.37859/jp.v12i2.3722
+      \endverb
+      \verb{urlraw}
+      \verb https://doi.org/10.37859/jp.v12i2.3722
+      \endverb
+      \verb{url}
+      \verb https://doi.org/10.37859/jp.v12i2.3722
+      \endverb
+    \endentry
+    \entry{hamdani2017audit}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=5b86e15ae1839f011ed1e79a8b1abc8b}{%
+           family={Hamdani},
+           familyi={H\bibinitperiod}}}%
+        {{un=0,uniquepart=base,hash=67c658ee37431ca2a6619a6e43c8fa0f}{%
+           family={Thahir},
+           familyi={T\bibinitperiod},
+           given={Muhammad},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{9c7561430f46cc3cb3fb6f5b04d59832}
+      \strng{fullhash}{9c7561430f46cc3cb3fb6f5b04d59832}
+      \strng{fullhashraw}{9c7561430f46cc3cb3fb6f5b04d59832}
+      \strng{bibnamehash}{9c7561430f46cc3cb3fb6f5b04d59832}
+      \strng{authorbibnamehash}{9c7561430f46cc3cb3fb6f5b04d59832}
+      \strng{authornamehash}{9c7561430f46cc3cb3fb6f5b04d59832}
+      \strng{authorfullhash}{9c7561430f46cc3cb3fb6f5b04d59832}
+      \strng{authorfullhashraw}{9c7561430f46cc3cb3fb6f5b04d59832}
+      \field{sortinit}{H}
+      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{isbn}{978-602-60766-3-2}
+      \field{journaltitle}{Prosiding Seminar Hasil Penelitian}
+      \field{title}{Audit Energi Sistem Kelistrikan Gedung Politeknik Negeri Ujung Pandang Menggunakan {SCADA} sebagai Instrumen Pengukuran Permanen}
+      \field{volume}{2}
+      \field{year}{2017}
+      \field{pages}{171\bibrangedash 177}
+      \range{pages}{7}
+    \endentry
+    \entry{hermawan2022perencanaan}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=c6d45e739c95990e65e13a07049c3179}{%
+           family={Hermawan},
+           familyi={H\bibinitperiod},
+           given={D.\bibnamedelimi N.},
+           giveni={D\bibinitperiod\bibinitdelim N\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=6ee43a7bda375433ba3005731c95fe9a}{%
+           family={Setiawan},
+           familyi={S\bibinitperiod},
+           given={T.\bibnamedelimi H.},
+           giveni={T\bibinitperiod\bibinitdelim H\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{b53c92a6da6e8f95c1b594409b48c7ea}
+      \strng{fullhash}{b53c92a6da6e8f95c1b594409b48c7ea}
+      \strng{fullhashraw}{b53c92a6da6e8f95c1b594409b48c7ea}
+      \strng{bibnamehash}{b53c92a6da6e8f95c1b594409b48c7ea}
+      \strng{authorbibnamehash}{b53c92a6da6e8f95c1b594409b48c7ea}
+      \strng{authornamehash}{b53c92a6da6e8f95c1b594409b48c7ea}
+      \strng{authorfullhash}{b53c92a6da6e8f95c1b594409b48c7ea}
+      \strng{authorfullhashraw}{b53c92a6da6e8f95c1b594409b48c7ea}
+      \field{sortinit}{H}
+      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of Sustainable Construction}
+      \field{number}{1}
+      \field{title}{Perencanaan Sistem Informasi Manajemen Aset dan Fasilitas Gedung {PPAG 2} Universitas Katolik Parahyangan}
+      \field{volume}{2}
+      \field{year}{2022}
+      \field{pages}{39\bibrangedash 47}
+      \range{pages}{9}
+    \endentry
+    \entry{iso2018_50001}{manual}{}{}
+      \list{location}{1}{%
+        {Geneva}%
+      }
+      \list{organization}{1}{%
+        {International Organization for Standardization}%
+      }
+      \field{sortinit}{I}
+      \field{sortinithash}{8d291c51ee89b6cd86bf5379f0b151d8}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labeltitlesource}{title}
+      \field{title}{ISO 50001:2018 -- Energy Management Systems}
+      \field{year}{2018}
+      \verb{urlraw}
+      \verb https://www.iso.org/standard/69426.html
+      \endverb
+      \verb{url}
+      \verb https://www.iso.org/standard/69426.html
+      \endverb
+    \endentry
+    \entry{iso2014_50002}{manual}{}{}
+      \list{location}{1}{%
+        {Geneva}%
+      }
+      \list{organization}{1}{%
+        {International Organization for Standardization}%
+      }
+      \field{sortinit}{I}
+      \field{sortinithash}{8d291c51ee89b6cd86bf5379f0b151d8}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labeltitlesource}{title}
+      \field{title}{ISO 50002:2014 -- Energy Audits}
+      \field{year}{2014}
+      \verb{urlraw}
+      \verb https://www.iso.org/standard/67921.html
+      \endverb
+      \verb{url}
+      \verb https://www.iso.org/standard/67921.html
+      \endverb
+    \endentry
+    \entry{kale2023provenance}{article}{}{}
+      \name{author}{6}{}{%
+        {{un=0,uniquepart=base,hash=794ba2f25fdab9150954c5509c57b991}{%
+           family={Kale},
+           familyi={K\bibinitperiod},
+           given={Amruta},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=25fb51bebdccbeb4efe88a17fc5311d5}{%
+           family={Nguyen},
+           familyi={N\bibinitperiod},
+           given={Tin},
+           giveni={T\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=6e34d43bc297d8b7a5bf9249a6c116e9}{%
+           family={Harris},
+           familyi={H\bibinitperiod},
+           given={Frederick\bibnamedelima C.},
+           giveni={F\bibinitperiod\bibinitdelim C\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=848a0de8a1543a91a19229e84c26c026}{%
+           family={Li},
+           familyi={L\bibinitperiod},
+           given={Chenhao},
+           giveni={C\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=76bf1362e58053ca51d3dc975177477f}{%
+           family={Zhang},
+           familyi={Z\bibinitperiod},
+           given={Jiyin},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=8054607d7449d435ba2d72ab0704d000}{%
+           family={Ma},
+           familyi={M\bibinitperiod},
+           given={Xiaogang},
+           giveni={X\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{940cbc7f54267183b25c5a8b2f4d7b9a}
+      \strng{fullhash}{d3ab40d349f385966e02edf0940ee55a}
+      \strng{fullhashraw}{d3ab40d349f385966e02edf0940ee55a}
+      \strng{bibnamehash}{d3ab40d349f385966e02edf0940ee55a}
+      \strng{authorbibnamehash}{d3ab40d349f385966e02edf0940ee55a}
+      \strng{authornamehash}{940cbc7f54267183b25c5a8b2f4d7b9a}
+      \strng{authorfullhash}{d3ab40d349f385966e02edf0940ee55a}
+      \strng{authorfullhashraw}{d3ab40d349f385966e02edf0940ee55a}
+      \field{sortinit}{K}
+      \field{sortinithash}{c02bf6bff1c488450c352b40f5d853ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Data Intelligence}
+      \field{number}{1}
+      \field{title}{Provenance Documentation to Enable Explainable and Trustworthy {AI}: A Literature Review}
+      \field{volume}{5}
+      \field{year}{2023}
+      \field{pages}{139\bibrangedash 162}
+      \range{pages}{24}
+      \verb{doi}
+      \verb 10.1162/dint_a_00119
+      \endverb
+      \verb{urlraw}
+      \verb https://doi.org/10.1162/dint_a_00119
+      \endverb
+      \verb{url}
+      \verb https://doi.org/10.1162/dint_a_00119
+      \endverb
+    \endentry
+    \entry{luciano2011integrating}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=bbc855ef74aaac87ec2b9e8f4dd05d32}{%
+           family={Luciano},
+           familyi={L\bibinitperiod},
+           given={Luís},
+           giveni={L\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a5ee4c4f5204f4190cf6b21756f41778}{%
+           family={Carreira},
+           familyi={C\bibinitperiod},
+           given={Paulo},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{00774a9846df0860f131f953a96e9a24}
+      \strng{fullhash}{00774a9846df0860f131f953a96e9a24}
+      \strng{fullhashraw}{00774a9846df0860f131f953a96e9a24}
+      \strng{bibnamehash}{00774a9846df0860f131f953a96e9a24}
+      \strng{authorbibnamehash}{00774a9846df0860f131f953a96e9a24}
+      \strng{authornamehash}{00774a9846df0860f131f953a96e9a24}
+      \strng{authorfullhash}{00774a9846df0860f131f953a96e9a24}
+      \strng{authorfullhashraw}{00774a9846df0860f131f953a96e9a24}
+      \field{sortinit}{L}
+      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{CEUR Workshop Proceedings}
+      \field{note}{Paper 10}
+      \field{title}{Integrating Energy Data with {ETL}}
+      \field{volume}{923}
+      \field{year}{2011}
+    \endentry
+    \entry{ortizpena2025electricity}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=a7479e14ead043e2b637431d626c34fc}{%
+           family={{Ortiz-Peña}},
+           familyi={O\bibinitperiod},
+           given={Aarón},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=116783fb18fb7cc632c7ebac2d8c3e85}{%
+           family={{Honrubia-Escribano}},
+           familyi={H\bibinitperiod},
+           given={Andrés},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=cc3ea96ddb9b9b51a68a1cc982a5350e}{%
+           family={{Gómez-Lázaro}},
+           familyi={G\bibinitperiod},
+           given={Emilio},
+           giveni={E\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{17351c4f91a8cba431ecd31866ceb8e9}
+      \strng{fullhash}{d1276116a9642b26dbddcaf9987349ff}
+      \strng{fullhashraw}{d1276116a9642b26dbddcaf9987349ff}
+      \strng{bibnamehash}{d1276116a9642b26dbddcaf9987349ff}
+      \strng{authorbibnamehash}{d1276116a9642b26dbddcaf9987349ff}
+      \strng{authornamehash}{17351c4f91a8cba431ecd31866ceb8e9}
+      \strng{authorfullhash}{d1276116a9642b26dbddcaf9987349ff}
+      \strng{authorfullhashraw}{d1276116a9642b26dbddcaf9987349ff}
+      \field{sortinit}{O}
+      \field{sortinithash}{2cd7140a07aea5341f9e2771efe90aae}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Energies}
+      \field{number}{3}
+      \field{title}{Electricity Consumption and Efficiency Measures in Public Buildings: A Comprehensive Review}
+      \field{volume}{18}
+      \field{year}{2025}
+      \field{pages}{609}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.3390/en18030609
+      \endverb
+      \verb{urlraw}
+      \verb https://www.mdpi.com/1996-1073/18/3/609
+      \endverb
+      \verb{url}
+      \verb https://www.mdpi.com/1996-1073/18/3/609
+      \endverb
+    \endentry
+    \entry{owusuafriyiea2024monitoring}{article}{}{}
+      \name{author}{4}{}{%
+        {{un=0,uniquepart=base,hash=874f22be9548b6501cba0e09b1644b30}{%
+           family={Owusu-Afriyiea},
+           familyi={O\bibinithyphendelim A\bibinitperiod},
+           given={Richard},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=c7ca36bae675ea2c897e8397290c266a}{%
+           family={Awunyo-Vitorb},
+           familyi={A\bibinithyphendelim V\bibinitperiod},
+           given={Dadson},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=7d1b9d4a3c3eb3466a5765cf06c24565}{%
+           family={Gyimah},
+           familyi={G\bibinitperiod},
+           given={Prince},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=73592bbb5f9ae50247658a926e1730c6}{%
+           family={Appiaha},
+           familyi={A\bibinitperiod},
+           given={Kingsley\bibnamedelima Opoku},
+           giveni={K\bibinitperiod\bibinitdelim O\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{3d75fb14f630bac1c85e82aac226f877}
+      \strng{fullhash}{8d61f5e2ca5728cfa710ab134faa00e2}
+      \strng{fullhashraw}{8d61f5e2ca5728cfa710ab134faa00e2}
+      \strng{bibnamehash}{8d61f5e2ca5728cfa710ab134faa00e2}
+      \strng{authorbibnamehash}{8d61f5e2ca5728cfa710ab134faa00e2}
+      \strng{authornamehash}{3d75fb14f630bac1c85e82aac226f877}
+      \strng{authorfullhash}{8d61f5e2ca5728cfa710ab134faa00e2}
+      \strng{authorfullhashraw}{8d61f5e2ca5728cfa710ab134faa00e2}
+      \field{sortinit}{O}
+      \field{sortinithash}{2cd7140a07aea5341f9e2771efe90aae}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Cogent Business \& Management}
+      \field{number}{1}
+      \field{title}{Monitoring and Audit Quality: Does Quality Standards Compliance Matter?}
+      \field{volume}{11}
+      \field{year}{2024}
+      \verb{doi}
+      \verb 10.1080/23311975.2024.2416095
+      \endverb
+      \verb{urlraw}
+      \verb https://doi.org/10.1080/23311975.2024.2416095
+      \endverb
+      \verb{url}
+      \verb https://doi.org/10.1080/23311975.2024.2416095
+      \endverb
+    \endentry
+    \entry{permenesdm2024_7}{manual}{}{}
+      \list{location}{1}{%
+        {Jakarta}%
+      }
+      \list{organization}{1}{%
+        {Kementerian Energi dan Sumber Daya Mineral Republik Indonesia}%
+      }
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labeltitlesource}{title}
+      \field{note}{Berita Negara Republik Indonesia Tahun 2024 Nomor 261}
+      \field{title}{Peraturan Menteri Energi dan Sumber Daya Mineral Nomor 7 Tahun 2024 tentang Tarif Tenaga Listrik yang Disediakan oleh PT Perusahaan Listrik Negara (Persero)}
+      \field{year}{2024}
+      \verb{urlraw}
+      \verb https://jdih.esdm.go.id
+      \endverb
+      \verb{url}
+      \verb https://jdih.esdm.go.id
+      \endverb
+    \endentry
+    \entry{putra2025evaluasi}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=35890d61102734e6477304f3c86e8fb5}{%
+           family={Putra},
+           familyi={P\bibinitperiod},
+           given={Muhammad\bibnamedelimb Dias\bibnamedelima Pramana},
+           giveni={M\bibinitperiod\bibinitdelim D\bibinitperiod\bibinitdelim P\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=7f0a88927bcbae73f1b57542ea79abff}{%
+           family={Sunardiyo},
+           familyi={S\bibinitperiod},
+           given={Said},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {Universitas Negeri Semarang}%
+      }
+      \strng{namehash}{52abf32d5ea5e72b5636c0d78c8dd301}
+      \strng{fullhash}{52abf32d5ea5e72b5636c0d78c8dd301}
+      \strng{fullhashraw}{52abf32d5ea5e72b5636c0d78c8dd301}
+      \strng{bibnamehash}{52abf32d5ea5e72b5636c0d78c8dd301}
+      \strng{authorbibnamehash}{52abf32d5ea5e72b5636c0d78c8dd301}
+      \strng{authornamehash}{52abf32d5ea5e72b5636c0d78c8dd301}
+      \strng{authorfullhash}{52abf32d5ea5e72b5636c0d78c8dd301}
+      \strng{authorfullhashraw}{52abf32d5ea5e72b5636c0d78c8dd301}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Teknik Elektro}
+      \field{number}{1}
+      \field{title}{Evaluasi Intensitas Konsumsi Energi (IKE) Melalui Audit Energi Listrik Gedung Rumah Sakit Gigi dan Mulut Universitas Muhammadiyah Semarang}
+      \field{volume}{1}
+      \field{year}{2025}
+      \verb{doi}
+      \verb 10.15294/bte.v1i1.297
+      \endverb
+      \verb{urlraw}
+      \verb https://doi.org/10.15294/bte.v1i1.297
+      \endverb
+      \verb{url}
+      \verb https://doi.org/10.15294/bte.v1i1.297
+      \endverb
+    \endentry
+    \entry{sni2000_036196}{manual}{}{}
+      \list{location}{1}{%
+        {Jakarta}%
+      }
+      \list{organization}{1}{%
+        {Badan Standardisasi Nasional}%
+      }
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labeltitlesource}{title}
+      \field{title}{SNI 03-6196-2000 -- Audit Energi pada Bangunan Gedung}
+      \field{year}{2000}
+      \verb{urlraw}
+      \verb https://sispk.bsn.go.id/
+      \endverb
+      \verb{url}
+      \verb https://sispk.bsn.go.id/
+      \endverb
+    \endentry
+    \entry{sommerville2016software}{book}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=70341b3bfcce7026902f4eb1e4111b58}{%
+           family={Sommerville},
+           familyi={S\bibinitperiod},
+           given={Ian},
+           giveni={I\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {Boston}%
+      }
+      \list{publisher}{1}{%
+        {Pearson Education}%
+      }
+      \strng{namehash}{70341b3bfcce7026902f4eb1e4111b58}
+      \strng{fullhash}{70341b3bfcce7026902f4eb1e4111b58}
+      \strng{fullhashraw}{70341b3bfcce7026902f4eb1e4111b58}
+      \strng{bibnamehash}{70341b3bfcce7026902f4eb1e4111b58}
+      \strng{authorbibnamehash}{70341b3bfcce7026902f4eb1e4111b58}
+      \strng{authornamehash}{70341b3bfcce7026902f4eb1e4111b58}
+      \strng{authorfullhash}{70341b3bfcce7026902f4eb1e4111b58}
+      \strng{authorfullhashraw}{70341b3bfcce7026902f4eb1e4111b58}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{edition}{10}
+      \field{title}{Software Engineering}
+      \field{year}{2016}
+    \endentry
+    \entry{soyler2022electricity}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=f8b8a7232d39b9cf690821c9caa11b1a}{%
+           family={Soyler},
+           familyi={S\bibinitperiod},
+           given={Ibrahim},
+           giveni={I\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=bd9cfe06711c9e954284466da25dba80}{%
+           family={Izgi},
+           familyi={I\bibinitperiod},
+           given={Ercan},
+           giveni={E\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{e96f33724edbcb639c2e1bb05a291cfa}
+      \strng{fullhash}{e96f33724edbcb639c2e1bb05a291cfa}
+      \strng{fullhashraw}{e96f33724edbcb639c2e1bb05a291cfa}
+      \strng{bibnamehash}{e96f33724edbcb639c2e1bb05a291cfa}
+      \strng{authorbibnamehash}{e96f33724edbcb639c2e1bb05a291cfa}
+      \strng{authornamehash}{e96f33724edbcb639c2e1bb05a291cfa}
+      \strng{authorfullhash}{e96f33724edbcb639c2e1bb05a291cfa}
+      \strng{authorfullhashraw}{e96f33724edbcb639c2e1bb05a291cfa}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Sustainability}
+      \field{number}{13}
+      \field{title}{Electricity Demand Forecasting of Hospital Buildings in Istanbul}
+      \field{volume}{14}
+      \field{year}{2022}
+      \field{pages}{8187}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.3390/su14138187
+      \endverb
+      \verb{urlraw}
+      \verb https://www.mdpi.com/2071-1050/14/13/8187
+      \endverb
+      \verb{url}
+      \verb https://www.mdpi.com/2071-1050/14/13/8187
+      \endverb
+    \endentry
+    \entry{vredenburg2002survey}{article}{}{}
+      \name{author}{4}{}{%
+        {{un=0,uniquepart=base,hash=41207a01f7d572d0adff16f8a25841c9}{%
+           family={Vredenburg},
+           familyi={V\bibinitperiod},
+           given={Karel},
+           giveni={K\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=f8f7c8b0dcc13907c6b67594e74c94d6}{%
+           family={Mao},
+           familyi={M\bibinitperiod},
+           given={Ji-Ye},
+           giveni={J\bibinithyphendelim Y\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=cb7b242e0133f06952475cb87de631b7}{%
+           family={Smith},
+           familyi={S\bibinitperiod},
+           given={Paul\bibnamedelima W.},
+           giveni={P\bibinitperiod\bibinitdelim W\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=5a51836e22c122c15138b9df34756825}{%
+           family={Carey},
+           familyi={C\bibinitperiod},
+           given={Tom},
+           giveni={T\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {Minneapolis, Minnesota}%
+      }
+      \strng{namehash}{c91f9390f82cd02aa728c01d202857fb}
+      \strng{fullhash}{5085d5ce7d97ff90519e876af2295c63}
+      \strng{fullhashraw}{5085d5ce7d97ff90519e876af2295c63}
+      \strng{bibnamehash}{5085d5ce7d97ff90519e876af2295c63}
+      \strng{authorbibnamehash}{5085d5ce7d97ff90519e876af2295c63}
+      \strng{authornamehash}{c91f9390f82cd02aa728c01d202857fb}
+      \strng{authorfullhash}{5085d5ce7d97ff90519e876af2295c63}
+      \strng{authorfullhashraw}{5085d5ce7d97ff90519e876af2295c63}
+      \field{sortinit}{V}
+      \field{sortinithash}{afb52128e5b4dc4b843768c0113d673b}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Proceedings of {CHI} 2002: Conference on Human Factors in Computing Systems}
+      \field{title}{A Survey of User-Centered Design Practice}
+      \field{year}{2002}
+      \field{pages}{471\bibrangedash 478}
+      \range{pages}{8}
+    \endentry
+    \entry{winarto2019audit}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=59d40b51364f2b8807bb6df9f7ad4314}{%
+           family={Winarto},
+           familyi={W\bibinitperiod},
+           given={S.},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{59d40b51364f2b8807bb6df9f7ad4314}
+      \strng{fullhash}{59d40b51364f2b8807bb6df9f7ad4314}
+      \strng{fullhashraw}{59d40b51364f2b8807bb6df9f7ad4314}
+      \strng{bibnamehash}{59d40b51364f2b8807bb6df9f7ad4314}
+      \strng{authorbibnamehash}{59d40b51364f2b8807bb6df9f7ad4314}
+      \strng{authornamehash}{59d40b51364f2b8807bb6df9f7ad4314}
+      \strng{authorfullhash}{59d40b51364f2b8807bb6df9f7ad4314}
+      \strng{authorfullhashraw}{59d40b51364f2b8807bb6df9f7ad4314}
+      \field{sortinit}{W}
+      \field{sortinithash}{4315d78024d0cea9b57a0c6f0e35ed0d}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Swara Patra : Majalah Ilmiah PPSDM Migas}
+      \field{number}{1}
+      \field{title}{Audit Energi Pada Gedung PPSDM Migas}
+      \field{volume}{9}
+      \field{year}{2019}
+      \field{pages}{30\bibrangedash 43}
+      \range{pages}{14}
+      \verb{urlraw}
+      \verb https://ejurnal.ppsdmmigas.esdm.go.id/sp/index.php/swarapatra/article/view/181
+      \endverb
+      \verb{url}
+      \verb https://ejurnal.ppsdmmigas.esdm.go.id/sp/index.php/swarapatra/article/view/181
+      \endverb
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
+
