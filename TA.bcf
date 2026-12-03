@@ -3061,3 +3061,196 @@
       <bcf:entrytype>report</bcf:entrytype>
       <bcf:constraint type="mandatory">
         <bcf:field>author</bcf:field>
+        <bcf:field>title</bcf:field>
+      </bcf:constraint>
+    </bcf:constraints>
+  </bcf:datamodel>
+  <!-- CITATION DATA -->
+  <!-- SECTION 0 -->
+  <bcf:bibdata section="0">
+    <bcf:datasource type="file" datatype="bibtex" glob="false">daftar-pustaka.bib</bcf:datasource>
+  </bcf:bibdata>
+  <bcf:section number="0">
+    <bcf:citekey order="5" intorder="1">ortizpena2025electricity</bcf:citekey>
+    <bcf:citekey order="6" intorder="1">hamdani2017audit</bcf:citekey>
+    <bcf:citekey order="6" intorder="2">winarto2019audit</bcf:citekey>
+    <bcf:citekey order="7" intorder="1">iso2018_50001</bcf:citekey>
+    <bcf:citekey order="7" intorder="2">iso2014_50002</bcf:citekey>
+    <bcf:citekey order="7" intorder="3">sni2000_036196</bcf:citekey>
+    <bcf:citekey order="8" intorder="1">putra2025evaluasi</bcf:citekey>
+    <bcf:citekey order="9" intorder="1">fitri2022sistem</bcf:citekey>
+    <bcf:citekey order="10" intorder="1">hermawan2022perencanaan</bcf:citekey>
+    <bcf:citekey order="11" intorder="1">dowling2007audit</bcf:citekey>
+    <bcf:citekey order="12" intorder="1">sommerville2016software</bcf:citekey>
+    <bcf:citekey order="13" intorder="1">sommerville2016software</bcf:citekey>
+    <bcf:citekey order="14" intorder="1">sommerville2016software</bcf:citekey>
+    <bcf:citekey order="15" intorder="1">ortizpena2025electricity</bcf:citekey>
+    <bcf:citekey order="16" intorder="1">hamdani2017audit</bcf:citekey>
+    <bcf:citekey order="17" intorder="1">hamdani2017audit</bcf:citekey>
+    <bcf:citekey order="17" intorder="2">alvarez2025evaluation</bcf:citekey>
+    <bcf:citekey order="18" intorder="1">permenesdm2024_7</bcf:citekey>
+    <bcf:citekey order="19" intorder="1">hamdani2017audit</bcf:citekey>
+    <bcf:citekey order="19" intorder="2">alvarez2025evaluation</bcf:citekey>
+    <bcf:citekey order="20" intorder="1">alvarez2025evaluation</bcf:citekey>
+    <bcf:citekey order="20" intorder="2">elhafez2026time</bcf:citekey>
+    <bcf:citekey order="21" intorder="1">soyler2022electricity</bcf:citekey>
+    <bcf:citekey order="22" intorder="1">soyler2022electricity</bcf:citekey>
+    <bcf:citekey order="23" intorder="1">hamdani2017audit</bcf:citekey>
+    <bcf:citekey order="23" intorder="2">winarto2019audit</bcf:citekey>
+    <bcf:citekey order="23" intorder="3">soyler2022electricity</bcf:citekey>
+    <bcf:citekey order="24" intorder="1">winarto2019audit</bcf:citekey>
+    <bcf:citekey order="25" intorder="1">fitri2022sistem</bcf:citekey>
+    <bcf:citekey order="26" intorder="1">ortizpena2025electricity</bcf:citekey>
+    <bcf:citekey order="27" intorder="1">putra2025evaluasi</bcf:citekey>
+    <bcf:citekey order="27" intorder="2">alvarez2025evaluation</bcf:citekey>
+    <bcf:citekey order="28" intorder="1">putra2025evaluasi</bcf:citekey>
+    <bcf:citekey order="29" intorder="1">iso2018_50001</bcf:citekey>
+    <bcf:citekey order="29" intorder="2">iso2014_50002</bcf:citekey>
+    <bcf:citekey order="29" intorder="3">sni2000_036196</bcf:citekey>
+    <bcf:citekey order="30" intorder="1">hamdani2017audit</bcf:citekey>
+    <bcf:citekey order="30" intorder="2">winarto2019audit</bcf:citekey>
+    <bcf:citekey order="31" intorder="1">fitri2022sistem</bcf:citekey>
+    <bcf:citekey order="31" intorder="2">putra2025evaluasi</bcf:citekey>
+    <bcf:citekey order="32" intorder="1">owusuafriyiea2024monitoring</bcf:citekey>
+    <bcf:citekey order="33" intorder="1">hamdani2017audit</bcf:citekey>
+    <bcf:citekey order="34" intorder="1">elhafez2026time</bcf:citekey>
+    <bcf:citekey order="35" intorder="1">elhafez2026time</bcf:citekey>
+    <bcf:citekey order="36" intorder="1">alvarez2025evaluation</bcf:citekey>
+    <bcf:citekey order="37" intorder="1">putra2025evaluasi</bcf:citekey>
+    <bcf:citekey order="38" intorder="1">hermawan2022perencanaan</bcf:citekey>
+    <bcf:citekey order="39" intorder="1">dowling2007audit</bcf:citekey>
+    <bcf:citekey order="40" intorder="1">iso2014_50002</bcf:citekey>
+    <bcf:citekey order="40" intorder="2">sni2000_036196</bcf:citekey>
+    <bcf:citekey order="41" intorder="1">alvarez2025evaluation</bcf:citekey>
+    <bcf:citekey order="42" intorder="1">putra2025evaluasi</bcf:citekey>
+    <bcf:citekey order="42" intorder="2">winarto2019audit</bcf:citekey>
+    <bcf:citekey order="43" intorder="1">sni2000_036196</bcf:citekey>
+    <bcf:citekey order="44" intorder="1">permenesdm2024_7</bcf:citekey>
+    <bcf:citekey order="44" intorder="2">alvarez2025evaluation</bcf:citekey>
+    <bcf:citekey order="45" intorder="1">hamdani2017audit</bcf:citekey>
+    <bcf:citekey order="45" intorder="2">fitri2022sistem</bcf:citekey>
+    <bcf:citekey order="46" intorder="1">iso2018_50001</bcf:citekey>
+    <bcf:citekey order="46" intorder="2">iso2014_50002</bcf:citekey>
+    <bcf:citekey order="47" intorder="1">sommerville2016software</bcf:citekey>
+    <bcf:citekey order="48" intorder="1">hermawan2022perencanaan</bcf:citekey>
+    <bcf:citekey order="49" intorder="1">fitri2022sistem</bcf:citekey>
+    <bcf:citekey order="50" intorder="1">sommerville2016software</bcf:citekey>
+    <bcf:citekey order="51" intorder="1">luciano2011integrating</bcf:citekey>
+    <bcf:citekey order="52" intorder="1">sommerville2016software</bcf:citekey>
+    <bcf:citekey order="53" intorder="1">kale2023provenance</bcf:citekey>
+    <bcf:citekey order="54" intorder="1">sommerville2016software</bcf:citekey>
+    <bcf:citekey order="55" intorder="1">owusuafriyiea2024monitoring</bcf:citekey>
+    <bcf:citekey order="56" intorder="1">sommerville2016software</bcf:citekey>
+    <bcf:citekey order="57" intorder="1">hamdani2017audit</bcf:citekey>
+    <bcf:citekey order="58" intorder="1">winarto2019audit</bcf:citekey>
+    <bcf:citekey order="59" intorder="1">fitri2022sistem</bcf:citekey>
+    <bcf:citekey order="60" intorder="1">putra2025evaluasi</bcf:citekey>
+    <bcf:citekey order="61" intorder="1">dowling2007audit</bcf:citekey>
+    <bcf:citekey order="62" intorder="1">alvarez2025evaluation</bcf:citekey>
+    <bcf:citekey order="63" intorder="1">elhafez2026time</bcf:citekey>
+    <bcf:citekey order="64" intorder="1">fitri2022sistem</bcf:citekey>
+    <bcf:citekey order="65" intorder="1">fitri2022sistem</bcf:citekey>
+    <bcf:citekey order="66" intorder="1">fitri2022sistem</bcf:citekey>
+    <bcf:citekey order="67" intorder="1">fitri2022sistem</bcf:citekey>
+    <bcf:citekey order="68" intorder="1">fitri2022sistem</bcf:citekey>
+    <bcf:citekey order="69" intorder="1">alvarez2025evaluation</bcf:citekey>
+    <bcf:citekey order="69" intorder="2">elhafez2026time</bcf:citekey>
+    <bcf:citekey order="70" intorder="1">fitri2022sistem</bcf:citekey>
+    <bcf:citekey order="71" intorder="1">hamdani2017audit</bcf:citekey>
+    <bcf:citekey order="71" intorder="2">winarto2019audit</bcf:citekey>
+    <bcf:citekey order="71" intorder="3">putra2025evaluasi</bcf:citekey>
+    <bcf:citekey order="72" intorder="1">hamdani2017audit</bcf:citekey>
+    <bcf:citekey order="72" intorder="2">fitri2022sistem</bcf:citekey>
+    <bcf:citekey order="73" intorder="1">hamdani2017audit</bcf:citekey>
+    <bcf:citekey order="73" intorder="2">winarto2019audit</bcf:citekey>
+    <bcf:citekey order="74" intorder="1">hamdani2017audit</bcf:citekey>
+    <bcf:citekey order="74" intorder="2">winarto2019audit</bcf:citekey>
+    <bcf:citekey order="75" intorder="1">hamdani2017audit</bcf:citekey>
+    <bcf:citekey order="75" intorder="2">winarto2019audit</bcf:citekey>
+    <bcf:citekey order="88" intorder="1">luciano2011integrating</bcf:citekey>
+    <bcf:citekey order="88" intorder="2">hamdani2017audit</bcf:citekey>
+    <bcf:citekey order="89" intorder="1">hamdani2017audit</bcf:citekey>
+    <bcf:citekey order="89" intorder="2">winarto2019audit</bcf:citekey>
+    <bcf:citekey order="90" intorder="1">fitri2022sistem</bcf:citekey>
+    <bcf:citekey order="90" intorder="2">kale2023provenance</bcf:citekey>
+    <bcf:citekey order="91" intorder="1">hermawan2022perencanaan</bcf:citekey>
+    <bcf:citekey order="91" intorder="2">hamdani2017audit</bcf:citekey>
+    <bcf:citekey order="92" intorder="1">putra2025evaluasi</bcf:citekey>
+    <bcf:citekey order="92" intorder="2">winarto2019audit</bcf:citekey>
+    <bcf:citekey order="93" intorder="1">hamdani2017audit</bcf:citekey>
+    <bcf:citekey order="93" intorder="2">hermawan2022perencanaan</bcf:citekey>
+    <bcf:citekey order="104" intorder="1">sommerville2016software</bcf:citekey>
+    <bcf:citekey order="105" intorder="1">vredenburg2002survey</bcf:citekey>
+    <bcf:citekey order="105" intorder="2">hermawan2022perencanaan</bcf:citekey>
+    <bcf:citekey order="106" intorder="1">kale2023provenance</bcf:citekey>
+    <bcf:citekey order="106" intorder="2">dowling2007audit</bcf:citekey>
+    <bcf:citekey order="107" intorder="1">iso2018_50001</bcf:citekey>
+    <bcf:citekey order="107" intorder="2">iso2014_50002</bcf:citekey>
+    <bcf:citekey order="107" intorder="3">sni2000_036196</bcf:citekey>
+    <bcf:citekey order="108" intorder="1">sommerville2016software</bcf:citekey>
+  </bcf:section>
+  <!-- SORTING TEMPLATES -->
+  <bcf:sortingtemplate name="apa">
+    <bcf:sort order="1">
+      <bcf:sortitem order="1">presort</bcf:sortitem>
+    </bcf:sort>
+    <bcf:sort order="2" final="1">
+      <bcf:sortitem order="1">sortkey</bcf:sortitem>
+    </bcf:sort>
+    <bcf:sort order="3">
+      <bcf:sortitem order="1">sortname</bcf:sortitem>
+      <bcf:sortitem order="2">author</bcf:sortitem>
+      <bcf:sortitem order="3">editor</bcf:sortitem>
+      <bcf:sortitem order="4">sorttitle</bcf:sortitem>
+      <bcf:sortitem order="5">title</bcf:sortitem>
+    </bcf:sort>
+    <bcf:sort order="4">
+      <bcf:sortitem order="1">pubstate</bcf:sortitem>
+    </bcf:sort>
+    <bcf:sort order="5">
+      <bcf:sortitem order="1">sortyear</bcf:sortitem>
+      <bcf:sortitem order="2">year</bcf:sortitem>
+      <bcf:sortitem order="3">eventyear</bcf:sortitem>
+      <bcf:sortitem literal="1" order="4">-2000000000</bcf:sortitem>
+    </bcf:sort>
+    <bcf:sort order="6">
+      <bcf:sortitem order="1">month</bcf:sortitem>
+      <bcf:sortitem order="2">eventmonth</bcf:sortitem>
+      <bcf:sortitem literal="1" order="3">-2000000000</bcf:sortitem>
+    </bcf:sort>
+    <bcf:sort order="7">
+      <bcf:sortitem order="1">day</bcf:sortitem>
+      <bcf:sortitem order="2">eventday</bcf:sortitem>
+      <bcf:sortitem literal="1" order="3">-2000000000</bcf:sortitem>
+    </bcf:sort>
+    <bcf:sort order="8">
+      <bcf:sortitem order="1">sorttitle</bcf:sortitem>
+      <bcf:sortitem order="2">title</bcf:sortitem>
+    </bcf:sort>
+    <bcf:sort order="9">
+      <bcf:sortitem order="1">volume</bcf:sortitem>
+      <bcf:sortitem literal="1" order="2">0</bcf:sortitem>
+    </bcf:sort>
+  </bcf:sortingtemplate>
+  <!-- DATALISTS -->
+  <bcf:datalist section="0"
+                name="apa/apasortcite//global/global/global"
+                type="entry"
+                sortingtemplatename="apa"
+                sortingnamekeytemplatename="apasortcite"
+                labelprefix=""
+                uniquenametemplatename="global"
+                labelalphanametemplatename="global"
+                namehashtemplatename="global">
+  </bcf:datalist>
+  <bcf:datalist section="0"
+                name="apa/global//global/global/global"
+                type="entry"
+                sortingtemplatename="apa"
+                sortingnamekeytemplatename="global"
+                labelprefix=""
+                uniquenametemplatename="global"
+                labelalphanametemplatename="global"
+                namehashtemplatename="global">
+  </bcf:datalist>
+</bcf:controlfile>

@@ -1,4 +1,4 @@
-This is XeTeX, Version 3.141592653-2.6-0.999998 (MiKTeX 26.5) (preloaded format=xelatex 2026.10.14)  2 DEC 2026 20:46
+This is XeTeX, Version 3.141592653-2.6-0.999998 (MiKTeX 26.5) (preloaded format=xelatex 2026.10.14)  3 DEC 2026 13:31
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -1182,38 +1182,42 @@ File: lstlang1.sty 2025/11/14 1.11b listings language file
 x.sty
 Package: ltablex 2014/08/13 v1.1 Modified tabularx
 )
+(C:\Users\Habibie Marjan\AppData\Local\Programs\MiKTeX\tex/latex/placeins\place
+ins.sty
+Package: placeins 2005/04/18  v 2.2
+)
 Package csquotes Info: Checking for multilingual support...
 Package csquotes Info: ... found 'babel' package.
 Package csquotes Info: Adjusting default style.
 
 
 Package csquotes Warning: No style for language 'indonesian'.
-(csquotes)                Using fallback style on input line 7.
+(csquotes)                Using fallback style on input line 8.
 
 Package csquotes Info: Redefining alias 'default' -> 'fallback'.
 (TA.aux)
 \openout1 = `TA.aux'.
 
-LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 7.
-LaTeX Font Info:    ... okay on input line 7.
-LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 7.
-LaTeX Font Info:    ... okay on input line 7.
-LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 7.
-LaTeX Font Info:    ... okay on input line 7.
-LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 7.
-LaTeX Font Info:    ... okay on input line 7.
-LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 7.
-LaTeX Font Info:    ... okay on input line 7.
-LaTeX Font Info:    Checking defaults for TU/lmr/m/n on input line 7.
-LaTeX Font Info:    ... okay on input line 7.
-LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 7.
-LaTeX Font Info:    ... okay on input line 7.
-LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 7.
-LaTeX Font Info:    ... okay on input line 7.
-LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 7.
-LaTeX Font Info:    ... okay on input line 7.
-LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 7.
-LaTeX Font Info:    ... okay on input line 7.
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 8.
+LaTeX Font Info:    ... okay on input line 8.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 8.
+LaTeX Font Info:    ... okay on input line 8.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 8.
+LaTeX Font Info:    ... okay on input line 8.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 8.
+LaTeX Font Info:    ... okay on input line 8.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 8.
+LaTeX Font Info:    ... okay on input line 8.
+LaTeX Font Info:    Checking defaults for TU/lmr/m/n on input line 8.
+LaTeX Font Info:    ... okay on input line 8.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 8.
+LaTeX Font Info:    ... okay on input line 8.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 8.
+LaTeX Font Info:    ... okay on input line 8.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 8.
+LaTeX Font Info:    ... okay on input line 8.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 8.
+LaTeX Font Info:    ... okay on input line 8.
 
 Package fontspec Info: 
 (fontspec)             Adjusting the maths setup (use [no-math] to avoid
@@ -1221,63 +1225,63 @@ Package fontspec Info:
 
 \symlegacymaths=\mathgroup6
 LaTeX Font Info:    Overwriting symbol font `legacymaths' in version `bold'
-(Font)                  OT1/cmr/m/n --> OT1/cmr/bx/n on input line 7.
-LaTeX Font Info:    Redeclaring math accent \acute on input line 7.
-LaTeX Font Info:    Redeclaring math accent \grave on input line 7.
-LaTeX Font Info:    Redeclaring math accent \ddot on input line 7.
-LaTeX Font Info:    Redeclaring math accent \tilde on input line 7.
-LaTeX Font Info:    Redeclaring math accent \bar on input line 7.
-LaTeX Font Info:    Redeclaring math accent \breve on input line 7.
-LaTeX Font Info:    Redeclaring math accent \check on input line 7.
-LaTeX Font Info:    Redeclaring math accent \hat on input line 7.
-LaTeX Font Info:    Redeclaring math accent \dot on input line 7.
-LaTeX Font Info:    Redeclaring math accent \mathring on input line 7.
-LaTeX Font Info:    Redeclaring math symbol \Gamma on input line 7.
-LaTeX Font Info:    Redeclaring math symbol \Delta on input line 7.
-LaTeX Font Info:    Redeclaring math symbol \Theta on input line 7.
-LaTeX Font Info:    Redeclaring math symbol \Lambda on input line 7.
-LaTeX Font Info:    Redeclaring math symbol \Xi on input line 7.
-LaTeX Font Info:    Redeclaring math symbol \Pi on input line 7.
-LaTeX Font Info:    Redeclaring math symbol \Sigma on input line 7.
-LaTeX Font Info:    Redeclaring math symbol \Upsilon on input line 7.
-LaTeX Font Info:    Redeclaring math symbol \Phi on input line 7.
-LaTeX Font Info:    Redeclaring math symbol \Psi on input line 7.
-LaTeX Font Info:    Redeclaring math symbol \Omega on input line 7.
-LaTeX Font Info:    Redeclaring math symbol \mathdollar on input line 7.
-LaTeX Font Info:    Redeclaring symbol font `operators' on input line 7.
+(Font)                  OT1/cmr/m/n --> OT1/cmr/bx/n on input line 8.
+LaTeX Font Info:    Redeclaring math accent \acute on input line 8.
+LaTeX Font Info:    Redeclaring math accent \grave on input line 8.
+LaTeX Font Info:    Redeclaring math accent \ddot on input line 8.
+LaTeX Font Info:    Redeclaring math accent \tilde on input line 8.
+LaTeX Font Info:    Redeclaring math accent \bar on input line 8.
+LaTeX Font Info:    Redeclaring math accent \breve on input line 8.
+LaTeX Font Info:    Redeclaring math accent \check on input line 8.
+LaTeX Font Info:    Redeclaring math accent \hat on input line 8.
+LaTeX Font Info:    Redeclaring math accent \dot on input line 8.
+LaTeX Font Info:    Redeclaring math accent \mathring on input line 8.
+LaTeX Font Info:    Redeclaring math symbol \Gamma on input line 8.
+LaTeX Font Info:    Redeclaring math symbol \Delta on input line 8.
+LaTeX Font Info:    Redeclaring math symbol \Theta on input line 8.
+LaTeX Font Info:    Redeclaring math symbol \Lambda on input line 8.
+LaTeX Font Info:    Redeclaring math symbol \Xi on input line 8.
+LaTeX Font Info:    Redeclaring math symbol \Pi on input line 8.
+LaTeX Font Info:    Redeclaring math symbol \Sigma on input line 8.
+LaTeX Font Info:    Redeclaring math symbol \Upsilon on input line 8.
+LaTeX Font Info:    Redeclaring math symbol \Phi on input line 8.
+LaTeX Font Info:    Redeclaring math symbol \Psi on input line 8.
+LaTeX Font Info:    Redeclaring math symbol \Omega on input line 8.
+LaTeX Font Info:    Redeclaring math symbol \mathdollar on input line 8.
+LaTeX Font Info:    Redeclaring symbol font `operators' on input line 8.
 LaTeX Font Info:    Encoding `OT1' has changed to `TU' for symbol font
-(Font)              `operators' in the math version `normal' on input line 7.
+(Font)              `operators' in the math version `normal' on input line 8.
 LaTeX Font Info:    Overwriting symbol font `operators' in version `normal'
-(Font)                  OT1/cmr/m/n --> TU/TimesNewRoman(0)/m/n on input line 7
+(Font)                  OT1/cmr/m/n --> TU/TimesNewRoman(0)/m/n on input line 8
 .
 LaTeX Font Info:    Encoding `OT1' has changed to `TU' for symbol font
-(Font)              `operators' in the math version `bold' on input line 7.
+(Font)              `operators' in the math version `bold' on input line 8.
 LaTeX Font Info:    Overwriting symbol font `operators' in version `bold'
 (Font)                  OT1/cmr/bx/n --> TU/TimesNewRoman(0)/m/n on input line 
-7.
+8.
 LaTeX Font Info:    Overwriting symbol font `operators' in version `normal'
 (Font)                  TU/TimesNewRoman(0)/m/n --> TU/TimesNewRoman(0)/m/n on 
-input line 7.
+input line 8.
 LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `normal'
 (Font)                  OT1/cmr/m/it --> TU/TimesNewRoman(0)/m/it on input line
- 7.
+ 8.
 LaTeX Font Info:    Overwriting math alphabet `\mathbf' in version `normal'
 (Font)                  OT1/cmr/bx/n --> TU/TimesNewRoman(0)/b/n on input line 
-7.
+8.
 LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `normal'
-(Font)                  OT1/cmss/m/n --> TU/lmss/m/n on input line 7.
+(Font)                  OT1/cmss/m/n --> TU/lmss/m/n on input line 8.
 LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `normal'
-(Font)                  OT1/cmtt/m/n --> TU/lmtt/m/n on input line 7.
+(Font)                  OT1/cmtt/m/n --> TU/lmtt/m/n on input line 8.
 LaTeX Font Info:    Overwriting symbol font `operators' in version `bold'
 (Font)                  TU/TimesNewRoman(0)/m/n --> TU/TimesNewRoman(0)/b/n on 
-input line 7.
+input line 8.
 LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `bold'
 (Font)                  OT1/cmr/bx/it --> TU/TimesNewRoman(0)/b/it on input lin
-e 7.
+e 8.
 LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `bold'
-(Font)                  OT1/cmss/bx/n --> TU/lmss/b/n on input line 7.
+(Font)                  OT1/cmss/bx/n --> TU/lmss/b/n on input line 8.
 LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `bold'
-(Font)                  OT1/cmtt/m/n --> TU/lmtt/b/n on input line 7.
+(Font)                  OT1/cmtt/m/n --> TU/lmtt/b/n on input line 8.
 Package caption Info: Begin \AtBeginDocument code.
 Package caption Info: float package is loaded.
 Package caption Info: floatrow package is loaded.
@@ -1338,13 +1342,13 @@ Package: fr-longtable 2007/11/28 v0.1b (beta) floatrow: additions for longtable
 * \@reversemarginfalse
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
-LaTeX Info: Redefining \microtypecontext on input line 7.
-Package microtype Info: Applying patch `item' on input line 7.
-Package microtype Info: Applying patch `toc' on input line 7.
-Package microtype Info: Applying patch `eqnum' on input line 7.
-Package microtype Info: Applying patch `footnote' on input line 7.
-Package microtype Info: Applying patch `verbatim' on input line 7.
-LaTeX Info: Redefining \microtypesetup on input line 7.
+LaTeX Info: Redefining \microtypecontext on input line 8.
+Package microtype Info: Applying patch `item' on input line 8.
+Package microtype Info: Applying patch `toc' on input line 8.
+Package microtype Info: Applying patch `eqnum' on input line 8.
+Package microtype Info: Applying patch `footnote' on input line 8.
+Package microtype Info: Applying patch `verbatim' on input line 8.
+LaTeX Info: Redefining \microtypesetup on input line 8.
 Package microtype Info: Character protrusion enabled (level 2).
 Package microtype Info: Using default protrusion set `alltext'.
 Package microtype Info: No adjustment of tracking.
@@ -1354,7 +1358,7 @@ Package microtype Info: Loading generic protrusion settings for font family
 (microtype)             `TimesNewRoman' (encoding: TU).
 (microtype)             For optimal results, create family-specific settings.
 (microtype)             See the microtype manual for details.
-Package hyperref Info: Link coloring ON on input line 7.
+Package hyperref Info: Link coloring ON on input line 8.
 (TA.out) (TA.out)
 \@outlinefile=\write4
 \openout4 = `TA.out'.
@@ -1419,8 +1423,8 @@ Package biblatex Info: Automatic encoding selection.
 Package biblatex Info: Trying to load bibliographic data...
 Package biblatex Info: ... file 'TA.bbl' found.
  (TA.bbl)
-Package biblatex Info: Reference section=0 on input line 7.
-Package biblatex Info: Reference segment=0 on input line 7.
+Package biblatex Info: Reference section=0 on input line 8.
+Package biblatex Info: Reference segment=0 on input line 8.
 Package babel Info: Main language set to 'indonesian'.
  (1 Halaman Judul.tex
 File: images/ganesha.jpg Graphic file (type bmp)
@@ -1477,4 +1481,1030 @@ File: mt-msb.cfg 2005/06/01 v1.0 microtype config. file: AMS symbols (b) (RS)
 )
 (C:\Users\Habibie Marjan\AppData\Local\Programs\MiKTeX\tex/latex/microtype\mt-c
 mr.cfg
-File: mt-cmr.cfg 2013/05/19 v2.2
+File: mt-cmr.cfg 2013/05/19 v2.2 microtype config. file: Computer Modern Roman 
+(RS)
+)
+Overfull \hbox (64.45271pt too wide) in paragraph at lines 47--52
+ [][] 
+ []
+
+) (3a Pernyataan Orisinalitas.tex
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [3]
+[4
+
+]
+Underfull \hbox (badness 10000) in paragraph at lines 10--14
+
+ []
+
+) (3b Pernyataan Penggunaan AI.tex [5] [6
+
+]
+Underfull \hbox (badness 10000) in paragraph at lines 3--7
+
+ []
+
+) (4 Abstrak.tex [7] [8
+
+]) (5 Kata Pengantar.tex [9] [10
+
+]) [11]
+*geometry* verbose mode - [ newgeometry ] result:
+* driver: xetex
+* paper: a4paper
+* layout: <same size as paper>
+* layoutoffset:(h,v)=(0.0pt,0.0pt)
+* modes: twoside 
+* h-part:(L,W,R)=(113.81102pt, 398.3386pt, 85.35826pt)
+* v-part:(T,H,B)=(85.35826pt, 674.33032pt, 85.35826pt)
+* \paperwidth=597.50787pt
+* \paperheight=845.04684pt
+* \textwidth=398.3386pt
+* \textheight=674.33032pt
+* \oddsidemargin=41.54103pt
+* \evensidemargin=13.08827pt
+* \topmargin=-18.78552pt
+* \headheight=12.0pt
+* \headsep=19.8738pt
+* \topskip=12.0pt
+* \footskip=30.0pt
+* \marginparwidth=88.0pt
+* \marginparsep=7.0pt
+* \columnsep=10.0pt
+* \skip\footins=10.8pt plus 4.0pt minus 2.0pt
+* \hoffset=0.0pt
+* \voffset=0.0pt
+* \mag=1000
+* \@twocolumnfalse
+* \@twosidetrue
+* \@mparswitchtrue
+* \@reversemarginfalse
+* (1in=72.27pt=25.4mm, 1cm=28.453pt)
+
+
+(6 Daftar Isi.tex [12
+
+
+] (TA.toc
+Overfull \hbox (8.4671pt too wide) in paragraph at lines 229--229
+ [][] [][][]\TU/TimesNewRoman(0)/m/n/12 Identifikasi Masalah Pengguna Perangkat
+ Lunak Audit Ener- 
+ []
+
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [13])
+\tf@toc=\write5
+\openout5 = `TA.toc'.
+
+)
+(7 Daftar Gambar.tex [14] (TA.lof)
+\tf@lof=\write6
+\openout6 = `TA.lof'.
+
+) (8 Daftar Tabel.tex [15
+
+] [16
+
+] (TA.lot
+Underfull \vbox (badness 2744) has occurred while \output is active []
+
+ [17])
+\tf@lot=\write7
+\openout7 = `TA.lot'.
+
+)
+(9 Daftar Persamaan.tex [18] (TA.equ)
+\tf@equ=\write8
+\openout8 = `TA.equ'.
+
+) (10 Daftar Algoritma.tex [19
+
+
+] [20
+
+]
+(TA.loa)
+\tf@loa=\write9
+\openout9 = `TA.loa'.
+
+) (11 Daftar Listing.tex [21
+
+] [22
+
+] (TA.lol)
+\tf@lol=\write10
+\openout10 = `TA.lol'.
+
+) (12 Daftar Singkatan.tex
+[23
+
+] [24
+
+]) (13 Daftar Simbol.tex [25] [26
+
+]) [27] [28
+
+] (Bab I - Pendahuluan.tex
+Bab I.
+[1
+
+
+] [2]
+Underfull \vbox (badness 1817) has occurred while \output is active []
+
+ [3]
+File: images/waterfall.png Graphic file (type bmp)
+<images/waterfall.png>
+
+[4]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [5])
+(Bab II - Studi.tex [6]
+Bab II.
+[7
+
+
+]
+Underfull \vbox (badness 1412) has occurred while \output is active []
+
+ [8]
+Underfull \vbox (badness 7722) has occurred while \output is active []
+
+ [9]
+[10] [11]
+Underfull \vbox (badness 1412) has occurred while \output is active []
+
+ [12]
+[13] [14] [15] [16] (tables/tabelpenelitianterdahulu.tex
+\LebarBersih=\skip143
+\KolomDeskripsi=\skip144
+\KolomIsi=\skip145
+\LebarTabel=\skip146
+
+Underfull \hbox (badness 1286) in paragraph at lines 71--71
+[]|\TU/TimesNewRoman(0)/m/n/12 Melakukan audit energi
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 71--71
+\TU/TimesNewRoman(0)/m/n/12 gedung dengan pe-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 71--71
+\TU/TimesNewRoman(0)/m/n/12 ngukuran parameter
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 71--71
+[]|\TU/TimesNewRoman(0)/m/n/12 Menghasilkan data pe-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 71--71
+\TU/TimesNewRoman(0)/m/n/12 ngukuran yang akurat
+ []
+
+
+Underfull \hbox (badness 1286) in paragraph at lines 71--71
+\TU/TimesNewRoman(0)/m/n/12 kasi pemborosan energi
+ []
+
+
+Underfull \hbox (badness 2884) in paragraph at lines 71--71
+[]|\TU/TimesNewRoman(0)/m/n/12 Proses audit dan anali-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 77--77
+[]|\TU/TimesNewRoman(0)/m/n/12 Menganalisis konsumsi
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 77--77
+\TU/TimesNewRoman(0)/m/n/12 energi gedung dengan
+ []
+
+
+Underfull \hbox (badness 3323) in paragraph at lines 77--77
+\TU/TimesNewRoman(0)/m/n/12 fokus pada sistem tata
+ []
+
+
+Underfull \hbox (badness 2556) in paragraph at lines 77--77
+\TU/TimesNewRoman(0)/m/n/12 udara dan pencahayaan
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 77--77
+\TU/TimesNewRoman(0)/m/n/12 dan pola penggunaan
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 77--77
+[]|\TU/TimesNewRoman(0)/m/n/12 Memberikan gambaran
+ []
+
+
+Underfull \hbox (badness 1038) in paragraph at lines 83--83
+\TU/TimesNewRoman(0)/m/n/12 hitung nilai IKE secara
+ []
+
+
+Underfull \hbox (badness 1803) in paragraph at lines 83--83
+\TU/TimesNewRoman(0)/m/n/12 otomatis dari data kon-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 83--83
+[]|\TU/TimesNewRoman(0)/m/n/12 Otomasi perhitungan
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 83--83
+\TU/TimesNewRoman(0)/m/n/12 IKE mengurangi ke-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 83--83
+\TU/TimesNewRoman(0)/m/n/12 salahan manual dan
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 83--83
+\TU/TimesNewRoman(0)/m/n/12 mempercepat proses
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 83--83
+\TU/TimesNewRoman(0)/m/n/12 pada perhitungan IKE
+ []
+
+
+Underfull \hbox (badness 4660) in paragraph at lines 83--83
+\TU/TimesNewRoman(0)/m/n/12 dan belum mendukung
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 89--89
+[]|\TU/TimesNewRoman(0)/m/n/12 Menghitung IKE dan
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 89--89
+\TU/TimesNewRoman(0)/m/n/12 menggabungkannya
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 89--89
+\TU/TimesNewRoman(0)/m/n/12 dengan metode pe-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 89--89
+\TU/TimesNewRoman(0)/m/n/12 ngambilan keputusan
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 89--89
+\TU/TimesNewRoman(0)/m/n/12 multikriteria untuk
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 89--89
+\TU/TimesNewRoman(0)/m/n/12 menentukan prioritas
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 89--89
+[]|\TU/TimesNewRoman(0)/m/n/12 Menyediakan pende-
+ []
+
+
+Underfull \hbox (badness 3158) in paragraph at lines 89--89
+\TU/TimesNewRoman(0)/m/n/12 katan terstruktur dalam
+ []
+
+
+Underfull \hbox (badness 1629) in paragraph at lines 89--89
+[]|\TU/TimesNewRoman(0)/m/n/12 Belum diimplementasik-
+ []
+
+
+Underfull \hbox (badness 5105) in paragraph at lines 89--89
+\TU/TimesNewRoman(0)/m/n/12 kat lunak audit energi
+ []
+
+
+Underfull \hbox (badness 5578) in paragraph at lines 95--95
+[]|\TU/TimesNewRoman(0)/m/n/12 Mengkaji peran sistem
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 95--95
+\TU/TimesNewRoman(0)/m/n/12 pendukung audit dan
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 95--95
+\TU/TimesNewRoman(0)/m/n/12 tingkat restriktivitas
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 95--95
+\TU/TimesNewRoman(0)/m/n/12 sistem dalam mempe-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 95--95
+\TU/TimesNewRoman(0)/m/n/12 ngaruhi kualitas dan
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 95--95
+[]|\TU/TimesNewRoman(0)/m/n/12 Memberikan kerangka
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 95--95
+\TU/TimesNewRoman(0)/m/n/12 konseptual desain sis-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 95--95
+\TU/TimesNewRoman(0)/m/n/12 tem audit berbantuan
+ []
+
+
+Underfull \hbox (badness 2538) in paragraph at lines 101--101
+\TU/TimesNewRoman(0)/m/n/12 ringkatan strategi peng-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 101--101
+[]|\TU/TimesNewRoman(0)/m/n/12 Menyediakan kerangka
+ []
+
+
+Underfull \hbox (badness 1515) in paragraph at lines 101--101
+\TU/TimesNewRoman(0)/m/n/12 dan kualitas daya yang
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 101--101
+\TU/TimesNewRoman(0)/m/n/12 komprehensif beserta
+ []
+
+
+Underfull \hbox (badness 5592) in paragraph at lines 101--101
+\TU/TimesNewRoman(0)/m/n/12 indikator ECI/IKE dan
+ []
+
+
+Underfull \hbox (badness 2990) in paragraph at lines 101--101
+\TU/TimesNewRoman(0)/m/n/12 ngukuran, evaluasi am-
+ []
+
+
+Underfull \hbox (badness 1454) in paragraph at lines 101--101
+\TU/TimesNewRoman(0)/m/n/12 bang batas faktor daya,
+ []
+
+
+Underfull \hbox (badness 1515) in paragraph at lines 101--101
+\TU/TimesNewRoman(0)/m/n/12 pa sistem perangkat lu-
+ []
+
+
+Underfull \hbox (badness 3148) in paragraph at lines 107--107
+\TU/TimesNewRoman(0)/m/n/12 dung akademik dengan
+ []
+
+
+Underfull \hbox (badness 3612) in paragraph at lines 107--107
+\TU/TimesNewRoman(0)/m/it/12 cost\TU/TimesNewRoman(0)/m/n/12 ) serta menerapkan
+
+ []
+
+
+Underfull \hbox (badness 1540) in paragraph at lines 107--107
+\TU/TimesNewRoman(0)/m/n/12 lam menekan konsumsi
+ []
+
+
+Underfull \hbox (badness 3536) in paragraph at lines 107--107
+\TU/TimesNewRoman(0)/m/n/12 energi di luar jam ak-
+ []
+
+
+Underfull \hbox (badness 6641) in paragraph at lines 107--107
+\TU/TimesNewRoman(0)/m/n/12 ta belum menyediakan
+ []
+
+[17] [18] [19])
+File: images/fitriinput.png Graphic file (type bmp)
+<images/fitriinput.png>
+File: images/fitrioutput.png Graphic file (type bmp)
+<images/fitrioutput.png>
+
+
+LaTeX Warning: `h' float specifier changed to `ht'.
+
+[20]) (Bab III - Analisis dan Desain.tex [21] [22
+
+]
+Bab III.
+[23
+
+]
+File: images/as-is.png Graphic file (type bmp)
+<images/as-is.png>
+ [24] [25]
+Overfull \hbox (1.29663pt too wide) in paragraph at lines 60--61
+[]\TU/TimesNewRoman(0)/m/n/12 Wawancara bertujuan untuk memperoleh gambaran men
+genai parameter yang umum
+ []
+
+
+Underfull \vbox (badness 1412) has occurred while \output is active []
+
+ [26]
+(tables/tabelproblem.tex
+Overfull \hbox (1.08473pt too wide) in paragraph at lines 45--45
+[]|\TU/TimesNewRoman(0)/m/n/12 Perhitungan 
+ []
+
+[27])
+Overfull \hbox (0.3996pt too wide) in paragraph at lines 72--72
+|[]\TU/TimesNewRoman(0)/b/n/12 Kebutuhan Fungsional Perangkat Lunak Audit Energ
+i Kelistrikan Ge-
+ []
+
+[28] (tables/tabelfr.tex
+Overfull \hbox (1.11989pt too wide) in paragraph at lines 72--72
+[]|\TU/TimesNewRoman(0)/b/n/12 Kebutuhan|  
+ []
+
+
+Overfull \hbox (1.11989pt too wide) in paragraph at lines 72--72
+[]|\TU/TimesNewRoman(0)/b/n/12 Kebutuhan|  
+ []
+
+
+Overfull \hbox (1.08473pt too wide) in paragraph at lines 72--72
+[]|\TU/TimesNewRoman(0)/m/n/12 Normalisasi 
+ []
+
+
+Overfull \hbox (8.41481pt too wide) in paragraph at lines 72--72
+[]|\TU/TimesNewRoman(0)/m/n/12 Penyimpanan 
+ []
+
+
+Overfull \hbox (1.08473pt too wide) in paragraph at lines 72--72
+[]|\TU/TimesNewRoman(0)/m/n/12 Perhitungan 
+ []
+
+[29]) (tables/tabelnr.tex
+Overfull \hbox (5.74294pt too wide) in paragraph at lines 41--41
+[]|\TU/TimesNewRoman(0)/m/it/12 Performance|  
+ []
+
+[30])
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [31]
+(tables/tabelaltsolusi.tex
+Underfull \hbox (badness 5475) in paragraph at lines 37--37
+\TU/TimesNewRoman(0)/m/n/12 ronisasi saat koneksi
+ []
+
+
+Overfull \hbox (2.18648pt too wide) in paragraph at lines 37--37
+[]|\TU/TimesNewRoman(0)/m/n/12 Meminimalkan
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 37--37
+\TU/TimesNewRoman(0)/m/n/12 kehilangan
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 37--37
+\TU/TimesNewRoman(0)/m/n/12 data dan
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 37--37
+\TU/TimesNewRoman(0)/m/n/12 mempercepat
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 37--37
+\TU/TimesNewRoman(0)/m/n/12 pemasukan
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 37--37
+[]|\TU/TimesNewRoman(0)/m/n/12 Membutuhkan
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 37--37
+\TU/TimesNewRoman(0)/m/n/12 logika sink-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 37--37
+\TU/TimesNewRoman(0)/m/n/12 ronisasi dan
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 37--37
+\TU/TimesNewRoman(0)/m/n/12 resolusi kon-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 37--37
+[]|\TU/TimesNewRoman(0)/m/n/12 Mesin perhitungan
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 37--37
+\TU/TimesNewRoman(0)/m/n/12 yang menyimpan
+ []
+
+
+Underfull \hbox (badness 6094) in paragraph at lines 37--37
+\TU/TimesNewRoman(0)/m/n/12 jejak aturan, sumber
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 37--37
+\TU/TimesNewRoman(0)/m/n/12 sehingga setiap ha-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 37--37
+\TU/TimesNewRoman(0)/m/n/12 sil dapat ditelusuri
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 37--37
+[]|\TU/TimesNewRoman(0)/m/n/12 Meningkatkan
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 37--37
+\TU/TimesNewRoman(0)/m/n/12 transparansi
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 37--37
+\TU/TimesNewRoman(0)/m/n/12 dan akunta-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 37--37
+\TU/TimesNewRoman(0)/m/n/12 bilitas hasil
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 37--37
+[]|\TU/TimesNewRoman(0)/m/n/12 Membutuhkan
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 37--37
+\TU/TimesNewRoman(0)/m/n/12 rancangan
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 37--37
+\TU/TimesNewRoman(0)/m/n/12 metadata dan
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 37--37
+\TU/TimesNewRoman(0)/m/n/12 penyimpanan
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 37--37
+\TU/TimesNewRoman(0)/m/n/12 data yang
+ []
+
+
+Underfull \hbox (badness 3895) in paragraph at lines 37--37
+[]|\TU/TimesNewRoman(0)/m/n/12 Antarmuka konfigura-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 37--37
+[]|\TU/TimesNewRoman(0)/m/n/12 Memberikan
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 37--37
+\TU/TimesNewRoman(0)/m/n/12 fleksibilitas
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 37--37
+\TU/TimesNewRoman(0)/m/n/12 tinggi bagi
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 37--37
+\TU/TimesNewRoman(0)/m/n/12 auditor dan
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 37--37
+\TU/TimesNewRoman(0)/m/n/12 memudahkan
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 37--37
+\TU/TimesNewRoman(0)/m/n/12 pembaruan
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 37--37
+[]|\TU/TimesNewRoman(0)/m/n/12 Membutuhkan
+ []
+
+
+Underfull \hbox (badness 1112) in paragraph at lines 37--37
+\TU/TimesNewRoman(0)/m/n/12 ta kelola agar
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 37--37
+\TU/TimesNewRoman(0)/m/n/12 perubahan
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 37--37
+\TU/TimesNewRoman(0)/m/n/12 aturan tidak
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 37--37
+\TU/TimesNewRoman(0)/m/n/12 memengaruhi
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 37--37
+\TU/TimesNewRoman(0)/m/n/12 konsistensi
+ []
+
+[32]) (tables/tabeldeskripsiparameteras.tex
+Overfull \hbox (4.64723pt too wide) in paragraph at lines 50--50
+[]|\TU/TimesNewRoman(0)/m/n/12 Transparansi 
+ []
+
+
+Overfull \hbox (1.07301pt too wide) in paragraph at lines 50--50
+[]|\TU/TimesNewRoman(0)/m/n/12 Kemudahan 
+ []
+
+[33] [34]) (tables/tabelpenentuansolusi.tex) [35]
+File: images/to-be.png Graphic file (type bmp)
+<images/to-be.png>
+
+
+LaTeX Warning: `h' float specifier changed to `ht'.
+
+[36]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [37]
+(tables/tabelperbandinganasisdantobe.tex
+Underfull \hbox (badness 1590) in paragraph at lines 61--61
+[]|\TU/TimesNewRoman(0)/m/n/12 Data diperoleh dari tagihan
+ []
+
+
+Underfull \hbox (badness 3312) in paragraph at lines 61--61
+\TU/TimesNewRoman(0)/m/n/12 keterbatasan sistem monito-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 61--61
+[]|\TU/TimesNewRoman(0)/m/n/12 Data dikumpulkan mela-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 61--61
+\TU/TimesNewRoman(0)/m/n/12 lui aplikasi berbasis web
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 61--61
+\TU/TimesNewRoman(0)/m/n/12 dengan dukungan operasi
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 61--61
+\TU/TimesNewRoman(0)/m/n/12 luring, sehingga auditor
+ []
+
+
+Underfull \hbox (badness 5161) in paragraph at lines 61--61
+\TU/TimesNewRoman(0)/m/n/12 konsisten tanpa bergantung
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 61--61
+\TU/TimesNewRoman(0)/m/n/12 pada ketersediaan koneksi
+ []
+
+
+Underfull \hbox (badness 4634) in paragraph at lines 61--61
+\TU/TimesNewRoman(0)/m/n/12 manual ke \TU/TimesNewRoman(0)/m/it/12 spreadsheet 
+\TU/TimesNewRoman(0)/m/n/12 de-
+ []
+
+
+Underfull \hbox (badness 1087) in paragraph at lines 61--61
+\TU/TimesNewRoman(0)/m/n/12 kanisme impor data dengan
+ []
+
+
+Underfull \hbox (badness 3128) in paragraph at lines 61--61
+[]|\TU/TimesNewRoman(0)/m/n/12 Proses audit sering bergan-
+ []
+
+
+Underfull \hbox (badness 3942) in paragraph at lines 61--61
+\TU/TimesNewRoman(0)/m/n/12 tung pada ketersediaan ko-
+ []
+
+
+Underfull \hbox (badness 3302) in paragraph at lines 61--61
+\TU/TimesNewRoman(0)/m/n/12 menghambat aktivitas audit
+ []
+
+
+Underfull \hbox (badness 3333) in paragraph at lines 61--61
+\TU/TimesNewRoman(0)/m/n/12 gunakan pendekatan aplika-
+ []
+
+
+Underfull \hbox (badness 1565) in paragraph at lines 61--61
+\TU/TimesNewRoman(0)/m/n/12 si web luring, sehingga se-
+ []
+
+
+Underfull \hbox (badness 1810) in paragraph at lines 61--61
+[]|\TU/TimesNewRoman(0)/m/n/12 Perhitungan indikator seper-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 61--61
+[]|\TU/TimesNewRoman(0)/m/n/12 Perhitungan indikator di-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 61--61
+\TU/TimesNewRoman(0)/m/n/12 lakukan secara otomatis
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 61--61
+\TU/TimesNewRoman(0)/m/n/12 berdasarkan aturan yang
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 61--61
+\TU/TimesNewRoman(0)/m/n/12 telah ditetapkan, sehingga
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 61--61
+[]|\TU/TimesNewRoman(0)/m/n/12 Laporan dihasilkan secara
+ []
+
+
+Underfull \hbox (badness 1874) in paragraph at lines 61--61
+\TU/TimesNewRoman(0)/m/n/12 otomatis oleh sistem berda-
+ []
+
+
+Underfull \hbox (badness 2119) in paragraph at lines 61--61
+\TU/TimesNewRoman(0)/m/n/12 hingga mempercepat proses
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 61--61
+\TU/TimesNewRoman(0)/m/n/12 pelaporan dan mengurangi
+ []
+
+
+Underfull \hbox (badness 1577) in paragraph at lines 61--61
+[]|\TU/TimesNewRoman(0)/m/n/12 Hasil audit disajikan dalam
+ []
+
+
+Underfull \hbox (badness 2980) in paragraph at lines 61--61
+\TU/TimesNewRoman(0)/m/n/12 sumsi dan identifikasi area
+ []
+
+
+Underfull \hbox (badness 3158) in paragraph at lines 61--61
+[]|\TU/TimesNewRoman(0)/m/n/12 Data dan laporan audit di-
+ []
+
+
+Underfull \hbox (badness 3503) in paragraph at lines 61--61
+[]|\TU/TimesNewRoman(0)/m/n/12 Seluruh data dan hasil au-
+ []
+
+[38] [39])
+File: images/arch.png Graphic file (type bmp)
+<images/arch.png>
+
+
+LaTeX Warning: `h' float specifier changed to `ht'.
+
+[40] (tables/tabelaktor.tex [41])
+File: images/usecase.png Graphic file (type bmp)
+<images/usecase.png>
+ [42] (tables/tabeluc.tex
+Overfull \hbox (6.2289pt too wide) in paragraph at lines 61--61
+[]|\TU/TimesNewRoman(0)/b/n/12 Fungsi|  
+ []
+
+
+Overfull \hbox (2.20937pt too wide) in paragraph at lines 61--61
+[]|\TU/TimesNewRoman(0)/b/n/12 Aktor|  
+ []
+
+
+Overfull \hbox (6.2289pt too wide) in paragraph at lines 61--61
+[]|\TU/TimesNewRoman(0)/b/n/12 Fungsi|  
+ []
+
+
+Overfull \hbox (2.20937pt too wide) in paragraph at lines 61--61
+[]|\TU/TimesNewRoman(0)/b/n/12 Aktor|  
+ []
+
+
+Underfull \hbox (badness 1127) in paragraph at lines 61--61
+[]|\TU/TimesNewRoman(0)/m/n/12 Membuat dan mengelola proyek audit
+ []
+
+
+Overfull \hbox (7.74684pt too wide) in paragraph at lines 61--61
+[]|\TU/TimesNewRoman(0)/m/n/12 Memasukkan 
+ []
+
+
+Overfull \hbox (5.7488pt too wide) in paragraph at lines 61--61
+[]|\TU/TimesNewRoman(0)/m/n/12 Memvalidasi 
+ []
+
+
+Overfull \hbox (3.08269pt too wide) in paragraph at lines 61--61
+[]|\TU/TimesNewRoman(0)/m/n/12 Mensinkron- 
+ []
+
+
+Overfull \hbox (1.75856pt too wide) in paragraph at lines 61--61
+[]|\TU/TimesNewRoman(0)/m/n/12 Menghitung 
+ []
+
+
+Underfull \hbox (badness 2452) in paragraph at lines 61--61
+\TU/TimesNewRoman(0)/m/n/12 masuk IKE dan evaluasi faktor daya
+ []
+
+[43])
+File: images/er.png Graphic file (type bmp)
+<images/er.png>
+
+
+LaTeX Warning: `h' float specifier changed to `ht'.
+
+[44] (tables/tabelentitas.tex
+Overfull \hbox (6.2289pt too wide) in paragraph at lines 84--84
+[]|\TU/TimesNewRoman(0)/b/n/12 Fungsi|  
+ []
+
+
+Overfull \hbox (6.2289pt too wide) in paragraph at lines 84--84
+[]|\TU/TimesNewRoman(0)/b/n/12 Fungsi|  
+ []
+
+
+Overfull \hbox (4.42458pt too wide) in paragraph at lines 84--84
+[]|\TU/TimesNewRoman(0)/m/n/12 ProyekAudit|  
+ []
+
+
+Underfull \hbox (badness 1635) in paragraph at lines 84--84
+[]|\TU/TimesNewRoman(0)/m/n/12 Menyimpan informasi mengenai gedung yang
+ []
+
+
+Underfull \hbox (badness 1092) in paragraph at lines 84--84
+[]|\TU/TimesNewRoman(0)/m/n/12 Menyimpan hasil penilaian atau \TU/TimesNewRoman
+(0)/m/it/12 scoring \TU/TimesNewRoman(0)/m/n/12 audit
+ []
+
+
+Underfull \hbox (badness 1642) in paragraph at lines 84--84
+[]|\TU/TimesNewRoman(0)/m/n/12 Menyimpan informasi mengenai standar audit
+ []
+
+[45])) (Bab IV - Implementasi.tex [46] [47] [48]
+Bab IV.
+) (Bab VI - Evaluasi.tex [49
+
+
+] [50
+
+]
+Bab V.
+) (Bab VII - Penutup.tex [51
+
+] [52
+
+]
+Bab VI.
+) [53
+
+] [54
+
+] [55
+
+]
+Overfull \hbox (6.50998pt too wide) in paragraph at lines 65--65
+\TU/TimesNewRoman(0)/m/it/12 tarif tenaga listrik yang disediakan oleh pt perus
+ahaan listrik negara (persero)
+ []
+
+(Lampiran-A.tex [56]
+Lampiran A.
+(tables/tabelrincianwawancara.tex) (tables/tabeltranskripwawancara.tex
+Underfull \hbox (badness 1077) in paragraph at lines 81--81
+[]|\TU/TimesNewRoman(0)/m/n/12 Parameter utama meliputi kebutuhan pene-
+ []
+
+
+Underfull \hbox (badness 4726) in paragraph at lines 81--81
+[]|\TU/TimesNewRoman(0)/m/n/12 Pengumpulan data masih sulit dilakukan,
+ []
+
+
+Underfull \hbox (badness 7415) in paragraph at lines 81--81
+[]|\TU/TimesNewRoman(0)/m/n/12 Antarmuka diharapkan mudah digunakan
+ []
+
+[57
+
+
+] [58]) (tables/tabelrincianwawancara2.tex [59])
+(tables/tabeltranskripwawancara2.tex [60] [61])
+(tables/tabelrincianwawancara3.tex [62]) (tables/tabeltranskripwawancara3.tex
+Underfull \hbox (badness 1584) in paragraph at lines 67--67
+\TU/TimesNewRoman(0)/m/n/12 lah karakteristik penggunaan beban listrik,
+ []
+
+[63] [64] [65])) [66]
+
+Package caption Warning: Unused \captionsetup[lstlisting] on input line 272.
+See the caption package documentation for explanation.
+
+
+Package caption Warning: Unused \captionsetup[algorithm] on input line 283.
+See the caption package documentation for explanation.
+
+(TA.aux)
+ ***********
+LaTeX2e <2026-06-01>
+L3 programming layer <2026-09-09>
+ ***********
+Package rerunfilecheck Info: File `TA.out' has not changed.
+(rerunfilecheck)             Checksum: 4B28A9AED18859F280CF1952916AA54C;10866.
+Package logreq Info: Writing requests to 'TA.run.xml'.
+\openout1 = `TA.run.xml'.
+
+ ) 
+Here is how much of TeX's memory you used:
+ 33800 strings out of 402511
+ 658104 string characters out of 5434114
+ 1864687 words of memory out of 5000000
+ 62479 multiletter control sequences out of 15000+600000
+ 633694 words of font info for 84 fonts, out of 8000000 for 9000
+ 1348 hyphenation exceptions out of 8191
+ 91i,12n,141p,2293b,8074s stack positions out of 10000i,1000n,20000p,200000b,200000s
+
+Output written on TA.pdf (94 pages).
