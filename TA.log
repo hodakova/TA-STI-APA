@@ -1,4 +1,4 @@
-This is XeTeX, Version 3.141592653-2.6-0.999998 (MiKTeX 26.5) (preloaded format=xelatex 2026.10.14)  3 DEC 2026 13:31
+This is XeTeX, Version 3.141592653-2.6-0.999998 (MiKTeX 26.5) (preloaded format=xelatex 2026.10.14)  4 DEC 2026 12:45
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -1553,15 +1553,11 @@ Overfull \hbox (8.4671pt too wide) in paragraph at lines 229--229
  Lunak Audit Ener- 
  []
 
-
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
- [13])
+[13])
 \tf@toc=\write5
 \openout5 = `TA.toc'.
 
-)
-(7 Daftar Gambar.tex [14] (TA.lof)
+) (7 Daftar Gambar.tex [14] (TA.lof)
 \tf@lof=\write6
 \openout6 = `TA.lof'.
 
@@ -1569,7 +1565,8 @@ Underfull \vbox (badness 10000) has occurred while \output is active []
 
 ] [16
 
-] (TA.lot
+]
+(TA.lot
 Underfull \vbox (badness 2744) has occurred while \output is active []
 
  [17])
@@ -1925,7 +1922,7 @@ Bab III.
 File: images/as-is.png Graphic file (type bmp)
 <images/as-is.png>
  [24] [25]
-Overfull \hbox (1.29663pt too wide) in paragraph at lines 60--61
+Overfull \hbox (1.29663pt too wide) in paragraph at lines 62--63
 []\TU/TimesNewRoman(0)/m/n/12 Wawancara bertujuan untuk memperoleh gambaran men
 genai parameter yang umum
  []
@@ -1940,7 +1937,7 @@ Overfull \hbox (1.08473pt too wide) in paragraph at lines 45--45
  []
 
 [27])
-Overfull \hbox (0.3996pt too wide) in paragraph at lines 72--72
+Overfull \hbox (0.3996pt too wide) in paragraph at lines 74--74
 |[]\TU/TimesNewRoman(0)/b/n/12 Kebutuhan Fungsional Perangkat Lunak Audit Energ
 i Kelistrikan Ge-
  []
@@ -2181,11 +2178,7 @@ File: images/to-be.png Graphic file (type bmp)
 
 LaTeX Warning: `h' float specifier changed to `ht'.
 
-[36]
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
- [37]
-(tables/tabelperbandinganasisdantobe.tex
+[36] [37] (tables/tabelperbandinganasisdantobe.tex
 Underfull \hbox (badness 1590) in paragraph at lines 61--61
 []|\TU/TimesNewRoman(0)/m/n/12 Data diperoleh dari tagihan
  []
@@ -2327,16 +2320,20 @@ Underfull \hbox (badness 3503) in paragraph at lines 61--61
  []
 
 [38] [39])
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [40]
 File: images/arch.png Graphic file (type bmp)
 <images/arch.png>
+
+[41] (tables/tabelaktor.tex)
+File: images/usecase.png Graphic file (type bmp)
+<images/usecase.png>
 
 
 LaTeX Warning: `h' float specifier changed to `ht'.
 
-[40] (tables/tabelaktor.tex [41])
-File: images/usecase.png Graphic file (type bmp)
-<images/usecase.png>
- [42] (tables/tabeluc.tex
+[42] (tables/tabeluc.tex
 Overfull \hbox (6.2289pt too wide) in paragraph at lines 61--61
 []|\TU/TimesNewRoman(0)/b/n/12 Fungsi|  
  []
@@ -2386,14 +2383,10 @@ Underfull \hbox (badness 2452) in paragraph at lines 61--61
 \TU/TimesNewRoman(0)/m/n/12 masuk IKE dan evaluasi faktor daya
  []
 
-[43])
+[43]) [44]
 File: images/er.png Graphic file (type bmp)
 <images/er.png>
-
-
-LaTeX Warning: `h' float specifier changed to `ht'.
-
-[44] (tables/tabelentitas.tex
+ [45] (tables/tabelentitas.tex
 Overfull \hbox (6.2289pt too wide) in paragraph at lines 84--84
 []|\TU/TimesNewRoman(0)/b/n/12 Fungsi|  
  []
@@ -2424,7 +2417,7 @@ Underfull \hbox (badness 1642) in paragraph at lines 84--84
 []|\TU/TimesNewRoman(0)/m/n/12 Menyimpan informasi mengenai standar audit
  []
 
-[45])) (Bab IV - Implementasi.tex [46] [47] [48]
+[46] [47])) (Bab IV - Implementasi.tex [48]
 Bab IV.
 ) (Bab VI - Evaluasi.tex [49
 

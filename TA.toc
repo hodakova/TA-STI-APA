@@ -276,8 +276,8 @@
 \babel@toc {indonesian}{}\relax 
 \contentsline {section}{\numberline {III.4}Analisis Kondisi Audit Energi yang Akan Datang}{36}{section.3.4}%
 \contentsline {section}{\numberline {III.5}Perbandingan Kondisi Audit Energi Saat Ini dan Kondisi yang Akan Datang}{38}{section.3.5}%
-\contentsline {section}{\numberline {III.6}Desain Arsitektur Sistem Perangkat Lunak Audit Energi}{40}{section.3.6}%
-\contentsline {section}{\numberline {III.7}Desain Fungsional Sistem Perangkat Lunak Audit Energi}{41}{section.3.7}%
+\contentsline {section}{\numberline {III.6}Desain Arsitektur Sistem Perangkat Lunak Audit Energi}{41}{section.3.6}%
+\contentsline {section}{\numberline {III.7}Desain Fungsional Sistem Perangkat Lunak Audit Energi}{42}{section.3.7}%
 \contentsline {section}{\numberline {III.8}Desain Data Sistem Perangkat Lunak Audit Energi}{44}{section.3.8}%
 \contentsline {chapter}{\numberline {IV}IMPLEMENTASI}{49}{chapter.4}%
 \contentsline {chapter}{\numberline {V}EVALUASI}{51}{chapter.5}%

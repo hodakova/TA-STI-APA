@@ -43,6 +43,8 @@ Selain itu, keterbatasan instrumen pengukuran permanen dan \textit{submetering} 
     \label{gambar:proses-audit-saat-ini}
 \end{figure}
 
+\FloatBarrier
+
 Berdasarkan diagram pada Gambar~\ref{gambar:proses-audit-saat-ini}, alur tersebut merepresentasikan proses audit energi konvensional yang masih dilakukan secara manual atau semimanual sebagaimana dilaporkan dalam berbagai studi audit energi. Proses dimulai dari penentuan ruang lingkup audit, dilanjutkan dengan pengumpulan data konsumsi energi dan hasil pengukuran lapangan yang umumnya memiliki format beragam. Data tersebut kemudian dimasukkan secara manual ke dalam \textit{spreadsheet} untuk dilakukan perhitungan indikator konsumsi energi dan penyusunan laporan hasil audit. Diagram ini ditujukan sebagai ilustrasi proses audit energi konvensional yang masih banyak dijumpai pada praktik saat ini.
 
 Setiap tahap pada proses tersebut memiliki kendala yang cukup signifikan. Tahap pengumpulan data sering terkendala oleh keterbatasan \textit{submetering} dan ketidakteraturan format data, sehingga memerlukan waktu tambahan untuk pemeriksaan dan penyesuaian sebelum analisis dilakukan. Tahap pemasukan data manual pada \textit{spreadsheet} tidak dilengkapi dengan mekanisme pemeriksaan kesalahan, sehingga meningkatkan risiko kesalahan masukan. Pada tahap perhitungan, penggunaan formula yang tidak terdokumentasi secara baku menyebabkan hasil audit sulit distandardisasi dan direplikasi. Proses pelaporan juga memerlukan waktu yang relatif lama karena penyusunan laporan dilakukan secara manual tanpa dukungan template atau otomatisasi.
@@ -118,6 +120,8 @@ Dengan pendekatan aplikasi web luring, proses pengumpulan dan pengolahan awal da
     \label{gambar:proses-audit-yang-akan-datang}
 \end{figure}
 
+\FloatBarrier
+
 Berdasarkan Gambar~\ref{gambar:proses-audit-yang-akan-datang}, proses audit energi pada kondisi yang akan datang diawali dengan membuat proyek audit, yang berfungsi sebagai wadah untuk mendefinisikan ruang lingkup, periode audit, serta identitas bangunan yang diaudit. Tahap ini menggantikan pencatatan terpisah pada sistem manual dan menjadi dasar pengelolaan data audit secara terstruktur. Selanjutnya, pengumpulan dan pemasukan data audit dilakukan melalui perangkat lunak secara luring, sehingga auditor dapat melakukan pencatatan data lapangan tanpa bergantung pada ketersediaan jaringan.
 
 Data yang dimasukkan akan melalui proses validasi dan disimpan secara lokal di perangkat pengguna. Mekanisme ini memastikan bahwa data telah memenuhi aturan dasar sebelum dikirimkan ke sistem terpusat, serta mengurangi potensi kesalahan masukan yang umum terjadi pada proses berbasis \textit{spreadsheet}. Proses sinkronisasi data dilakukan ketika koneksi tersedia, di mana seluruh data lokal yang telah tervalidasi dikirim ke \textit{server} pusat. Pendekatan ini memungkinkan integrasi data secara bertahap tanpa mengganggu aktivitas audit lapangan.
@@ -140,6 +144,8 @@ Desain arsitektur sistem disusun untuk menggambarkan alur interaksi antarkompone
     \caption{Diagram Arsitektur Sistem Perangkat Lunak Audit Energi}
     \label{gambar:arch}
 \end{figure}
+
+\FloatBarrier
 
 Diagram arsitektur sistem pada Gambar~\ref{gambar:arch} menampilkan komponen utama sistem, yaitu Pengguna, \textit{Website Frontend}, Flask \textit{Backend}, dan Firestore Firebase \textit{Database}. Pengguna berinteraksi dengan sistem melalui \textit{Website Frontend}, yang menyediakan antarmuka untuk pemasukan data audit, pemantauan hasil audit, serta akses ke fitur-fitur lainnya. \textit{Website Frontend} akan meneruskan permintaan (\textit{request}) ke Flask \textit{Backend} untuk diproses sesuai dengan logika bisnis yang telah dirancang. Flask \textit{Backend} bertanggung jawab untuk memproses logika aplikasi, melakukan perhitungan indikator kinerja energi, serta mengelola alur kerja audit secara keseluruhan. Data yang diproses oleh Flask \textit{Backend} disimpan dan dikelola dalam Firestore Firebase \textit{Database}, yang menyediakan penyimpanan terpusat untuk data audit, histori audit, serta hasil perhitungan. Dengan desain arsitektur ini, sistem audit energi dapat berjalan secara efisien dan mendukung kebutuhan fungsional yang telah dirumuskan pada tahap analisis kebutuhan sebelumnya.
 
@@ -174,6 +180,8 @@ Desain data sistem disusun untuk menggambarkan struktur data yang digunakan dala
     \caption{Diagram Entitas-Relasi Perangkat Lunak Audit Energi}
     \label{gambar:er}
 \end{figure}
+
+\FloatBarrier
 
 Diagram entitas-relasi pada Gambar~\ref{gambar:er} menampilkan struktur data utama yang digunakan dalam sistem audit energi serta hubungan antarentitas yang terlibat dalam proses pengelolaan data audit. Melalui diagram tersebut dapat dilihat bahwa sistem menyimpan informasi mengenai pengguna, proyek audit, objek gedung yang diaudit, data energi yang dikumpulkan selama proses audit, serta hasil perhitungan indikator dan penilaian yang dihasilkan oleh sistem. Selain itu, model data juga mencakup entitas yang berkaitan dengan kepatuhan terhadap standar audit energi, seperti standar, klausul standar, \textit{checklist} (daftar periksa) audit, dan bukti audit, yang mendukung proses dokumentasi audit secara lebih terstruktur. Definisi dari setiap entitas yang terdapat dalam diagram pada Gambar~\ref{gambar:er} dijelaskan lebih lanjut pada Tabel~\ref{tbl:entitas}.
 
