@@ -535,8 +535,8 @@
            given={Richard},
            giveni={R\bibinitperiod},
            givenun=0}}%
-        {{un=0,uniquepart=base,hash=c7ca36bae675ea2c897e8397290c266a}{%
-           family={Awunyo-Vitorb},
+        {{un=0,uniquepart=base,hash=0d8bb747e22605a269d3fefe7735682b}{%
+           family={Awunyo-Vitor},
            familyi={A\bibinithyphendelim V\bibinitperiod},
            given={Dadson},
            giveni={D\bibinitperiod},
@@ -555,13 +555,13 @@
            givenun=0}}%
       }
       \strng{namehash}{3d75fb14f630bac1c85e82aac226f877}
-      \strng{fullhash}{8d61f5e2ca5728cfa710ab134faa00e2}
-      \strng{fullhashraw}{8d61f5e2ca5728cfa710ab134faa00e2}
-      \strng{bibnamehash}{8d61f5e2ca5728cfa710ab134faa00e2}
-      \strng{authorbibnamehash}{8d61f5e2ca5728cfa710ab134faa00e2}
+      \strng{fullhash}{517836a113b82f053e244c187ff50444}
+      \strng{fullhashraw}{517836a113b82f053e244c187ff50444}
+      \strng{bibnamehash}{517836a113b82f053e244c187ff50444}
+      \strng{authorbibnamehash}{517836a113b82f053e244c187ff50444}
       \strng{authornamehash}{3d75fb14f630bac1c85e82aac226f877}
-      \strng{authorfullhash}{8d61f5e2ca5728cfa710ab134faa00e2}
-      \strng{authorfullhashraw}{8d61f5e2ca5728cfa710ab134faa00e2}
+      \strng{authorfullhash}{517836a113b82f053e244c187ff50444}
+      \strng{authorfullhashraw}{517836a113b82f053e244c187ff50444}
       \field{sortinit}{O}
       \field{sortinithash}{2cd7140a07aea5341f9e2771efe90aae}
       \field{extradatescope}{labelyear}
@@ -583,6 +583,22 @@
       \verb{url}
       \verb https://doi.org/10.1080/23311975.2024.2416095
       \endverb
+    \endentry
+    \entry{permenesdm2012_13}{manual}{}{}
+      \list{location}{1}{%
+        {Jakarta}%
+      }
+      \list{organization}{1}{%
+        {Kementerian Energi dan Sumber Daya Mineral Republik Indonesia}%
+      }
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labeltitlesource}{title}
+      \field{note}{Berita Negara Republik Indonesia Tahun 2012 Nomor 583}
+      \field{title}{Peraturan Menteri Energi dan Sumber Daya Mineral Nomor 13 Tahun 2012 tentang Penghematan Pemakaian Tenaga Listrik}
+      \field{year}{2012}
     \endentry
     \entry{permenesdm2024_7}{manual}{}{}
       \list{location}{1}{%
@@ -1363,8 +1379,8 @@
            given={Richard},
            giveni={R\bibinitperiod},
            givenun=0}}%
-        {{un=0,uniquepart=base,hash=c7ca36bae675ea2c897e8397290c266a}{%
-           family={Awunyo-Vitorb},
+        {{un=0,uniquepart=base,hash=0d8bb747e22605a269d3fefe7735682b}{%
+           family={Awunyo-Vitor},
            familyi={A\bibinithyphendelim V\bibinitperiod},
            given={Dadson},
            giveni={D\bibinitperiod},
@@ -1383,13 +1399,13 @@
            givenun=0}}%
       }
       \strng{namehash}{3d75fb14f630bac1c85e82aac226f877}
-      \strng{fullhash}{8d61f5e2ca5728cfa710ab134faa00e2}
-      \strng{fullhashraw}{8d61f5e2ca5728cfa710ab134faa00e2}
-      \strng{bibnamehash}{8d61f5e2ca5728cfa710ab134faa00e2}
-      \strng{authorbibnamehash}{8d61f5e2ca5728cfa710ab134faa00e2}
+      \strng{fullhash}{517836a113b82f053e244c187ff50444}
+      \strng{fullhashraw}{517836a113b82f053e244c187ff50444}
+      \strng{bibnamehash}{517836a113b82f053e244c187ff50444}
+      \strng{authorbibnamehash}{517836a113b82f053e244c187ff50444}
       \strng{authornamehash}{3d75fb14f630bac1c85e82aac226f877}
-      \strng{authorfullhash}{8d61f5e2ca5728cfa710ab134faa00e2}
-      \strng{authorfullhashraw}{8d61f5e2ca5728cfa710ab134faa00e2}
+      \strng{authorfullhash}{517836a113b82f053e244c187ff50444}
+      \strng{authorfullhashraw}{517836a113b82f053e244c187ff50444}
       \field{sortinit}{O}
       \field{sortinithash}{2cd7140a07aea5341f9e2771efe90aae}
       \field{extradatescope}{labelyear}
@@ -1411,6 +1427,22 @@
       \verb{url}
       \verb https://doi.org/10.1080/23311975.2024.2416095
       \endverb
+    \endentry
+    \entry{permenesdm2012_13}{manual}{}{}
+      \list{location}{1}{%
+        {Jakarta}%
+      }
+      \list{organization}{1}{%
+        {Kementerian Energi dan Sumber Daya Mineral Republik Indonesia}%
+      }
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labeltitlesource}{title}
+      \field{note}{Berita Negara Republik Indonesia Tahun 2012 Nomor 583}
+      \field{title}{Peraturan Menteri Energi dan Sumber Daya Mineral Nomor 13 Tahun 2012 tentang Penghematan Pemakaian Tenaga Listrik}
+      \field{year}{2012}
     \endentry
     \entry{permenesdm2024_7}{manual}{}{}
       \list{location}{1}{%

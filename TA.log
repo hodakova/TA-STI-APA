@@ -1,4 +1,4 @@
-This is XeTeX, Version 3.141592653-2.6-0.999998 (MiKTeX 26.5) (preloaded format=xelatex 2026.10.14)  4 DEC 2026 12:45
+This is XeTeX, Version 3.141592653-2.6-0.999998 (MiKTeX 26.5) (preloaded format=xelatex 2026.10.14)  8 DEC 2026 12:46
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -1548,7 +1548,7 @@ Underfull \hbox (badness 10000) in paragraph at lines 3--7
 
 
 ] (TA.toc
-Overfull \hbox (8.4671pt too wide) in paragraph at lines 229--229
+Overfull \hbox (8.4671pt too wide) in paragraph at lines 243--243
  [][] [][][]\TU/TimesNewRoman(0)/m/n/12 Identifikasi Masalah Pengguna Perangkat
  Lunak Audit Ener- 
  []
@@ -1567,7 +1567,7 @@ Overfull \hbox (8.4671pt too wide) in paragraph at lines 229--229
 
 ]
 (TA.lot
-Underfull \vbox (badness 2744) has occurred while \output is active []
+Underfull \vbox (badness 10000) has occurred while \output is active []
 
  [17])
 \tf@lot=\write7
@@ -1610,8 +1610,11 @@ Bab I.
 [1
 
 
-] [2]
-Underfull \vbox (badness 1817) has occurred while \output is active []
+]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [2]
+Underfull \vbox (badness 1248) has occurred while \output is active []
 
  [3]
 File: images/waterfall.png Graphic file (type bmp)
@@ -1630,14 +1633,71 @@ Bab II.
 Underfull \vbox (badness 1412) has occurred while \output is active []
 
  [8]
-Underfull \vbox (badness 7722) has occurred while \output is active []
+Underfull \vbox (badness 4779) has occurred while \output is active []
 
  [9]
 [10] [11]
 Underfull \vbox (badness 1412) has occurred while \output is active []
 
  [12]
-[13] [14] [15] [16] (tables/tabelpenelitianterdahulu.tex
+[13] [14] (tables/tabelkategoriike.tex
+Overfull \hbox (1.51817pt too wide) in paragraph at lines 53--53
+ []|$\OMS/cmsy/m/n/10 ^^@$| 
+ []
+
+
+Overfull \hbox (1.27519pt too wide) in paragraph at lines 53--53
+ []|$\OT1/cmr/m/n/10 1[]67$|
+ []
+
+
+Overfull \hbox (1.51817pt too wide) in paragraph at lines 53--53
+ []|$\OMS/cmsy/m/n/10 ^^@$| 
+ []
+
+
+Overfull \hbox (1.27519pt too wide) in paragraph at lines 53--53
+ []|$\OT1/cmr/m/n/10 2[]50$|
+ []
+
+
+Overfull \hbox (1.51817pt too wide) in paragraph at lines 53--53
+ []|$\OMS/cmsy/m/n/10 ^^@$| 
+ []
+
+
+Overfull \hbox (1.51817pt too wide) in paragraph at lines 53--53
+ []|$\OMS/cmsy/m/n/10 ^^@$| 
+ []
+
+
+Overfull \hbox (1.51817pt too wide) in paragraph at lines 53--53
+ []|$\OMS/cmsy/m/n/10 ^^@$| 
+ []
+
+
+Overfull \hbox (1.27519pt too wide) in paragraph at lines 53--53
+ []|$\OT1/cmr/m/n/10 3[]34$|
+ []
+
+
+Overfull \hbox (1.51817pt too wide) in paragraph at lines 53--53
+ []|$\OMS/cmsy/m/n/10 ^^@$| 
+ []
+
+
+Overfull \hbox (1.27519pt too wide) in paragraph at lines 53--53
+ []|$\OT1/cmr/m/n/10 4[]17$|
+ []
+
+) [15] [16]
+Underfull \vbox (badness 4779) has occurred while \output is active []
+
+ [17]
+Underfull \vbox (badness 1412) has occurred while \output is active []
+
+ [18]
+(tables/tabelpenelitianterdahulu.tex
 \LebarBersih=\skip143
 \KolomDeskripsi=\skip144
 \KolomIsi=\skip145
@@ -1903,25 +1963,28 @@ Underfull \hbox (badness 6641) in paragraph at lines 107--107
 \TU/TimesNewRoman(0)/m/n/12 ta belum menyediakan
  []
 
-[17] [18] [19])
+[19] [20])
 File: images/fitriinput.png Graphic file (type bmp)
 <images/fitriinput.png>
-File: images/fitrioutput.png Graphic file (type bmp)
-<images/fitrioutput.png>
 
 
 LaTeX Warning: `h' float specifier changed to `ht'.
 
-[20]) (Bab III - Analisis dan Desain.tex [21] [22
+File: images/fitrioutput.png Graphic file (type bmp)
+<images/fitrioutput.png>
+
+LaTeX Warning: `h' float specifier changed to `ht'.
+
+[21]) (Bab III - Analisis dan Desain.tex [22] [23] [24
 
 ]
 Bab III.
-[23
+[25
 
 ]
 File: images/as-is.png Graphic file (type bmp)
 <images/as-is.png>
- [24] [25]
+ [26] [27]
 Overfull \hbox (1.29663pt too wide) in paragraph at lines 62--63
 []\TU/TimesNewRoman(0)/m/n/12 Wawancara bertujuan untuk memperoleh gambaran men
 genai parameter yang umum
@@ -1930,52 +1993,52 @@ genai parameter yang umum
 
 Underfull \vbox (badness 1412) has occurred while \output is active []
 
- [26]
+ [28]
 (tables/tabelproblem.tex
 Overfull \hbox (1.08473pt too wide) in paragraph at lines 45--45
 []|\TU/TimesNewRoman(0)/m/n/12 Perhitungan 
  []
 
-[27])
+[29])
 Overfull \hbox (0.3996pt too wide) in paragraph at lines 74--74
 |[]\TU/TimesNewRoman(0)/b/n/12 Kebutuhan Fungsional Perangkat Lunak Audit Energ
 i Kelistrikan Ge-
  []
 
-[28] (tables/tabelfr.tex
-Overfull \hbox (1.11989pt too wide) in paragraph at lines 72--72
+[30] (tables/tabelfr.tex
+Overfull \hbox (1.11989pt too wide) in paragraph at lines 71--71
 []|\TU/TimesNewRoman(0)/b/n/12 Kebutuhan|  
  []
 
 
-Overfull \hbox (1.11989pt too wide) in paragraph at lines 72--72
+Overfull \hbox (1.11989pt too wide) in paragraph at lines 71--71
 []|\TU/TimesNewRoman(0)/b/n/12 Kebutuhan|  
  []
 
 
-Overfull \hbox (1.08473pt too wide) in paragraph at lines 72--72
+Overfull \hbox (1.08473pt too wide) in paragraph at lines 71--71
 []|\TU/TimesNewRoman(0)/m/n/12 Normalisasi 
  []
 
 
-Overfull \hbox (8.41481pt too wide) in paragraph at lines 72--72
+Overfull \hbox (8.41481pt too wide) in paragraph at lines 71--71
 []|\TU/TimesNewRoman(0)/m/n/12 Penyimpanan 
  []
 
 
-Overfull \hbox (1.08473pt too wide) in paragraph at lines 72--72
+Overfull \hbox (1.08473pt too wide) in paragraph at lines 71--71
 []|\TU/TimesNewRoman(0)/m/n/12 Perhitungan 
  []
 
-[29]) (tables/tabelnr.tex
+[31]) [32] (tables/tabelnr.tex
 Overfull \hbox (5.74294pt too wide) in paragraph at lines 41--41
 []|\TU/TimesNewRoman(0)/m/it/12 Performance|  
  []
 
-[30])
+) [33] [34]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [31]
+ [35]
 (tables/tabelaltsolusi.tex
 Underfull \hbox (badness 5475) in paragraph at lines 37--37
 \TU/TimesNewRoman(0)/m/n/12 ronisasi saat koneksi
@@ -2161,7 +2224,7 @@ Underfull \hbox (badness 10000) in paragraph at lines 37--37
 \TU/TimesNewRoman(0)/m/n/12 konsistensi
  []
 
-[32]) (tables/tabeldeskripsiparameteras.tex
+[36]) (tables/tabeldeskripsiparameteras.tex
 Overfull \hbox (4.64723pt too wide) in paragraph at lines 50--50
 []|\TU/TimesNewRoman(0)/m/n/12 Transparansi 
  []
@@ -2171,14 +2234,14 @@ Overfull \hbox (1.07301pt too wide) in paragraph at lines 50--50
 []|\TU/TimesNewRoman(0)/m/n/12 Kemudahan 
  []
 
-[33] [34]) (tables/tabelpenentuansolusi.tex) [35]
+[37] [38]) (tables/tabelpenentuansolusi.tex) [39]
 File: images/to-be.png Graphic file (type bmp)
 <images/to-be.png>
 
 
 LaTeX Warning: `h' float specifier changed to `ht'.
 
-[36] [37] (tables/tabelperbandinganasisdantobe.tex
+[40] [41] (tables/tabelperbandinganasisdantobe.tex
 Underfull \hbox (badness 1590) in paragraph at lines 61--61
 []|\TU/TimesNewRoman(0)/m/n/12 Data diperoleh dari tagihan
  []
@@ -2319,21 +2382,21 @@ Underfull \hbox (badness 3503) in paragraph at lines 61--61
 []|\TU/TimesNewRoman(0)/m/n/12 Seluruh data dan hasil au-
  []
 
-[38] [39])
+[42] [43])
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [40]
+ [44]
 File: images/arch.png Graphic file (type bmp)
 <images/arch.png>
 
-[41] (tables/tabelaktor.tex)
+[45] (tables/tabelaktor.tex)
 File: images/usecase.png Graphic file (type bmp)
 <images/usecase.png>
 
 
 LaTeX Warning: `h' float specifier changed to `ht'.
 
-[42] (tables/tabeluc.tex
+[46] (tables/tabeluc.tex
 Overfull \hbox (6.2289pt too wide) in paragraph at lines 61--61
 []|\TU/TimesNewRoman(0)/b/n/12 Fungsi|  
  []
@@ -2383,60 +2446,60 @@ Underfull \hbox (badness 2452) in paragraph at lines 61--61
 \TU/TimesNewRoman(0)/m/n/12 masuk IKE dan evaluasi faktor daya
  []
 
-[43]) [44]
+[47]) [48]
 File: images/er.png Graphic file (type bmp)
 <images/er.png>
- [45] (tables/tabelentitas.tex
-Overfull \hbox (6.2289pt too wide) in paragraph at lines 84--84
+ [49] (tables/tabelentitas.tex
+Overfull \hbox (6.2289pt too wide) in paragraph at lines 82--82
 []|\TU/TimesNewRoman(0)/b/n/12 Fungsi|  
  []
 
 
-Overfull \hbox (6.2289pt too wide) in paragraph at lines 84--84
+Overfull \hbox (6.2289pt too wide) in paragraph at lines 82--82
 []|\TU/TimesNewRoman(0)/b/n/12 Fungsi|  
  []
 
 
-Overfull \hbox (4.42458pt too wide) in paragraph at lines 84--84
+Overfull \hbox (4.42458pt too wide) in paragraph at lines 82--82
 []|\TU/TimesNewRoman(0)/m/n/12 ProyekAudit|  
  []
 
 
-Underfull \hbox (badness 1635) in paragraph at lines 84--84
+Underfull \hbox (badness 1635) in paragraph at lines 82--82
 []|\TU/TimesNewRoman(0)/m/n/12 Menyimpan informasi mengenai gedung yang
  []
 
 
-Underfull \hbox (badness 1092) in paragraph at lines 84--84
+Underfull \hbox (badness 1092) in paragraph at lines 82--82
 []|\TU/TimesNewRoman(0)/m/n/12 Menyimpan hasil penilaian atau \TU/TimesNewRoman
 (0)/m/it/12 scoring \TU/TimesNewRoman(0)/m/n/12 audit
  []
 
 
-Underfull \hbox (badness 1642) in paragraph at lines 84--84
+Underfull \hbox (badness 1642) in paragraph at lines 82--82
 []|\TU/TimesNewRoman(0)/m/n/12 Menyimpan informasi mengenai standar audit
  []
 
-[46] [47])) (Bab IV - Implementasi.tex [48]
+[50] [51])) (Bab IV - Implementasi.tex [52]
 Bab IV.
-) (Bab VI - Evaluasi.tex [49
+) (Bab VI - Evaluasi.tex [53
 
-
-] [50
-
-]
-Bab V.
-) (Bab VII - Penutup.tex [51
-
-] [52
-
-]
-Bab VI.
-) [53
 
 ] [54
 
-] [55
+]
+Bab V.
+) (Bab VII - Penutup.tex [55
+
+] [56
+
+]
+Bab VI.
+) [57
+
+] [58
+
+] [59
 
 ]
 Overfull \hbox (6.50998pt too wide) in paragraph at lines 65--65
@@ -2444,7 +2507,7 @@ Overfull \hbox (6.50998pt too wide) in paragraph at lines 65--65
 ahaan listrik negara (persero)
  []
 
-(Lampiran-A.tex [56]
+(Lampiran-A.tex [60]
 Lampiran A.
 (tables/tabelrincianwawancara.tex) (tables/tabeltranskripwawancara.tex
 Underfull \hbox (badness 1077) in paragraph at lines 81--81
@@ -2461,17 +2524,17 @@ Underfull \hbox (badness 7415) in paragraph at lines 81--81
 []|\TU/TimesNewRoman(0)/m/n/12 Antarmuka diharapkan mudah digunakan
  []
 
-[57
+[61
 
 
-] [58]) (tables/tabelrincianwawancara2.tex [59])
-(tables/tabeltranskripwawancara2.tex [60] [61])
-(tables/tabelrincianwawancara3.tex [62]) (tables/tabeltranskripwawancara3.tex
+] [62]) (tables/tabelrincianwawancara2.tex [63])
+(tables/tabeltranskripwawancara2.tex [64] [65])
+(tables/tabelrincianwawancara3.tex [66]) (tables/tabeltranskripwawancara3.tex
 Underfull \hbox (badness 1584) in paragraph at lines 67--67
 \TU/TimesNewRoman(0)/m/n/12 lah karakteristik penggunaan beban listrik,
  []
 
-[63] [64] [65])) [66]
+[67] [68] [69])) [70]
 
 Package caption Warning: Unused \captionsetup[lstlisting] on input line 272.
 See the caption package documentation for explanation.
@@ -2492,12 +2555,12 @@ Package logreq Info: Writing requests to 'TA.run.xml'.
 
  ) 
 Here is how much of TeX's memory you used:
- 33800 strings out of 402511
- 658104 string characters out of 5434114
- 1864687 words of memory out of 5000000
- 62479 multiletter control sequences out of 15000+600000
- 633694 words of font info for 84 fonts, out of 8000000 for 9000
+ 33889 strings out of 402511
+ 660054 string characters out of 5434114
+ 1865205 words of memory out of 5000000
+ 62558 multiletter control sequences out of 15000+600000
+ 635433 words of font info for 97 fonts, out of 8000000 for 9000
  1348 hyphenation exceptions out of 8191
- 91i,12n,141p,2293b,8074s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 91i,12n,141p,2307b,7223s stack positions out of 10000i,1000n,20000p,200000b,200000s
 
-Output written on TA.pdf (94 pages).
+Output written on TA.pdf (98 pages).

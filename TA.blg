@@ -1,19 +1,19 @@
 [0] Config.pm:329> INFO - This is Biber 2.22
 [0] Config.pm:332> INFO - Logfile is 'TA.blg'
-[125] biber-MSWIN64:342> INFO - === 
-[174] Biber.pm:421> INFO - Reading 'TA.bcf'
-[339] Biber.pm:1002> INFO - Found 19 citekeys in bib section 0
-[358] Biber.pm:4487> INFO - Processing section 0
-[371] Biber.pm:4680> INFO - Looking for bibtex file 'daftar-pustaka.bib' for section 0
-[443] bibtex.pm:1713> INFO - LaTeX decoding ...
-[484] bibtex.pm:1519> INFO - Found BibTeX data source 'daftar-pustaka.bib'
-[636] UCollate.pm:68> INFO - Overriding locale 'indonesian' defaults 'variable = shifted' with 'variable = non-ignorable'
-[636] UCollate.pm:68> INFO - Overriding locale 'indonesian' defaults 'normalization = NFD' with 'normalization = prenormalized'
-[636] Biber.pm:4307> INFO - Sorting list 'apa/apasortcite//global/global/global' of type 'entry' with template 'apa' and locale 'indonesian'
-[636] Biber.pm:4313> INFO - No sort tailoring available for locale 'indonesian'
-[677] UCollate.pm:68> INFO - Overriding locale 'indonesian' defaults 'variable = shifted' with 'variable = non-ignorable'
-[677] UCollate.pm:68> INFO - Overriding locale 'indonesian' defaults 'normalization = NFD' with 'normalization = prenormalized'
-[677] Biber.pm:4307> INFO - Sorting list 'apa/global//global/global/global' of type 'entry' with template 'apa' and locale 'indonesian'
-[677] Biber.pm:4313> INFO - No sort tailoring available for locale 'indonesian'
-[702] bbl.pm:676> INFO - Writing 'TA.bbl' with encoding 'UTF-8'
-[730] bbl.pm:779> INFO - Output to TA.bbl
+[143] biber-MSWIN64:342> INFO - === 
+[204] Biber.pm:421> INFO - Reading 'TA.bcf'
+[389] Biber.pm:1002> INFO - Found 20 citekeys in bib section 0
+[413] Biber.pm:4487> INFO - Processing section 0
+[428] Biber.pm:4680> INFO - Looking for bibtex file 'daftar-pustaka.bib' for section 0
+[499] bibtex.pm:1713> INFO - LaTeX decoding ...
+[540] bibtex.pm:1519> INFO - Found BibTeX data source 'daftar-pustaka.bib'
+[707] UCollate.pm:68> INFO - Overriding locale 'indonesian' defaults 'normalization = NFD' with 'normalization = prenormalized'
+[708] UCollate.pm:68> INFO - Overriding locale 'indonesian' defaults 'variable = shifted' with 'variable = non-ignorable'
+[708] Biber.pm:4307> INFO - Sorting list 'apa/apasortcite//global/global/global' of type 'entry' with template 'apa' and locale 'indonesian'
+[708] Biber.pm:4313> INFO - No sort tailoring available for locale 'indonesian'
+[756] UCollate.pm:68> INFO - Overriding locale 'indonesian' defaults 'normalization = NFD' with 'normalization = prenormalized'
+[756] UCollate.pm:68> INFO - Overriding locale 'indonesian' defaults 'variable = shifted' with 'variable = non-ignorable'
+[756] Biber.pm:4307> INFO - Sorting list 'apa/global//global/global/global' of type 'entry' with template 'apa' and locale 'indonesian'
+[756] Biber.pm:4313> INFO - No sort tailoring available for locale 'indonesian'
+[787] bbl.pm:676> INFO - Writing 'TA.bbl' with encoding 'UTF-8'
+[820] bbl.pm:779> INFO - Output to TA.bbl

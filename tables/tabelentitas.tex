@@ -33,8 +33,7 @@
     \hline
 
     E02 & ProyekAudit &
-    Menyimpan informasi proyek audit energi yang dilakukan pada suatu gedung atau periode tertentu. Entitas ini berfungsi sebagai pusat pengelolaan seluruh data audit, termasuk data energi, hasil perhitungan, dan laporan audit. &
-    FR04 \\
+    Menyimpan informasi proyek audit energi yang dilakukan pada suatu gedung atau periode tertentu, termasuk parameter konfigurasi ambang batas acuan audit (seperti batas minimum faktor daya $\cos \varphi$ bawaan $0{,}85$). Entitas ini berfungsi sebagai pusat pengelolaan seluruh data audit, termasuk data energi, hasil perhitungan, dan laporan audit. &    FR04 \\
     \hline
 
     E03 & Gedung &
@@ -43,8 +42,7 @@
     \hline
 
     E04 & DataEnergi &
-    Menyimpan data konsumsi energi atau data pengukuran lapangan yang diperoleh selama proses audit, seperti penggunaan listrik, daya peralatan, durasi serta jenis beban (kontinu maupun nonkontinu), dan parameter daya atau faktor daya ($\cos \varphi$) apabila tersedia. Data ini menjadi dasar perhitungan indikator energi. &
-    FR01, FR03 \\
+    Menyimpan data konsumsi energi atau data pengukuran lapangan yang diperoleh selama proses audit, seperti penggunaan listrik, daya peralatan, jumlah unit, durasi dan jadwal operasional, jenis beban (kontinu maupun nonkontinu), serta parameter daya ($P$, $Q$, $S$) atau faktor daya ($\cos \varphi$) apabila tersedia. Data ini menjadi dasar perhitungan indikator energi. &    FR01, FR03 \\
     \hline
 
     E05 & HasilPer- hitungan &
